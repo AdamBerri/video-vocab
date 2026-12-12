@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Vocab — Find the words for your edit.</title>
+<meta name="description" content="Describe your shot, compare two versions, then edit and copy the prompt. Install the video skill to do the same with your agent.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Video Vocab — Find the words for your edit.">
+<meta property="og:description" content="A playable dictionary for video makers. See how the edit works, then copy a prompt to make it yours.">
+<meta property="og:image" content="__SITE_URL__/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An editing note turns into a choice between flat pan and 2.5D parallax, followed by the selected prompt.">
+<meta property="og:url" content="__SITE_URL__">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="__SITE_URL__/share.png">
+<meta name="twitter:image:alt" content="A side-by-side product comparison with a 2.5D parallax prompt.">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/workbench.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#explore">Skip to the library</a>
+<header><div class="wrap top">
+  <a class="brand" href="/" aria-label="Video Vocab home"><svg viewBox="0 0 40 36" width="38" height="34" aria-hidden="true"><path d="M3 5Q3 2 6 4L26 16Q29 18 26 20L6 32Q3 34 3 31Z" fill="#2457ff"/><path d="M17 5Q17 2 20 4L39 16Q41 18 39 20L20 32Q17 34 17 31Z" fill="#2457ff" opacity=".48"/></svg>Video Vocab</a>
+  <nav aria-label="Main"><a id="nav-compare" href="#comparisons">Compare</a><a id="nav-terms" href="#explore">Library</a><a href="/guides/">Guides</a><a id="nav-saved" aria-label="Saved prompts" href="#explore"><span data-icon="save"></span><span class="saved-label">Saved</span> <b id="saved-count">0</b></a></nav>
+  <a class="git" href="https://github.com/AdamBerri/video-vocab" target="_blank" rel="noopener" aria-label="View Video Vocab on GitHub"><span data-icon="github"></span><span>GitHub</span><span data-icon="external"></span></a>
+  <a class="install btn" href="/skill/"><span data-icon="terminal"></span>Get the skill</a>
+</div></header>
+<main>
+  <section id="comparisons" aria-labelledby="feature-title">
+  <div class="wrap workbench">
+    <div class="intake">
+      <h1 id="feature-title">Find the words <br>for your <span>edit.</span></h1>
+      <p class="intro">Describe the shot. Pick A or B. Copy the prompt or <a href="/skill/">try it in your AI agent</a>.</p>
+      <form id="find-edit" autocomplete="off">
+        <label for="edit-note">Your editing note</label>
+        <div class="request"><input id="edit-note" type="text" maxlength="260" placeholder="Describe an edit…" aria-controls="matches" aria-expanded="false" aria-autocomplete="list" role="combobox"><button type="submit" aria-label="Find a comparison"><span data-icon="next"></span></button></div>
+        <div id="matches" role="listbox" aria-label="Matching comparisons" hidden></div>
+        <div class="sr" id="match-status" aria-live="polite"></div>
+      </form>
+      <div class="examples"><span>Try</span><button data-example="title-motion">Make the title pop</button><button data-example="hidden-cut">Hide the cut</button><button data-example="echo">Add an echo</button></div>
+    </div>
+    <div id="featured-card"><div class="loading" role="status">Loading comparisons…</div></div>
+    <div class="result" id="result" hidden>
+      <div class="result-label"><div><span data-icon="edit"></span><strong id="result-name" aria-live="polite">Your prompt</strong></div><button id="show-definition" hidden></button><button id="revert" hidden>Reset</button></div>
+      <textarea id="output-prompt" rows="2" aria-label="Edit your prompt" spellcheck="true"></textarea>
+      <div class="result-actions">
+        <button id="copy-result" class="btn"><span data-icon="copy"></span>Copy prompt</button>
+        <button id="agent-copy" title="Copy your note, the chosen technique and the example as instructions for your agent"><span data-icon="terminal"></span>Copy for agent</button>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap handoff">
+  <a href="/skill/"><span data-icon="terminal"></span><span>Use with your agent</span><span data-icon="next"></span></a>
+  <a href="/skill/#mcp">MCP setup <span data-icon="external"></span></a>
+  <a href="/guides/">8 sample briefs <span data-icon="external"></span></a>
+  <a href="/guides/#fixes">26 AI video fixes <span data-icon="external"></span></a>
+  <a href="/library.json" download>Library JSON <span data-icon="download"></span></a>
+</div>
+  <section class="wrap library" id="explore" aria-labelledby="explore-title">
+    <div class="libhead"><h2 id="explore-title">Explore the library</h2>
+    <label class="search"><span data-icon="search"></span><input id="search" type="search" aria-label="Search the library" placeholder="Search the library" autocomplete="off"><kbd>/</kbd></label></div>
+    <div class="tools">
+      <div class="tabs" role="group" aria-label="Library view"><button id="show-comparisons">Comparisons</button><button id="show-terms">All terms</button><button id="show-saved">Saved</button></div>
+      <select id="filters" aria-label="Filter category"></select>
+      <button id="copy-saved" class="btn" hidden><span data-icon="copy"></span>Copy saved prompts</button><button id="reset" hidden>Clear filters</button>
+    </div>
+    <div id="result-count" class="sr" aria-live="polite"></div>
+    <div id="cards"></div>
+    <button id="show-more" class="btn" hidden>Show more ↓</button>
+  </section>
+</main>
+<footer class="wrap"><strong>Video Vocab</strong><a href="/skill/">Agent skill</a><a href="/guides/">Guides</a><a href="https://github.com/AdamBerri/video-vocab">GitHub ↗</a><a href="/library.json" download>Download library ↓</a><a href="#comparisons">Back to top ↑</a></footer>
+<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="Close"><span data-icon="close"></span></button><div id="detail-content"></div><div id="detail-toast" class="toast" role="status"></div></dialog>
+<div id="toast" class="toast" role="status"></div>
+<noscript>Enable JavaScript to play and compare examples.</noscript>
+</body></html>

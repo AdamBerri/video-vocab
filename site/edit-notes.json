@@ -1,0 +1,294 @@
+[
+  {
+    "note": "Make this photo feel deeper",
+    "id": "flat-pan-parallax",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.83,
+    "pairScore": 0.91
+  },
+  {
+    "note": "Give this still some depth",
+    "id": "flat-pan-parallax",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.99,
+    "pairScore": 1
+  },
+  {
+    "note": "Hide the cut",
+    "id": "hidden-cut",
+    "model": "jev-1.14.0",
+    "family": "transition",
+    "familyScore": 1,
+    "pairScore": 0.74
+  },
+  {
+    "note": "Hide the cut with movement",
+    "id": "hidden-cut",
+    "model": "jev-1.14.0",
+    "family": "transition",
+    "familyScore": 0.82,
+    "pairScore": 1
+  },
+  {
+    "note": "Bring me closer to the subject",
+    "id": "closer",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.97,
+    "pairScore": 0.99
+  },
+  {
+    "note": "Make the photo look warmer",
+    "id": "temperature",
+    "model": "jev-1.14.0",
+    "family": "lighting",
+    "familyScore": 1,
+    "pairScore": 1
+  },
+  {
+    "note": "Make the lighting feel more dramatic",
+    "id": "key",
+    "model": "jev-1.14.0",
+    "family": "lighting",
+    "familyScore": 1,
+    "pairScore": 0.91
+  },
+  {
+    "note": "Smooth out the cursor",
+    "id": "regular-or-calm",
+    "model": "jev-1.14.0",
+    "family": "interface",
+    "familyScore": 0.68,
+    "pairScore": 1
+  },
+  {
+    "note": "Make the image move in layers",
+    "id": "flat-pan-parallax",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 1,
+    "pairScore": 1
+  },
+  {
+    "note": "Make a still image feel more 3D",
+    "id": "flat-pan-parallax",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.98,
+    "pairScore": 1
+  },
+  {
+    "note": "Make the background blurry",
+    "id": "focus-pull-or-hold",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.97,
+    "pairScore": 0.96
+  },
+  {
+    "note": "Show me what's inside the product",
+    "id": "cutaway-or-xray",
+    "model": "jev-1.14.0",
+    "family": "product",
+    "familyScore": 0.99,
+    "pairScore": 0.98
+  },
+  {
+    "note": "Make the colors pop",
+    "id": "intensity",
+    "model": "jev-1.14.0",
+    "family": "lighting",
+    "familyScore": 0.97,
+    "pairScore": 1
+  },
+  {
+    "note": "Give the sound an echo",
+    "id": "echo",
+    "model": "jev-1.14.0",
+    "family": "sound",
+    "familyScore": 1,
+    "pairScore": 0.98
+  },
+  {
+    "note": "Make the edit feel faster",
+    "id": "instant-or-ramp",
+    "model": "jev-1.14.0",
+    "family": "movement",
+    "familyScore": 0.47,
+    "pairScore": 0.85
+  },
+  {
+    "note": "Let the music fade out under the voice",
+    "id": "music-level",
+    "model": "jev-1.14.0",
+    "family": "sound",
+    "familyScore": 1,
+    "pairScore": 0.62
+  },
+  {
+    "note": "Give a landing some spring",
+    "id": "spring",
+    "model": "jev-1.14.0",
+    "family": "graphics",
+    "familyScore": 0.94,
+    "pairScore": 0.99
+  },
+  {
+    "note": "Make the letters appear one at a time",
+    "id": "letters-or-lines",
+    "model": "jev-1.14.0",
+    "family": "text",
+    "familyScore": 1,
+    "pairScore": 0.8
+  },
+  {
+    "note": "Turn a flat photo into a moving shot",
+    "id": "flat-pan-parallax",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.99,
+    "pairScore": 0.92
+  },
+  {
+    "note": "Show the music swelling under the cut",
+    "id": "dynamics",
+    "model": "jev-1.14.0",
+    "family": "sound",
+    "familyScore": 1,
+    "pairScore": 0.61
+  },
+  {
+    "note": "Make the camera zoom in",
+    "id": "closer",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 1,
+    "pairScore": 0.95
+  },
+  {
+    "note": "Make the label feel less cramped",
+    "id": "offset-or-scale",
+    "model": "jev-1.14.0",
+    "family": "text",
+    "familyScore": 0.96,
+    "pairScore": 0.91
+  },
+  {
+    "note": "Show the cut hidden behind a passing object",
+    "id": "hidden-cut",
+    "model": "jev-1.14.0",
+    "family": "transition",
+    "familyScore": 0.94,
+    "pairScore": 1
+  },
+  {
+    "note": "Show the text one word at a time",
+    "id": "caption-reveal",
+    "model": "jev-1.14.0",
+    "family": "text",
+    "familyScore": 1,
+    "pairScore": 1
+  },
+  {
+    "note": "Make the camera move sideways",
+    "id": "truck-or-flat",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 1,
+    "pairScore": 1
+  },
+  {
+    "note": "Change the time of day with color",
+    "id": "temperature",
+    "model": "jev-1.14.0",
+    "family": "lighting",
+    "familyScore": 0.99,
+    "pairScore": 0.99
+  },
+  {
+    "note": "Show the product coming apart",
+    "id": "exploded-or-xray",
+    "model": "jev-1.14.0",
+    "family": "product",
+    "familyScore": 0.98,
+    "pairScore": 1
+  },
+  {
+    "note": "Hide the cut behind a moving object or a whip pan",
+    "id": "hidden-cut",
+    "model": "jev-1.14.0",
+    "family": "transition",
+    "familyScore": 0.96,
+    "pairScore": 1
+  },
+  {
+    "note": "Add an echo that bounces left and right",
+    "id": "echo",
+    "model": "jev-1.14.0",
+    "family": "sound",
+    "familyScore": 0.6,
+    "pairScore": 1
+  },
+  {
+    "note": "Reveal the logo by drawing the lines",
+    "id": "draw-or-reveal",
+    "model": "jev-1.14.0",
+    "family": "text",
+    "familyScore": 0.96,
+    "pairScore": 0.99
+  },
+  {
+    "note": "Show where to click",
+    "id": "pulse-or-label",
+    "model": "jev-1.14.0",
+    "family": "interface",
+    "familyScore": 1,
+    "pairScore": 1
+  },
+  {
+    "note": "Keep the subject the same size while the background changes",
+    "id": "dolly-zoom-or-optical",
+    "model": "jev-1.14.0",
+    "family": "camera",
+    "familyScore": 0.63,
+    "pairScore": 0.99
+  },
+  {
+    "note": "Make the title pop",
+    "id": "title-motion",
+    "model": "jev-1.14.0",
+    "pairScore": 0.81
+  },
+  {
+    "note": "Make the title pop when it slides in",
+    "id": "title-motion",
+    "model": "jev-1.14.0",
+    "pairScore": 1
+  },
+  {
+    "note": "Make the words appear as we go",
+    "id": "caption-reveal",
+    "model": "jev-1.14.0",
+    "pairScore": 1
+  },
+  {
+    "note": "Let this moment hang",
+    "id": "moment",
+    "model": "jev-1.14.0",
+    "pairScore": 0.99
+  },
+  {
+    "note": "Show more of the surroundings",
+    "id": "look-around",
+    "model": "jev-1.14.0",
+    "pairScore": 0.72
+  },
+  {
+    "note": "Make the camera come closer",
+    "id": "closer",
+    "model": "jev-1.14.0",
+    "pairScore": 1
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/AdamBerri/video-vocab/main/docs/studies.schema.json",
+  "title": "Frame Tricks motion studies",
+  "type": "array",
+  "minItems": 1,
+  "items": { "$ref": "#/$defs/study" },
+  "$defs": {
+    "study": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","family","label","description","beats","prompt","links","page","key","aliases","fresh"],
+      "properties": {
+        "id": { "type":"string","pattern":"^[a-z][a-z0-9-]+$" },
+        "title": { "type":"string","minLength":1 },
+        "family": { "type":"string","minLength":1 },
+        "label": { "type":"string","minLength":1,"description":"The adjustable property in this example." },
+        "description": { "type":"string","minLength":1 },
+        "beats": {
+          "type":"array","minItems":3,"maxItems":3,
+          "description":"Ordered pause points. Multiply the first element of each pair by the loop duration to obtain seconds.",
+          "items": {
+            "type":"array","minItems":2,"maxItems":2,
+            "prefixItems":[
+              { "type":"number","exclusiveMinimum":0,"exclusiveMaximum":1 },
+              { "type":"string","minLength":1 }
+            ]
+          }
+        },
+        "prompt": { "type":"string","minLength":1 },
+        "links": {
+          "type":"array","minItems":1,
+          "description":"Each pair gives a label and a URL. The last entry opens the exact drawing code.",
+          "items":{
+            "type":"array","minItems":2,"maxItems":2,
+            "prefixItems":[
+              { "type":"string","minLength":1 },
+              { "type":"string","format":"uri","pattern":"^https://" }
+            ]
+          }
+        },
+        "page": { "type":"string","format":"uri","pattern":"^https://github.com/AdamBerri/video-vocab/blob/main/docs/studies/" },
+        "key": { "type":"string","description":"Combined local search text." },
+        "aliases": { "type":"string","description":"Extra words used to find the study." },
+        "fresh": { "type":"boolean","description":"Whether this study belongs to the latest collection." }
+      }
+    }
+  }
+}

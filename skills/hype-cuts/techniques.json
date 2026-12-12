@@ -1,0 +1,619 @@
+{
+  "arc-of-motion": {
+    "name": "Arc of motion",
+    "definition": "A curved trajectory that gives a move an organic or rotational path.",
+    "prompt": "Move the active icon in a smooth arc around the heading. Start low on the left, rise above the type, then settle on the right. Keep the heading stationary throughout.",
+    "source": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+    "origin": "Launch adaptation",
+    "pair": "arc-or-straight",
+    "searchTerms": "move object curved path across screen orbit badge"
+  },
+  "before-and-after": {
+    "name": "Before-and-after",
+    "definition": "A comparison of a starting condition and its resulting state.",
+    "prompt": "Record the same task in the old and new interface. Match the crop and the starting state. Replay the action in the new version, then hold on the step that disappeared.",
+    "source": "https://promer.ai/blog/different-styles-of-ugc-ads",
+    "origin": "Launch adaptation",
+    "searchTerms": "compare versions same shot visible difference show fix improvement"
+  },
+  "card-stack": {
+    "name": "Card stack",
+    "definition": "Overlapping cards or windows make a sequence or quantity visible.",
+    "prompt": "Begin with a single legible card. Add the next two at short intervals, leaving a small lip of each previous card visible. Land square on the last one.",
+    "origin": "Launch video"
+  },
+  "center-framing": {
+    "name": "Center framing",
+    "definition": "The subject sits on the central axis of the frame.",
+    "prompt": "Center the active panel on the vertical axis. Move neighboring cards past its edges while the selected card stays sharp and readable in the middle.",
+    "source": "https://beverlyboy.com/filmmaking/what-is-center-composition/",
+    "origin": "Launch adaptation",
+    "pair": "placement",
+    "searchTerms": "product placement align subject sits center middle symmetry composition"
+  },
+  "clipping-mask": {
+    "name": "Clipping mask",
+    "definition": "The visible area of a base layer limits what shows on a layer above it.",
+    "prompt": "Place the working demo inside the shape of the brand mark. Expand the mask from the center until the demo fills the screen, keeping the action continuous behind it.",
+    "source": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html",
+    "origin": "Launch adaptation",
+    "pair": "mask",
+    "searchTerms": "picture inside shape mask image through silhouette alpha matte"
+  },
+  "contrast-by-weight": {
+    "name": "Contrast by weight",
+    "definition": "A change in font weight gives one part of a line more emphasis.",
+    "prompt": "Keep the body in regular weight and transition just the number to bold when the chart reaches its value.",
+    "source": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+    "origin": "Video Vocab",
+    "pair": "weight-or-tracking",
+    "searchTerms": "stronger headline bolder weight text heavy accent contrast readability"
+  },
+  "drawn-callout": {
+    "name": "Drawn callout",
+    "definition": "A hand-drawn shape or line points out a specific detail.",
+    "prompt": "Trace one loose circle around the missed detail. Hold on the mark for a beat, then replay the same action with the fix in place.",
+    "origin": "Launch video"
+  },
+  "dutch-angle": {
+    "name": "Dutch angle",
+    "definition": "Roll the camera so that the horizon runs diagonally across the image.",
+    "prompt": "Roll the framing clockwise by about twelve degrees during the reveal.",
+    "source": "https://klakix.com/blog/dutch-angle",
+    "origin": "Video Vocab",
+    "pair": "dutch-or-level",
+    "searchTerms": "tilted slanted off balance framing perspective tension"
+  },
+  "early-branding": {
+    "name": "Early branding",
+    "definition": "Brand identification placed near the start inside the scene or message.",
+    "prompt": "Put the brand mark on the first control that enters the frame. Keep that mark visible as the other controls change into the live interface.",
+    "source": "https://support.google.com/google-ads/answer/14783551?hl=en",
+    "origin": "Launch adaptation"
+  },
+  "emphasis-by-scale": {
+    "name": "Scale emphasis",
+    "definition": "An element grows relative to surrounding elements to direct the eye.",
+    "prompt": "Start with equal-sized cards. Enlarge only the active one by a third. Shrink it to its original size as the next one reaches the center.",
+    "origin": "Launch video"
+  },
+  "end-card": {
+    "name": "End card",
+    "definition": "A designed final composition for the brand, message, and requested action.",
+    "prompt": "Clear the demo after the final click. Bring the logo and a single action line into the center. Hold both still for the final two seconds.",
+    "source": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+    "origin": "Launch adaptation"
+  },
+  "extreme-close-up": {
+    "name": "Extreme close-up",
+    "definition": "Fill the frame with a small detail of the subject.",
+    "prompt": "Cut from the full workspace to the pixels of one changing value. Crop out every surrounding control and hold the enlarged result for half a second.",
+    "source": "https://flashboards.yaroflasher.com/learn/camera-shots/extreme-close-up/",
+    "origin": "Launch adaptation",
+    "pair": "wide-or-extreme",
+    "searchTerms": "tight framing isolate detail hide set environment crop"
+  },
+  "fill-the-frame": {
+    "name": "Fill the frame",
+    "definition": "The subject occupies most of the image, leaving little surrounding context.",
+    "prompt": "Push into the launch title until its letterforms extend past all four edges. Cut at maximum coverage, keeping the dominant color continuous into the next shot.",
+    "source": "https://www.adobe.com/creativecloud/photography/technique/fill-the-frame.html",
+    "origin": "Launch adaptation",
+    "pair": "space",
+    "searchTerms": "close crop maximum screen space subject fills frame"
+  },
+  "foreground-wipe": {
+    "name": "Foreground wipe",
+    "definition": "A close object covers the view and conceals the cut to the next shot.",
+    "prompt": "Move a solid foreground panel across the lens. Cut to the next screen at full coverage, then let the same edge keep moving to reveal the new interface.",
+    "source": "https://howtofilmschool.com/dictionary/foreground-wipe/",
+    "origin": "Launch adaptation",
+    "pair": "hidden-cut",
+    "searchTerms": "disappear conceal edit cut movement overlap passing object occlusion"
+  },
+  "frame-within-a-frame": {
+    "name": "Frame within a frame",
+    "definition": "A foreground opening creates a second border around the subject inside the shot.",
+    "prompt": "Open through the boundary of a device or doorway. Center the action in that opening and keep the frame edges visible as the subject moves behind them.",
+    "source": "https://lessonbucket.com/filmmaking/shot-composition/staging/frame-within-frame/",
+    "origin": "Launch adaptation",
+    "pair": "guides",
+    "searchTerms": "frame subject doorway guide eye focus visual border"
+  },
+  "graphic-match-cut": {
+    "name": "Graphic match cut",
+    "definition": "A cut connects images through a shared shape, size, or position.",
+    "prompt": "Keep a distinctive shape or number the same size and position across the cut. Replace its surroundings in one frame, hold the shared outline steady and then resume the motion.",
+    "source": "https://www.studiobinder.com/blog/match-cuts-creative-transitions-examples/",
+    "origin": "Launch adaptation",
+    "studio": "Center the spinning record. Cut directly to the jog wheel at the same diameter and center point, then pull back to reveal the player.",
+    "pair": "match-or-morph",
+    "searchTerms": "match shapes align circle round object transformation object match visual continuity"
+  },
+  "grouped-motion": {
+    "name": "Grouped motion",
+    "definition": "Related interface elements move together to read as a single unit.",
+    "prompt": "Slide the thumbnail, title, and metadata together as the card reorders.",
+    "source": "https://m3.material.io/styles/motion/transitions/applying-transitions",
+    "origin": "Video Vocab",
+    "pair": "stagger-or-group",
+    "searchTerms": "multiple cards move together slide onto screen block card group multiple screens"
+  },
+  "headline-hook": {
+    "name": "Headline hook",
+    "definition": "An on-screen headline establishes the benefit or open question before the rest of the edit.",
+    "prompt": "Start on the in-use product with “Pack for two days in one pouch” centered above it for the opening second.",
+    "source": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+    "origin": "Video Vocab",
+    "pair": "hook-question-answer",
+    "searchTerms": "opening attention grab audience watch first seconds curiosity reason"
+  },
+  "highlight-span": {
+    "name": "Moving highlight",
+    "definition": "One word, phrase or active step gets a distinct color or background highlight.",
+    "prompt": "Start with a neutral line. Highlight the current word or action with one strong color. Restore it to neutral as focus moves to the next step.",
+    "origin": "Launch video"
+  },
+  "insert-shot": {
+    "name": "Insert shot",
+    "definition": "Cut in to a specific detail that belongs to the scene's main action.",
+    "prompt": "Interrupt the wide demo with a tight shot of the finger tapping the control. Return to the original framing as the interface responds.",
+    "source": "https://flashboards.yaroflasher.com/learn/camera-shots/insert-shot/",
+    "origin": "Launch adaptation",
+    "pair": "detail-or-reaction",
+    "searchTerms": "quick close detail cut focus object action notice"
+  },
+  "integrated-branding": {
+    "name": "Integrated branding",
+    "definition": "Brand cues placed within the story through the product, package, or spoken name.",
+    "prompt": "Hold the logo on the mailer for 12 frames as the creator opens it. Sync the spoken brand name with the product lifting out.",
+    "source": "https://support.google.com/google-ads/answer/14783551?hl=en",
+    "origin": "Video Vocab"
+  },
+  "intertitle": {
+    "name": "Intertitle",
+    "definition": "A brief standalone text card separates two shots.",
+    "prompt": "Break the action with a two-word card. Hold it just long enough to read, then cut to the consequence of the action.",
+    "origin": "Launch video"
+  },
+  "kinetic-typography": {
+    "name": "Kinetic typography",
+    "definition": "Text whose motion conveys the rhythm, hierarchy, or meaning of the message.",
+    "prompt": "Land “faster” on the drum hit, compress its tracking during the impact, and let the rest of the sentence settle.",
+    "source": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-1",
+    "origin": "Video Vocab",
+    "studio": "Set BREAK, THE and SILENCE in heavy upright type. Give each word its own beat, push the previous word out with the next and hold SILENCE long enough to read."
+  },
+  "leading-lines": {
+    "name": "Leading lines",
+    "definition": "Lines in the scene steer attention toward a subject or vanishing point.",
+    "prompt": "Angle the table rows toward the selected result. Move down the converging lines and stop with the target cell sharp at their meeting point.",
+    "source": "https://flashboards.yaroflasher.com/learn/composition/leading-lines/",
+    "origin": "Launch adaptation",
+    "pair": "guides",
+    "searchTerms": "direct guide viewer eye toward focus perspective convergence"
+  },
+  "locked-off-shot": {
+    "name": "Locked-off shot",
+    "definition": "The viewpoint is fixed relative to the scene for the entire shot.",
+    "prompt": "Lock the camera and the crop before the first edit. Change only the content inside the active panel, keeping its edges in exactly the same position.",
+    "source": "https://help.runwayml.com/hc/en-us/articles/48324313115155-Image-to-Video-Prompting-Guide",
+    "origin": "Launch adaptation"
+  },
+  "logo-lockup": {
+    "name": "Logo lockup",
+    "definition": "The fixed final arrangement of a brand symbol and accompanying type.",
+    "prompt": "Resolve the animation to the approved icon-left lockup and hold it without further motion.",
+    "source": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+    "origin": "Video Vocab"
+  },
+  "logo-reveal": {
+    "name": "Logo reveal",
+    "definition": "A visible sequence assembles or uncovers a logo and resolves to the final mark.",
+    "prompt": "Draw the icon stroke, reveal the wordmark behind it, then hold the supplied final logo exactly.",
+    "source": "https://www.renderforest.com/blog/how-to-animate-logo",
+    "origin": "Video Vocab"
+  },
+  "low-key-lighting": {
+    "name": "Low-key lighting",
+    "definition": "Low-key lighting leaves much of the image in shadow with a few deliberate bright areas.",
+    "prompt": "Flag the fill and use a narrow side light. Let the background fall dark while a strip of light catches the label.",
+    "source": "https://www.creativepadmedia.com/low-key-photography-tutorial-and-lighting-set-up/",
+    "origin": "Video Vocab",
+    "pair": "key",
+    "searchTerms": "moody dark lighting dramatic shadows cinematic contrast"
+  },
+  "magnifier": {
+    "name": "Magnifier",
+    "definition": "A local lens enlarges a small part of an otherwise unchanged screen.",
+    "prompt": "Keep the entire page still. Move a round lens over the target, double the detail inside it and release the lens after the click.",
+    "origin": "Launch video"
+  },
+  "monochrome": {
+    "name": "Monochrome",
+    "definition": "A single hue, or a scale of grays, carries the whole image.",
+    "prompt": "Convert the opening footage to black and white. Keep the midtones separated so details remain visible, then introduce the first accent color on the feature reveal.",
+    "source": "https://shotkit.com/monochrome-photography/",
+    "origin": "Launch adaptation",
+    "pair": "tone",
+    "searchTerms": "color palette black white grayscale desaturated signature look"
+  },
+  "motion-blur": {
+    "name": "Motion blur",
+    "definition": "Motion during an exposure leaves a continuous streak along the direction of travel.",
+    "prompt": "Give the moving ball a short horizontal blur proportional to its speed. Keep the background sharp.",
+    "source": "https://www.adobe.com/creativecloud/photography/technique/motion-blur.html",
+    "origin": "Video Vocab",
+    "pair": "shutter",
+    "searchTerms": "fast moving object streak visible path speed blur"
+  },
+  "motion-path": {
+    "name": "Motion path",
+    "definition": "The visible trajectory an animated layer follows through space.",
+    "prompt": "Guide the paper coupon through a shallow S-curve before it docks in the CTA area.",
+    "source": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+    "origin": "Video Vocab",
+    "pair": "arc-or-straight",
+    "searchTerms": "move badge icon across screen route trajectory flowing"
+  },
+  "motion-trail": {
+    "name": "Motion trail",
+    "definition": "Fading shapes or echoes show where a moving object just was.",
+    "prompt": "Leave two fading silhouettes behind the passing star, spaced two frames apart, and clear them on the hold.",
+    "source": "https://www.youtube.com/watch?v=eB24MMeiz28",
+    "origin": "Video Vocab",
+    "pair": "smear-or-trail",
+    "searchTerms": "fast object direction streak track readable trajectory"
+  },
+  "negative-space": {
+    "name": "Negative space",
+    "definition": "An uncluttered area around the subject helps define its shape or leaves room for type.",
+    "prompt": "Move the working interface into the right half. Leave the left half clear for a two-line claim and keep the pointer out of that space until the words disappear.",
+    "source": "https://digital-photography-school.com/negative-space-in-photography/",
+    "origin": "Launch adaptation",
+    "pair": "space",
+    "searchTerms": "leave breathing room headline empty area margins for copy"
+  },
+  "odometer": {
+    "name": "Number counter",
+    "definition": "Numerals change in sequence toward a specific finishing value.",
+    "prompt": "Keep the label and digit widths fixed. Ease through the values, snap to the exact final number and hold it for half a second.",
+    "origin": "Launch video"
+  },
+  "over-the-shoulder-shot": {
+    "name": "Over-the-shoulder shot",
+    "definition": "Frame the subject from behind a person so their shoulder anchors the near foreground.",
+    "prompt": "Film the working laptop from behind its user. Keep a soft shoulder along the near edge, then cut into the sharp screen at the first keystroke.",
+    "source": "https://www.adobe.com/creativecloud/video/production/cinematography/camera-shots-and-angles/over-the-shoulder-shot.html",
+    "origin": "Launch adaptation",
+    "pair": "pov-or-shoulder",
+    "searchTerms": "viewer perspective experience in use workspace desk"
+  },
+  "overhead-shot": {
+    "name": "Overhead shot",
+    "definition": "Put the camera directly above the scene and look down on its layout.",
+    "prompt": "Cut from the front of the device to a straight-down view of the workspace. Keep the sides of the device parallel to the frame. Tap the control from below and cut into the matching view inside the app.",
+    "source": "https://imaginode.ai/en/cinematic-techniques/camera-angles/overhead-shot",
+    "origin": "Launch adaptation",
+    "pair": "high-or-top",
+    "searchTerms": "arrangement layout desk table organized top down camera everything arranged workspace plan layout"
+  },
+  "overlay-card": {
+    "name": "Floating UI",
+    "definition": "A separate interface card is composited over live action or another layer.",
+    "prompt": "Find a clear area beside the subject. Float a single interface card there at reading size, then remove it as the subject acts.",
+    "origin": "Launch video"
+  },
+  "palette-switch": {
+    "name": "Palette change",
+    "definition": "An entire use case or scene switches to another color palette while reusing the layout.",
+    "prompt": "Keep the headline and crop fixed across three examples. Give each example a different background and accent pair. Switch both colors on the cut.",
+    "origin": "Launch video"
+  },
+  "particle-breakup": {
+    "name": "Particle breakup",
+    "definition": "A solid shape or chart splits into a field of individual points.",
+    "prompt": "Build the silhouette from dots. Release the outer points first. Preserve the center briefly so the first shape remains readable, then assemble the next one.",
+    "origin": "Launch video"
+  },
+  "per-character-animation": {
+    "name": "Per-character animation",
+    "definition": "Individual glyphs receive different timing or transforms within one text layer.",
+    "prompt": "Raise the brand letters by 16 px in sequence at two-frame offsets, then settle them on the same baseline.",
+    "source": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+    "origin": "Video Vocab",
+    "pair": "letters-or-lines",
+    "searchTerms": "reveal letters sentence over time letter by letter"
+  },
+  "per-line-reveal": {
+    "name": "Per-line reveal",
+    "definition": "Whole lines enter sequentially as units.",
+    "prompt": "Reveal the headline, then the evidence line 220 ms later, keeping both left-aligned.",
+    "source": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+    "origin": "Video Vocab",
+    "pair": "letters-or-lines",
+    "searchTerms": "reveal headline sentence over time one line after another"
+  },
+  "perspective-warp": {
+    "name": "Perspective warp",
+    "definition": "A flat layout bends or stretches toward a common vanishing point.",
+    "prompt": "Pin one point inside the frame. Pull both outer edges of the layout toward it, send the camera through the opening and straighten the grid as the next screen arrives.",
+    "origin": "Launch video"
+  },
+  "pixel-scatter": {
+    "name": "Point animation",
+    "definition": "Separate small marks move independently as the image changes shape.",
+    "prompt": "Treat the marks as individual elements. Move the outside points first, let the center follow and settle each point on its new location with a short ease-out.",
+    "origin": "Launch video"
+  },
+  "polarity-switch": {
+    "name": "Dark-to-light cut",
+    "definition": "Cut between a predominantly dark scene and a predominantly light one, in either direction.",
+    "prompt": "Hold the focal point steady. Cut straight from a near-black field to a near-white one. Reverse the text color and keep the same optical center.",
+    "origin": "Launch video"
+  },
+  "product-close-up": {
+    "name": "Product close-up",
+    "definition": "A tight view that lets the audience inspect a feature or material.",
+    "prompt": "Enlarge one real control until it fills most of the frame. Show its initial state, activate it once and hold on the changed label before pulling back.",
+    "source": "https://resources.rework.com/libraries/ecommerce-growth/product-photography-video",
+    "origin": "Launch adaptation"
+  },
+  "product-demo": {
+    "name": "Product demo",
+    "definition": "An explanation built around seeing the product perform rather than hearing a feature list.",
+    "prompt": "Show one task in the working interface. Keep the pointer visible through the click and hold the resulting change in the same crop long enough to read.",
+    "source": "https://fractosolutions.com/blog/types-of-product-videos-that-sell/",
+    "origin": "Launch adaptation",
+    "pair": "how-or-show",
+    "searchTerms": "prove product capability benefits show tool working how it works walk through"
+  },
+  "product-reveal": {
+    "name": "Product reveal",
+    "definition": "A sequence that withholds the full product until a deliberate disclosure beat.",
+    "prompt": "Start tight on the edge of the package and pull back on the music accent to reveal the complete kit.",
+    "source": "https://promer.ai/blog/different-styles-of-ugc-ads",
+    "origin": "Video Vocab"
+  },
+  "product-walkthrough": {
+    "name": "Product walkthrough",
+    "definition": "A sequenced tour through a specific user task in the interface.",
+    "prompt": "Open sample record #36, select Export, choose CSV, then hold on the saved file appearing in the download list for two seconds.",
+    "source": "https://www.moonb.io/blog/saas-product-demo-video",
+    "origin": "Video Vocab"
+  },
+  "progressive-funnel": {
+    "name": "Progressive filtering",
+    "definition": "Several items visibly narrow to a surviving subset or a single result.",
+    "prompt": "Arrange the options in a grid. Dim the rejected items, close the gaps around the survivors, then expand the final choice in place.",
+    "origin": "Launch video"
+  },
+  "pull-back": {
+    "name": "Pullback",
+    "definition": "The view widens from a detail to reveal the surrounding composition.",
+    "prompt": "Fill the frame with one useful detail. Widen the view until the entire workspace is visible. Keep that first detail in the same part of the frame throughout.",
+    "origin": "Launch video"
+  },
+  "punch-in": {
+    "name": "Punch-in",
+    "definition": "A quick editorial move to a tighter crop for a detail or reaction.",
+    "prompt": "Cut directly from the full interface to a 150% crop centered on the newly populated total, then hold this crop for 12 frames.",
+    "source": "https://skilledcut.com/glossary/punch-in/",
+    "origin": "Video Vocab",
+    "pair": "glide-or-punch",
+    "searchTerms": "highlight button click enlarge control improve visibility draw attention zoom button control export command"
+  },
+  "push-transition": {
+    "name": "Push transition",
+    "definition": "An incoming shot slides the outgoing shot off the opposite side of the frame.",
+    "prompt": "Push the cool shot in from the left and move the warm shot right at the same speed. Keep their edges touching.",
+    "source": "https://morphic.com/ai-glossary/wipe",
+    "origin": "Video Vocab",
+    "pair": "edge",
+    "searchTerms": "enter from side slide horizontally next shot push scene new scene enters side"
+  },
+  "question-hook": {
+    "name": "Question hook",
+    "definition": "An opening question that frames the specific problem the following shots answer.",
+    "prompt": "Put “Why is this export blurry?” over the flawed result, then resolve it with a settings demo.",
+    "source": "https://notyourdadsmedia.com/blog/tiktok-hooks",
+    "origin": "Video Vocab",
+    "pair": "hook-question-answer",
+    "searchTerms": "opening curiosity audience attention reason keep watching"
+  },
+  "reaction-shot": {
+    "name": "Reaction shot",
+    "definition": "Cut to the visible response of someone observing a moment in the scene.",
+    "prompt": "Cut from the opening product to the viewer's expression, then back to the result.",
+    "source": "https://flashboards.yaroflasher.com/learn/camera-shots/reaction-shot/",
+    "origin": "Video Vocab",
+    "pair": "detail-or-reaction",
+    "searchTerms": "person response surprise reveal reaction expression"
+  },
+  "revolution": {
+    "name": "Revolution",
+    "definition": "Revolution carries an object around an external axis or point.",
+    "prompt": "Orbit the small disc once around the center marker. Keep the notch pointing upward throughout.",
+    "source": "https://keydifferences.com/difference-between-rotation-and-revolution.html",
+    "origin": "Video Vocab",
+    "pair": "orbit",
+    "searchTerms": "rotating shapes orbit center object turns around turn shape center"
+  },
+  "rotation": {
+    "name": "Rotation",
+    "definition": "Rotation turns an object around its own axis.",
+    "prompt": "Rotate the marked disc one full turn about its own center. Lock the center in place.",
+    "source": "https://blender.stackexchange.com/questions/193871/how-to-utilize-local-rotation-axis-with-animation-nodes",
+    "origin": "Video Vocab",
+    "pair": "orbit",
+    "searchTerms": "rotate spinning shape turn object rotate shape axis"
+  },
+  "scale-transition": {
+    "name": "Scale transition",
+    "definition": "A view grows or shrinks during a state change, sometimes combined with a fade.",
+    "prompt": "Scale the confirmation panel from 96% to its final size while the background stays fixed.",
+    "source": "https://m3.material.io/styles/motion/transitions",
+    "origin": "Video Vocab",
+    "pair": "remember-the-card",
+    "searchTerms": "continuity screens keep orientation zoom through state changes"
+  },
+  "screen-recording-proof": {
+    "name": "Screen-recording proof",
+    "definition": "A captured workflow used as the evidence for a software claim.",
+    "prompt": "Record the same record from import through validation in one take and leave the status label legible.",
+    "source": "https://reugc.com/blog/ugc-ad-examples",
+    "origin": "Video Vocab"
+  },
+  "sequence-build": {
+    "name": "Progressive build",
+    "definition": "New elements arrive in stages until the viewer can see the whole structure.",
+    "prompt": "Introduce one element at full size. Move it into position and add the remaining pieces one step at a time. Pause on the completed structure before moving on.",
+    "origin": "Launch video"
+  },
+  "shared-element": {
+    "name": "Shared element",
+    "definition": "A recognizable object persists visually while its surrounding screen changes.",
+    "prompt": "Carry the same profile photo from the list row to the detail header while the surrounding UI transitions.",
+    "source": "https://m3.material.io/blog/android-material-motion",
+    "origin": "Video Vocab",
+    "pair": "remember-the-card",
+    "searchTerms": "orient viewer transitions between screens common anchor continuity"
+  },
+  "split-screen-proof": {
+    "name": "Split-screen proof",
+    "definition": "Concurrent views that make an aligned comparison or demonstration easier to verify.",
+    "prompt": "Place the input and output side by side. Trigger the action once, keep the original request visible and let the result build in the other half.",
+    "source": "https://reugc.com/blog/ugc-ad-examples",
+    "origin": "Launch adaptation",
+    "pair": "proof-two-ways",
+    "searchTerms": "claim proof evidence results compare show outcome"
+  },
+  "stagger": {
+    "name": "Stagger",
+    "definition": "Repeated elements receive the same action at intentionally different start times.",
+    "prompt": "Bring in the three benefit cards 80 ms apart while each uses the same rise and fade.",
+    "source": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-3",
+    "origin": "Video Vocab",
+    "pair": "stagger-or-group",
+    "searchTerms": "sequential offset entries multiple cards appear screen rhythm"
+  },
+  "subject-swap": {
+    "name": "Subject swap",
+    "definition": "The central subject is replaced while the setting remains recognizable.",
+    "prompt": "Repeat the same action in a locked composition. Exchange only the performer at the midpoint of a gesture, preserving the background, timing and eye line.",
+    "origin": "Launch adaptation"
+  },
+  "surprise-hook": {
+    "name": "Surprise hook",
+    "definition": "An opening beat built around an unexpected image, action, or result.",
+    "prompt": "Start on the strangest finished output of the tool. Cut to a close reaction and then widen to show the person and the unexpected result together. Reveal the product name only after the audience has seen the effect.",
+    "source": "https://ads.tiktok.com/business/en/creative-codes",
+    "origin": "Launch adaptation"
+  },
+  "symbol-assembly": {
+    "name": "Symbol assembly",
+    "definition": "Separate graphic pieces move into the final approved brand symbol.",
+    "prompt": "Slide the three supplied icon parts together over twelve frames and hold the exact assembled symbol on the final beat.",
+    "source": "https://www.renderforest.com/blog/how-to-animate-logo",
+    "origin": "Video Vocab"
+  },
+  "talking-head-demo": {
+    "name": "Talking-head demo",
+    "definition": "A presenter explains the use case to camera while the edit cuts to product evidence.",
+    "prompt": "Let the presenter explain one specific feature to camera. Cut to a screen recording of the action while the sentence continues. Return to the presenter as the finished result appears alongside them.",
+    "source": "https://www.nexscope.ai/blog/tiktok-product-video-ideas-ecommerce-brands-can-test",
+    "origin": "Launch adaptation"
+  },
+  "text-match": {
+    "name": "Text match",
+    "definition": "Identical wording connects a message or request across screens.",
+    "prompt": "Choose one distinctive phrase as an anchor. Show it in the input, then cut to its destination with spelling and line breaks intact. Let the reply enter only after the phrase is legible.",
+    "origin": "Launch video"
+  },
+  "text-overlay": {
+    "name": "Text overlay",
+    "definition": "Copy composited over footage to add information or steer attention.",
+    "prompt": "Place “Fits a 15-inch laptop” beside the bag as the laptop slides inside.",
+    "source": "https://ads.tiktok.com/business/en/blog/creative-best-practices-top-performing-ads",
+    "origin": "Video Vocab"
+  },
+  "type-hierarchy": {
+    "name": "Type hierarchy",
+    "definition": "Differences in size, weight, position, or timing establish reading order.",
+    "prompt": "Hold the benefit at the largest size and bring in the smaller product name after the viewer can read it.",
+    "source": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+    "origin": "Video Vocab"
+  },
+  "typewriter-reveal": {
+    "name": "Typewriter reveal",
+    "definition": "Letter by letter",
+    "prompt": "Reveal “Take it slow” one character at a time across 1.2 s. Anchor the full text block so the letters stay in place.",
+    "origin": "Comparisons",
+    "pair": "caption-reveal",
+    "searchTerms": "typing sentence appears over time live letters"
+  },
+  "ui-state-change": {
+    "name": "UI state change",
+    "definition": "Visible before-and-after states demonstrate the result of an interface action.",
+    "prompt": "Hold on “Queued,” click once, and keep “Sent” visible long enough to read.",
+    "source": "https://cursorclip.com/blog/how-to-make-a-saas-demo-video/",
+    "origin": "Video Vocab"
+  },
+  "vertical-track": {
+    "name": "Vertical tracking",
+    "definition": "The camera travels up or down a stationary surface following its details.",
+    "prompt": "Frame one edge of the product tightly. Track vertically along it, bringing the working details into view one at a time. Stop on the first interactive control.",
+    "origin": "Launch video"
+  },
+  "visual-hook": {
+    "name": "Visual hook",
+    "definition": "An opening action or image that communicates why to keep watching at a glance.",
+    "prompt": "Open on one oversized number that captures the product benefit. Repeat the number in three different textures at the same position in quick succession. Reveal what the number measures on the first product screen.",
+    "source": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+    "origin": "Launch adaptation"
+  },
+  "whip-pan-transition": {
+    "name": "Whip-pan transition",
+    "definition": "Fast camera pans on adjacent shots create motion blur that hides the edit.",
+    "prompt": "Exit the setup shot on a fast rightward pan and enter the product shot moving right at the same apparent speed.",
+    "source": "https://www.wevideo.com/blog/for-work/7-easy-camera-transitions-to-enhance-your-videos",
+    "origin": "Video Vocab",
+    "studio": "Sweep the camera right through the word READY. Swap to the product during the fastest four frames, keep the streaks moving left, then brake on the player.",
+    "pair": "hidden-cut",
+    "searchTerms": "motion hides edit fast swipe disappear blur transition whip camera motion hides abrupt transition"
+  },
+  "wipe-transition": {
+    "name": "Wipe transition",
+    "definition": "A moving boundary replaces one shot with another while the views can stay still.",
+    "prompt": "Reveal the cool setup with a straight edge traveling left to right. Keep both product shots stationary.",
+    "source": "https://morphic.com/ai-glossary/wipe",
+    "origin": "Video Vocab",
+    "pair": "edge",
+    "searchTerms": "bring next shot across from side wipe boundary"
+  },
+  "word-by-word-reveal": {
+    "name": "Word-by-word reveal",
+    "definition": "One whole word at a time",
+    "prompt": "Reserve the full line of text first. Bring each word on separately from left to right. Give the newest word an accent color and return the preceding word to white without shifting its position.",
+    "origin": "Launch adaptation",
+    "pair": "caption-reveal",
+    "searchTerms": "whole words sequential text reveal"
+  },
+  "write-on": {
+    "name": "Write-on",
+    "definition": "An animated stroke creates the appearance of drawing or writing in real time.",
+    "prompt": "Write the check mark across the receipt in one accelerating pen stroke.",
+    "source": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+    "origin": "Video Vocab",
+    "pair": "draw-or-reveal",
+    "searchTerms": "draw logo strokes line by line trace mark title line logo progressive lettering"
+  },
+  "zoom-in": {
+    "name": "Zoom in",
+    "definition": "Enlarge the view",
+    "prompt": "Over 1.2 s zoom from a medium view to a tighter view, keeping the subject centered. For flat footage, animate scale from 100% to 135% if resolution permits.",
+    "origin": "Comparisons",
+    "pair": "closer",
+    "searchTerms": "bring camera closer to subject enlarge detail"
+  }
+}

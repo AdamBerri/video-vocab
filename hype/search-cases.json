@@ -1,0 +1,624 @@
+{
+  "requests": [
+    {
+      "query": "turn a waveform into text",
+      "accept": [
+        "waveform-to-wordmark"
+      ]
+    },
+    {
+      "query": "make the UI feel fast",
+      "accept": [
+        "follow-the-wire",
+        "interface-tracking-shot",
+        "zoom-to-the-thumb-zone",
+        "cursor-magnifier"
+      ]
+    },
+    {
+      "query": "hide a cut",
+      "accept": [
+        "practical-wipe",
+        "push-through-the-title",
+        "logo-as-aperture",
+        "preview-breakout"
+      ]
+    },
+    {
+      "query": "make the logo pop",
+      "accept": [
+        "partner-lockup",
+        "logo-to-launcher",
+        "ransom-note-assembly",
+        "animated-wordmark"
+      ]
+    },
+    {
+      "query": "show a bunch of features fast",
+      "accept": [
+        "feature-reel",
+        "calendar-track",
+        "tilted-feature-wall",
+        "checklist-montage"
+      ]
+    },
+    {
+      "query": "show how much time we save",
+      "accept": [
+        "countdown-to-zero"
+      ]
+    },
+    {
+      "query": "zoom out from the product",
+      "accept": [
+        "responsive-pullback",
+        "reveal-the-editor",
+        "pull-back-to-the-campaign",
+        "expanding-canvas"
+      ]
+    },
+    {
+      "query": "sync to music",
+      "accept": [
+        "cut-to-the-beat"
+      ]
+    },
+    {
+      "query": "on the beat",
+      "accept": [
+        "cut-to-the-beat"
+      ]
+    },
+    {
+      "query": "show multiple use cases",
+      "accept": [
+        "color-coded-use-cases",
+        "parallel-phrasing",
+        "checklist-montage"
+      ]
+    },
+    {
+      "query": "stop scrolling",
+      "accept": [
+        "reverse-angle-surprise",
+        "alert-pileup",
+        "keycap-typography",
+        "pool-to-turntable",
+        "verb-reversal"
+      ]
+    },
+    {
+      "query": "show the problem first",
+      "accept": [
+        "alert-pileup",
+        "setup-and-reversal",
+        "complexity-reset",
+        "question-cascade"
+      ]
+    },
+    {
+      "query": "whip zoom",
+      "accept": [
+        "whip-zoom"
+      ]
+    },
+    {
+      "query": "speed ramp",
+      "accept": [
+        "speed-ramp"
+      ]
+    },
+    {
+      "query": "before and after",
+      "accept": [
+        "marked-up-comparison",
+        "synchronized-restyle",
+        "wireframe-to-final",
+        "live-article-swap"
+      ]
+    },
+    {
+      "query": "count down to zero",
+      "accept": [
+        "countdown-to-zero"
+      ]
+    },
+    {
+      "query": "notion waveform",
+      "accept": [
+        "waveform-to-wordmark"
+      ]
+    },
+    {
+      "query": "split screen",
+      "accept": [
+        "split-screen-proof"
+      ]
+    },
+    {
+      "query": "graphic match cut",
+      "accept": [
+        "graphic-match-cut"
+      ]
+    },
+    {
+      "query": "kinetic typography",
+      "accept": [
+        "kinetic-typography"
+      ]
+    },
+    {
+      "query": "logo reveal",
+      "accept": [
+        "logo-reveal",
+        "logo-lockup"
+      ]
+    },
+    {
+      "query": "let me see the cursor better",
+      "accept": [
+        "cursor-magnifier",
+        "hero-toggle"
+      ]
+    },
+    {
+      "query": "put the app next to a talking head",
+      "accept": [
+        "presenter-displacement",
+        "live-article-swap"
+      ]
+    },
+    {
+      "query": "reveal the product through the logo",
+      "accept": [
+        "logo-as-aperture",
+        "logo-to-launcher"
+      ]
+    },
+    {
+      "query": "go from dark mode to light mode",
+      "accept": [
+        "polarity-cut",
+        "complexity-reset"
+      ]
+    },
+    {
+      "query": "transform data into particles",
+      "accept": [
+        "data-disassembly"
+      ]
+    },
+    {
+      "query": "fly through a spreadsheet",
+      "accept": [
+        "vanishing-point-transition"
+      ]
+    },
+    {
+      "query": "I'm launching on mobile and desktop",
+      "accept": [
+        "responsive-pullback",
+        "make-room-for-proof"
+      ]
+    },
+    {
+      "query": "show a notification turning into a chat",
+      "accept": [
+        "notification-to-conversation"
+      ]
+    },
+    {
+      "query": "highlight each word as it appears",
+      "accept": [
+        "moving-word-highlight"
+      ]
+    },
+    {
+      "query": "go from wireframe to finished design",
+      "accept": [
+        "wireframe-to-final"
+      ]
+    },
+    {
+      "query": "connect a click to the result",
+      "accept": [
+        "decision-close-up",
+        "suspense-intertitle",
+        "hero-toggle"
+      ]
+    },
+    {
+      "query": "make a phone gesture obvious",
+      "accept": [
+        "zoom-to-the-thumb-zone"
+      ]
+    },
+    {
+      "query": "visually explain the API",
+      "accept": [
+        "receipt-trace",
+        "code-to-execution"
+      ]
+    },
+    {
+      "query": "a number that stays in place across cuts",
+      "accept": [
+        "one-number-through-every-cut"
+      ]
+    },
+    {
+      "query": "switch the background behind the same person",
+      "accept": [
+        "location-swap"
+      ]
+    },
+    {
+      "query": "show the old way is a mess",
+      "accept": [
+        "complexity-reset",
+        "alert-pileup",
+        "many-accounts-to-one"
+      ]
+    },
+    {
+      "query": "animate a stack of windows",
+      "accept": [
+        "window-stack",
+        "deliverable-stack"
+      ]
+    },
+    {
+      "query": "take me from a thumbnail to full screen",
+      "accept": [
+        "preview-breakout",
+        "logo-as-aperture"
+      ]
+    },
+    {
+      "query": "finish with partner logos",
+      "accept": [
+        "partner-lockup",
+        "receipt-to-sign-off"
+      ]
+    },
+    {
+      "query": "old school computer intro",
+      "accept": [
+        "retro-boot-sequence"
+      ]
+    },
+    {
+      "query": "make a headline write itself",
+      "accept": [
+        "character-lettering",
+        "collaborative-lettering",
+        "waveform-to-wordmark"
+      ]
+    },
+    {
+      "query": "put UI cards over real footage",
+      "accept": [
+        "interface-in-live-action",
+        "alert-pileup"
+      ]
+    },
+    {
+      "query": "filter lots of options to three",
+      "accept": [
+        "contact-sheet-shortlist"
+      ]
+    },
+    {
+      "query": "bring the chart to life",
+      "accept": [
+        "data-disassembly",
+        "parallel-reveal"
+      ]
+    },
+    {
+      "query": "show a pulsing trail of light",
+      "accept": [
+        "light-path"
+      ]
+    },
+    {
+      "query": "cut from the code to the output",
+      "accept": [
+        "code-to-execution"
+      ]
+    },
+    {
+      "query": "show a constellation of apps",
+      "accept": [
+        "orbiting-cast",
+        "branded-interview-inset",
+        "color-coded-use-cases"
+      ]
+    },
+    {
+      "query": "instant cut to a close up of a phone",
+      "accept": [
+        "presenter-cut-in"
+      ]
+    },
+    {
+      "query": "show our changelog fast",
+      "accept": [
+        "calendar-track"
+      ]
+    },
+    {
+      "query": "show a fixed reference while fonts change",
+      "accept": [
+        "fixed-reference-split"
+      ]
+    },
+    {
+      "query": "present a monthly update on a timeline",
+      "accept": [
+        "calendar-track"
+      ]
+    },
+    {
+      "query": "runway dog portal",
+      "accept": [
+        "reverse-angle-surprise"
+      ]
+    },
+    {
+      "query": "how do I show speech becoming a transcript",
+      "accept": [
+        "speech-to-transcript"
+      ]
+    },
+    {
+      "query": "make the music build up before reveal",
+      "accept": [
+        "riser"
+      ]
+    },
+    {
+      "query": "text with video inside letters",
+      "accept": [
+        "text-knock-out"
+      ]
+    },
+    {
+      "query": "separate a device into its parts",
+      "accept": [
+        "exploded-view"
+      ]
+    },
+    {
+      "query": "single frame flash on impact",
+      "accept": [
+        "impact-frame"
+      ]
+    },
+    {
+      "query": "bottle",
+      "accept": []
+    },
+    {
+      "query": "sourdough bread recipe",
+      "accept": []
+    },
+    {
+      "query": "aerial shot of a cruise ship",
+      "accept": []
+    },
+    {
+      "query": "sunset at the beach",
+      "accept": []
+    },
+    {
+      "query": "how to fix my wifi",
+      "accept": []
+    },
+    {
+      "query": "unicorn playing cello",
+      "accept": []
+    },
+    {
+      "query": "Make the busy dashboard melt away until only one input is left",
+      "accept": [
+        "complexity-reset"
+      ]
+    },
+    {
+      "query": "Trace a single route through a branching automation",
+      "accept": [
+        "execution-trace"
+      ]
+    },
+    {
+      "query": "Pull one integration out of a wall of logos",
+      "accept": [
+        "lift-from-the-directory"
+      ]
+    },
+    {
+      "query": "Have the final total roll down as manual work disappears",
+      "accept": [
+        "countdown-to-zero"
+      ]
+    },
+    {
+      "query": "Compare typefaces without moving the mockup",
+      "accept": [
+        "fixed-reference-split"
+      ]
+    },
+    {
+      "query": "Tie the numbers on a bill to the extracted fields",
+      "accept": [
+        "receipt-trace"
+      ]
+    },
+    {
+      "query": "Keep the same chat bubble across the send transition",
+      "accept": [
+        "match-on-send",
+        "notification-to-conversation"
+      ]
+    },
+    {
+      "query": "Start with a confusing error storm around a frustrated user",
+      "accept": [
+        "alert-pileup"
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "query": "Hide the cut",
+      "accept": [
+        "practical-wipe",
+        "push-through-the-title",
+        "logo-as-aperture"
+      ]
+    },
+    {
+      "query": "Hide the cut with movement",
+      "accept": [
+        "practical-wipe",
+        "push-through-the-title",
+        "whip-pan-transition",
+        "feedback-whip"
+      ]
+    },
+    {
+      "query": "Bring me closer to the subject",
+      "accept": [
+        "oblique-typing-close-up",
+        "punch-in",
+        "whip-zoom"
+      ]
+    },
+    {
+      "query": "Make the lighting feel more dramatic",
+      "accept": [
+        "low-key-lighting"
+      ]
+    },
+    {
+      "query": "Make the background blurry",
+      "accept": [
+        "split-the-switch"
+      ]
+    },
+    {
+      "query": "Show me what's inside the product",
+      "accept": [
+        "exploded-view"
+      ]
+    },
+    {
+      "query": "Make the edit feel faster",
+      "accept": [
+        "speed-ramp",
+        "follow-the-wire",
+        "interface-tracking-shot"
+      ]
+    },
+    {
+      "query": "Make the letters appear one at a time",
+      "accept": [
+        "per-character-animation",
+        "typewriter-reveal"
+      ]
+    },
+    {
+      "query": "Show the music swelling under the cut",
+      "accept": [
+        "riser"
+      ]
+    },
+    {
+      "query": "Make the camera zoom in",
+      "accept": [
+        "zoom-in",
+        "punch-in",
+        "whip-zoom"
+      ]
+    },
+    {
+      "query": "Show the cut hidden behind a passing object",
+      "accept": [
+        "practical-wipe"
+      ]
+    },
+    {
+      "query": "Show the text one word at a time",
+      "accept": [
+        "moving-word-highlight",
+        "word-by-word-reveal"
+      ]
+    },
+    {
+      "query": "Show the product coming apart",
+      "accept": [
+        "exploded-view"
+      ]
+    },
+    {
+      "query": "Hide the cut behind a moving object or a whip pan",
+      "accept": [
+        "whip-pan-transition",
+        "practical-wipe",
+        "feedback-whip"
+      ]
+    },
+    {
+      "query": "Show where to click",
+      "accept": [
+        "hero-toggle",
+        "cursor-magnifier",
+        "decision-close-up"
+      ]
+    },
+    {
+      "query": "Keep the subject the same size while the background changes",
+      "accept": [
+        "location-swap"
+      ]
+    },
+    {
+      "query": "Make the title pop",
+      "accept": [
+        "kinetic-typography",
+        "scale-transition",
+        "contrast-by-weight",
+        "animated-wordmark"
+      ]
+    },
+    {
+      "query": "Make the words appear as we go",
+      "accept": [
+        "moving-word-highlight",
+        "kinetic-typography",
+        "word-by-word-reveal"
+      ]
+    },
+    {
+      "query": "Let this moment hang",
+      "accept": [
+        "speed-ramp"
+      ]
+    },
+    {
+      "query": "Show more of the surroundings",
+      "accept": [
+        "pull-back"
+      ]
+    },
+    {
+      "query": "Make the camera come closer",
+      "accept": [
+        "zoom-in",
+        "punch-in",
+        "whip-zoom"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "buildCommand": "node hype/build.mjs",
+  "outputDirectory": "hype/dist",
+  "installCommand": "",
+  "trailingSlash": true,
+  "redirects": [
+    {"source":"/terms/:slug(whip-zoom|kinetic-typography|speed-ramp|graphic-match-cut|whip-pan-transition|impact-frame|exploded-view|animated-wordmark|cut-to-the-beat|text-knock-out|riser|light-sweep)/","destination":"/cuts/:slug/","permanent":false},
+    {"source":"/terms/:slug/","destination":"/","permanent":false},
+    {"source":"/comparisons/:slug/","destination":"/","permanent":false},
+    {"source":"/guides/","destination":"/","permanent":false},
+    {"source":"/skill/","destination":"/","permanent":false}
+  ]
+}

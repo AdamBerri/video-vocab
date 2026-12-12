@@ -1,0 +1,2056 @@
+{
+  "terms": [
+    {
+      "name": "Split toning",
+      "definition": "Two different hues tint the dark and bright parts of a shot.",
+      "prompt": "Cool the shadows toward teal and warm the highlights toward amber. Keep the paper label close to neutral.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Watch the warm label and the deep green leaves.",
+      "scene": "studio:split",
+      "source": "https://www.screenweaver.ai/film-techniques/color/split-toning",
+      "jev": {
+        "name": "Split toning",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.88,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "23699da993805302dbd4b3d56a9cb3a8abd02f837aadce2a2c8f12d6b90f536d"
+      }
+    },
+    {
+      "name": "Monochrome",
+      "definition": "A single hue, or a scale of grays, carries the whole image.",
+      "prompt": "Take the product shot to black and white. Keep enough contrast to separate the cap from the glass.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Watch the warm label and the deep green leaves.",
+      "scene": "studio:mono",
+      "source": "https://shotkit.com/monochrome-photography/",
+      "editorialReason": "Shows black-and-white examples and single-color treatments.",
+      "jev": {
+        "name": "Monochrome",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.84,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "ac3a83f7b9f24664cfc8aa0655d8ce247122ed948c32d4df975fb4dbaebaa624"
+      }
+    },
+    {
+      "name": "Saturation",
+      "definition": "Saturation controls the intensity of color across the image.",
+      "prompt": "Raise overall saturation until the amber bottle looks richer. Stop before the orange loses detail.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Compare the label with the already rich amber glass.",
+      "scene": "studio:sat",
+      "source": "https://helpx.adobe.com/ph_fil/photoshop/how-to/adjust-vibrance.html",
+      "editorialReason": "Adobe explicitly compares the effect on all colors with muted colors.",
+      "jev": {
+        "name": "Saturation",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.75,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "c833d5c178a31996a7daf08fbb583b630b78f27379ff582ac7bcf7583dfb3b28"
+      }
+    },
+    {
+      "name": "Vibrance",
+      "definition": "Vibrance gives less saturated colors a bigger boost than colors that are already vivid.",
+      "prompt": "Bring up the muted gold in the backdrop with vibrance. Keep the amber glass close to its original color.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Compare the label with the already rich amber glass.",
+      "scene": "studio:vib",
+      "source": "https://helpx.adobe.com/ph_fil/photoshop/how-to/adjust-vibrance.html",
+      "editorialReason": "Adobe explains the effect on muted colors.",
+      "jev": {
+        "name": "Vibrance",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.81,
+          "fidelity": 0.9
+        },
+        "pass": true,
+        "requestSha256": "814cd0121cd29867bfd5e73ea00350d706c58a41b21333c461daaa6ef26da98b"
+      }
+    },
+    {
+      "name": "Lift",
+      "definition": "Lift moves the black level and has its strongest effect in the shadows.",
+      "prompt": "Lift the black point until the ribs on the cap are visible. Keep the brightest paper near its starting level.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Look at the dark cap first, then the white label.",
+      "scene": "studio:lift",
+      "source": "https://aaapresets.com/en-ca/blogs/davinci-resolve-color-grading-gradient-tutorials/unlocking-visual-magic-a-deep-dive-into-lift-gamma-and-gain-color-wheels-in-2025",
+      "jev": {
+        "name": "Lift",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.68,
+          "fidelity": 0.84
+        },
+        "pass": true,
+        "requestSha256": "ca27d670f0b1ef52de99ea8f249d711c76cd2f4504b54a2480e6aa1aecf434f3"
+      }
+    },
+    {
+      "name": "Gain",
+      "definition": "Gain scales the signal, moving highlights most while black stays anchored.",
+      "prompt": "Raise gain to brighten the label and the glass highlights. Keep the darkest leaf shadows anchored.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Look at the dark cap first, then the white label.",
+      "scene": "studio:gain",
+      "source": "https://auricartisan.com/library/learn/articles/2026-07-19-color-grading-and-luts",
+      "jev": {
+        "name": "Gain",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.86,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "7dc056ab02c1225094bd4efe1973592c0cd450cab92e4c22a575c8bdc7245d42"
+      }
+    },
+    {
+      "name": "Crushed blacks",
+      "definition": "Several dark tones collapse to the same black, erasing shadow detail.",
+      "prompt": "For a stark silhouette, crush the darkest leaves to black. Preserve the midtones in the bottle.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "The cap goes solid black on one side. The label goes flat white on the other.",
+      "scene": "studio:black",
+      "source": "https://creativecow.net/forums/thread/newbee-what-does-crush-the-blacks-meanae/",
+      "jev": {
+        "name": "Crushed blacks",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.74,
+          "fidelity": 0.87
+        },
+        "pass": true,
+        "requestSha256": "009214e71c3a7d3865a459b3b7dafa0b9b4b451ace80827e0b30027e97fb12eb"
+      }
+    },
+    {
+      "name": "Clipped highlights",
+      "definition": "Different bright values reach the same ceiling and lose their texture.",
+      "prompt": "Push exposure until the patch of sunlight clips to white. Keep the lettering on the bottle legible.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "The cap goes solid black on one side. The label goes flat white on the other.",
+      "scene": "studio:white",
+      "source": "https://repairit.wondershare.com/what-is/highlight-clipping-guide.html",
+      "jev": {
+        "name": "Clipped highlights",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.79,
+          "fidelity": 0.84
+        },
+        "pass": true,
+        "requestSha256": "a8f406c1c607bdc693cda0cb68f1cd59edca4ec4bdaa92d1dc45234cf5230021"
+      }
+    },
+    {
+      "name": "Warm white balance",
+      "definition": "A warm white balance gives neutral surfaces an amber or golden cast.",
+      "prompt": "Warm the neutral label and wall slightly to suggest late afternoon. Keep exposure fixed.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Follow the tint of the white paper around the bottle.",
+      "scene": "studio:warm",
+      "source": "https://www.slrlounge.com/tutorial-understanding-white-balance-color-temperatures-in-8-simple-steps/",
+      "editorialReason": "A worked camera setting produces a warmer image.",
+      "jev": {
+        "name": "Warm white balance",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.77,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "07030cc2d4ed5c973685ec4bd391cdded2267c9ac66101abf266b5c052bc48cc"
+      }
+    },
+    {
+      "name": "Cool white balance",
+      "definition": "A cool white balance shifts neutral areas toward blue.",
+      "prompt": "Shift the wall and paper toward a cool morning blue. Preserve the orange of the glass.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Follow the tint of the white paper around the bottle.",
+      "scene": "studio:cool",
+      "source": "https://www.slrlounge.com/tutorial-understanding-white-balance-color-temperatures-in-8-simple-steps/",
+      "editorialReason": "The worked example gives the cooler temperature adjustment for the same scene.",
+      "jev": {
+        "name": "Cool white balance",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.82,
+          "fidelity": 0.87
+        },
+        "pass": true,
+        "requestSha256": "a9d7078cd1b5c24b39b87a8d69b843c3e70fff09e72aa06cbae636c6e82ddb10"
+      }
+    },
+    {
+      "name": "Vignette",
+      "definition": "The image darkens or lightens gradually toward the edges of the frame.",
+      "prompt": "Add a broad, soft dark vignette centered on the product. Keep the label at its original exposure.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Watch the corners and the glow around the label.",
+      "scene": "studio:vignette",
+      "source": "https://imaginode.ai/en/cinematic-techniques/optical-effects/vignette",
+      "jev": {
+        "name": "Vignette",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.76,
+          "fidelity": 0.88
+        },
+        "pass": true,
+        "requestSha256": "c205350ab59ef428d28fd25affbf049fc1fa7d4af3921c981d2f3afa5e66dc54"
+      }
+    },
+    {
+      "name": "Bloom",
+      "definition": "Bright parts of an image spill soft light over nearby edges.",
+      "prompt": "Add a restrained glow to the brightest reflections on the glass. Keep the type crisp.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Watch the corners and the glow around the label.",
+      "scene": "studio:bloom",
+      "source": "https://effect.app/effects/bloom",
+      "jev": {
+        "name": "Bloom",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.7,
+          "fidelity": 0.9
+        },
+        "pass": true,
+        "requestSha256": "6f0ce1d57c52fd2663024b1d8e556c17978b2357fcd956e94f93d936518ed491"
+      }
+    },
+    {
+      "name": "Bleach bypass",
+      "definition": "Skipping or reducing bleaching in film processing retains silver, often giving higher contrast and less color.",
+      "prompt": "Apply a bleach bypass look to the bottle shot. Cut saturation in half and deepen the shadows with an S-curve, keeping detail in the white label.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Compare the neutral label and the shadows on the table.",
+      "scene": "studio:bleach",
+      "source": "https://coloristic.org/film/looks/bleachBypass/",
+      "jev": {
+        "name": "Bleach bypass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.83,
+          "fidelity": 0.79
+        },
+        "pass": true,
+        "requestSha256": "6dc4d5f48d96a4c414c0b6bbc29570947b812a2b4d4168b0ca0c766c652f9489"
+      }
+    },
+    {
+      "name": "Cross processing",
+      "definition": "Developing film in chemistry intended for another process can shift colors and contrast.",
+      "prompt": "Simulate a cross-processed print with greenish shadows and warm yellow highlights. Hold the camera still.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Compare the neutral label and the shadows on the table.",
+      "scene": "studio:cross",
+      "source": "https://digital-photography-school.com/cross-processing-effect-photoshop/",
+      "editorialReason": "Explains the chemistry and the digital imitation.",
+      "jev": {
+        "name": "Cross processing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.74,
+          "fidelity": 0.87
+        },
+        "pass": true,
+        "requestSha256": "8f55547061f4afa31b115b856cecee232515f975523f5ae60288de68b908ec61"
+      }
+    },
+    {
+      "name": "High-key lighting",
+      "definition": "High-key lighting fills most shadows and keeps the overall image bright with gentle contrast.",
+      "prompt": "Light the bottle against a pale sweep. Add broad fill until the shadows under the cap are soft and open.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Look at the amount of the frame left in shadow.",
+      "scene": "studio:high",
+      "source": "https://www.whitewall.com/us/magazine/inspiration/photography-for-advanced/mastering-lighting-and-illumination/advanced-studio-lighting-setups",
+      "jev": {
+        "name": "High-key lighting",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.83,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "0540dcb12484ea4adfe026dbf1aee7effccfaed57a92e713ac8868a05685ed4a"
+      }
+    },
+    {
+      "name": "Low-key lighting",
+      "definition": "Low-key lighting leaves much of the image in shadow with a few deliberate bright areas.",
+      "prompt": "Flag the fill and use a narrow side light. Let the background fall dark while a strip of light catches the label.",
+      "category": "Color grading",
+      "section": "Color grading",
+      "cue": "Look at the amount of the frame left in shadow.",
+      "scene": "studio:low",
+      "source": "https://www.creativepadmedia.com/low-key-photography-tutorial-and-lighting-set-up/",
+      "jev": {
+        "name": "Low-key lighting",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.82,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "9a47b6e2231b20e3d2d96b0f86422c083f2e97199138cad72cc295a039594e5e"
+      }
+    },
+    {
+      "name": "Rule of thirds",
+      "definition": "A three-by-three grid guides placement along the lines or near their intersections.",
+      "prompt": "Slide the bottle onto the right vertical third. Keep the tabletop near the lower horizontal third.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Follow the guide lines as the framing settles.",
+      "scene": "studio:third",
+      "source": "https://www.studiobinder.com/camera-shots/composition/rule-of-thirds-in-film/",
+      "jev": {
+        "name": "Rule of thirds",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.91,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "1f356e21f4242eae91cb237170f366b457a71da7821945a138a0c85939fa307f"
+      }
+    },
+    {
+      "name": "Center framing",
+      "definition": "The subject sits on the central axis of the frame.",
+      "prompt": "Reframe until the bottle is centered horizontally with the cap on the vertical centerline.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Follow the guide lines as the framing settles.",
+      "scene": "studio:center",
+      "source": "https://beverlyboy.com/filmmaking/what-is-center-composition/",
+      "jev": {
+        "name": "Center framing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.87,
+          "fidelity": 0.8
+        },
+        "pass": true,
+        "requestSha256": "8923bd11a44a87b8bdcbe6f9a5e7cf262bfb31d413bfd10d3c1545812520c3c5"
+      }
+    },
+    {
+      "name": "Negative space",
+      "definition": "An uncluttered area around the subject helps define its shape or leaves room for type.",
+      "prompt": "Move the bottle to the right and clear the left half of the frame for two lines of copy.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Notice how much of the backdrop remains available.",
+      "scene": "studio:space",
+      "source": "https://digital-photography-school.com/negative-space-in-photography/",
+      "editorialReason": "The examples use visually quiet sky and walls to isolate a subject.",
+      "jev": {
+        "name": "Negative space",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.9,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "e1825a52313d7335fd38736bec88d821c52264ccface8e5103393958621e0704"
+      }
+    },
+    {
+      "name": "Fill the frame",
+      "definition": "The subject occupies most of the image, leaving little surrounding context.",
+      "prompt": "Push in until the bottle label fills the frame. Let the cap and base fall outside the crop.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Notice how much of the backdrop remains available.",
+      "scene": "studio:fill",
+      "source": "https://www.adobe.com/creativecloud/photography/technique/fill-the-frame.html",
+      "jev": {
+        "name": "Fill the frame",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.92,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "a3c1f5291f4e0c1768b7c5e14fab06214bb0be7282ac1ad5b5d1ae09e9f10c45"
+      }
+    },
+    {
+      "name": "Leading lines",
+      "definition": "Lines in the scene steer attention toward a subject or vanishing point.",
+      "prompt": "Run two seams in the tabletop from the lower corners toward the foot of the bottle.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Watch how the set directs your eye to the label.",
+      "scene": "studio:lines",
+      "source": "https://flashboards.yaroflasher.com/learn/composition/leading-lines/",
+      "jev": {
+        "name": "Leading lines",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.75,
+          "fidelity": 0.91
+        },
+        "pass": true,
+        "requestSha256": "82aeac469fe384b6a77079de710bcc8edb9e935c390f77a578c73642e8804e3c"
+      }
+    },
+    {
+      "name": "Frame within a frame",
+      "definition": "A foreground opening creates a second border around the subject inside the shot.",
+      "prompt": "Shoot through a narrow arch and center the bottle inside it. Leave a sliver of space above the cap.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Watch how the set directs your eye to the label.",
+      "scene": "studio:frame",
+      "source": "https://lessonbucket.com/filmmaking/shot-composition/staging/frame-within-frame/",
+      "jev": {
+        "name": "Frame within a frame",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.84,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "c49d5ef91f8ae072c02a7fa60f4b484e7f890569d4e7841c064b3fc6cebfa6d0"
+      }
+    },
+    {
+      "name": "Letterboxing",
+      "definition": "A wider picture fits a narrower display with empty bands above and below it.",
+      "prompt": "Fit the full widescreen master into a 16:9 frame. Center it with equal black bars above and below.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Watch where the unused space falls.",
+      "scene": "studio:letter",
+      "source": "https://www.mediacollege.com/video/aspect-ratio/letterbox.html",
+      "jev": {
+        "name": "Letterboxing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.88,
+          "fidelity": 0.87
+        },
+        "pass": true,
+        "requestSha256": "16f603db585d47c93be0844004d17bec2b013a6c143a7698ba226258ec16187b"
+      }
+    },
+    {
+      "name": "Pillarboxing",
+      "definition": "A narrower image fits a wider frame with empty space on its left and right.",
+      "prompt": "Fit the full 4:3 archival shot into the 16:9 sequence. Keep the proportions and center the side bars.",
+      "category": "Framing",
+      "section": "Framing",
+      "cue": "Watch where the unused space falls.",
+      "scene": "studio:pillar",
+      "source": "https://new-cinema.com/en/glossary/video/pillarbox/",
+      "jev": {
+        "name": "Pillarboxing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.92,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "6a6da9a0b1c30914079e68cf5335e63c645cbf9fa450ea4353e9a49e1287169a"
+      }
+    },
+    {
+      "name": "Iris in",
+      "definition": "An expanding circular opening reveals the image from a point.",
+      "prompt": "Start on black and open a circular window from the label until the whole shot is visible.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "The opening stays centered on the label.",
+      "scene": "studio:in",
+      "source": "https://howtofilmschool.com/dictionary/iris-shot-iris-in-iris-out/",
+      "jev": {
+        "name": "Iris in",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.78,
+          "fidelity": 0.89
+        },
+        "pass": true,
+        "requestSha256": "98646038647a1dd415fe94b34fcb4238f736f47fa86dfb667fe9632277d79d3e"
+      }
+    },
+    {
+      "name": "Iris out",
+      "definition": "A shrinking circular opening hides the image around a final detail.",
+      "prompt": "Close an iris around the label over twelve frames. Finish on solid black.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "The opening stays centered on the label.",
+      "scene": "studio:out",
+      "source": "https://howtofilmschool.com/dictionary/iris-shot-iris-in-iris-out/",
+      "jev": {
+        "name": "Iris out",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.79,
+          "fidelity": 0.85
+        },
+        "pass": true,
+        "requestSha256": "101e8deca421111d74d2a0b2386d38bf954cb6980143de4417aa79c2d976cc68"
+      }
+    },
+    {
+      "name": "Wipe transition",
+      "definition": "A moving boundary replaces one shot with another while the views can stay still.",
+      "prompt": "Reveal the cool setup with a straight edge traveling left to right. Keep both product shots stationary.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Watch whether the bottle crosses the edge or travels with it.",
+      "scene": "studio:wipe",
+      "source": "https://morphic.com/ai-glossary/wipe",
+      "jev": {
+        "name": "Wipe transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.84,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "6665c53c6a7535ff570857cfdee4fd4ec96d180c7d67a18fb69559eabd5684e7"
+      }
+    },
+    {
+      "name": "Push transition",
+      "definition": "An incoming shot slides the outgoing shot off the opposite side of the frame.",
+      "prompt": "Push the cool shot in from the left and move the warm shot right at the same speed. Keep their edges touching.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Watch whether the bottle crosses the edge or travels with it.",
+      "scene": "studio:push",
+      "source": "https://morphic.com/ai-glossary/wipe",
+      "jev": {
+        "name": "Push transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.83,
+          "fidelity": 0.83
+        },
+        "pass": true,
+        "requestSha256": "5b273e49875d13e7f933b8772fed9e03f0cc6b43c6e00e8301f09a18fe78b4ab"
+      }
+    },
+    {
+      "name": "Dip to black",
+      "definition": "The first shot fades to black and the next rises from black.",
+      "prompt": "Fade the warm set to black in eight frames. Bring the second setup up from black over the next eight.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Check the frame exactly halfway through.",
+      "scene": "studio:dipblack",
+      "source": "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/list-of-video-dissolve-transitions.html",
+      "jev": {
+        "name": "Dip to black",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.97,
+          "executable": 0.88,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "78c1b0b4c9152e38f8ae61426f492bc28118f71ec534e45823016f43800246fd"
+      }
+    },
+    {
+      "name": "Dip to white",
+      "definition": "The first image fades to white before the next appears from white.",
+      "prompt": "Fade the first setup to white, then fade the next one in from that same white over six frames.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Check the frame exactly halfway through.",
+      "scene": "studio:dipwhite",
+      "source": "https://howtosolveanything.com/adobe-premiere-pro-how-to-fade-to-white/",
+      "jev": {
+        "name": "Dip to white",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.77,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "5bc5a27e8f266dd4e73a41732f7a0b54976f5b2304bdefac9f96e317dfee52a4"
+      }
+    },
+    {
+      "name": "Venetian blinds transition",
+      "definition": "Parallel strips grow across the image to reveal another shot.",
+      "prompt": "Reveal the second shot through eight horizontal blinds. Open all eight together over half a second.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Watch the edges of the mask rather than the subject.",
+      "scene": "studio:blinds",
+      "source": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html",
+      "editorialReason": "Adobe describes directional strips and their adjustable width in its Venetian Blinds section.",
+      "jev": {
+        "name": "Venetian blinds transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.86,
+          "fidelity": 0.74
+        },
+        "pass": true,
+        "requestSha256": "c48bcb10829c377fd864624d4352fcca5b47fea8caf8f7e3eef844e2d3be751b"
+      }
+    },
+    {
+      "name": "Checkerboard transition",
+      "definition": "A grid of alternating tiles replaces the outgoing picture in stages.",
+      "prompt": "Replace the warm product shot with the cool one on an eight-by-four grid. Reveal alternating squares over six frames, then the remaining squares over six more.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Watch the edges of the mask rather than the subject.",
+      "scene": "studio:checker",
+      "source": "https://www.recharm.com/effects/checkerboard-transition",
+      "editorialReason": "Includes a worked checkerboard transition and tile count.",
+      "jev": {
+        "name": "Checkerboard transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.82,
+          "fidelity": 0.87
+        },
+        "pass": true,
+        "requestSha256": "484a32c2411a657616f0a4b77e1d9a23e0773eb9c908918a79c0794064f35404"
+      }
+    },
+    {
+      "name": "Clock wipe",
+      "definition": "A radial boundary turns around a center point to reveal the next shot.",
+      "prompt": "Start at twelve o’clock and wipe clockwise around the center of the label for one full turn.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "The boundary turns in the first example and splits in two in the second example.",
+      "scene": "studio:clock",
+      "source": "https://showmotion.bohehub.com/motion-graphics/motions/clock-wipe/",
+      "jev": {
+        "name": "Clock wipe",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.78,
+          "fidelity": 0.86
+        },
+        "pass": true,
+        "requestSha256": "17225e7c0a6dc5406530e8e9f506508567d13646330796df635966d4c8c1fbbd"
+      }
+    },
+    {
+      "name": "Barn doors transition",
+      "definition": "Two straight edges open or close symmetrically like a pair of doors.",
+      "prompt": "Open two vertical edges outward from the center. Reveal the cooler shot between them.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "The boundary turns in the first example and splits in two in the second example.",
+      "scene": "studio:doors",
+      "source": "https://en.wikipedia.org/wiki/Wipe_(transition)",
+      "jev": {
+        "name": "Barn doors transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.8,
+          "fidelity": 0.91
+        },
+        "pass": true,
+        "requestSha256": "1cc4f4b820196fc1495b3eda831fadeca51497f769f8e970f263f6b0da91e5ea"
+      }
+    },
+    {
+      "name": "Zoom blur",
+      "definition": "Radial streaks extend toward or away from a central point, suggesting rapid magnification.",
+      "prompt": "Build a brief zoom blur centered on the label, stretching the outside edges radially. Resolve back to sharp focus.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Look at the direction of the streaks near the corners.",
+      "scene": "studio:zoom",
+      "source": "https://effect.app/effects/radial-blur",
+      "jev": {
+        "name": "Zoom blur",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.77,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "9cebbff58b93c088769fca0448da82eb485d9a0693d6354a3d86062ed2a04d8a"
+      }
+    },
+    {
+      "name": "Spin blur",
+      "definition": "A rotational blur traces arcs around a chosen center.",
+      "prompt": "Spin the blur around the middle of the label. Keep the axis readable and lengthen the streaks toward the corners.",
+      "category": "Transitions",
+      "section": "Transitions",
+      "cue": "Look at the direction of the streaks near the corners.",
+      "scene": "studio:spin",
+      "source": "https://effect.app/effects/radial-blur",
+      "jev": {
+        "name": "Spin blur",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.73,
+          "fidelity": 0.86
+        },
+        "pass": true,
+        "requestSha256": "fbcb75b55cdbf3e7f468522346db0376361fc4a21b59126257fff4a3f8215978"
+      }
+    },
+    {
+      "name": "Ease in",
+      "definition": "The move begins slowly and accelerates away from its starting position.",
+      "prompt": "Ease the dot into motion from the left. Build speed continuously until it crosses the right mark.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Both dots leave and arrive together. Watch the spacing between ticks.",
+      "scene": "studio:easein",
+      "source": "https://videobolt.net/motion-graphics-glossary/easing",
+      "jev": {
+        "name": "Ease in",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.82,
+          "fidelity": 0.92
+        },
+        "pass": true,
+        "requestSha256": "f9e10e58931aec049f327d78fb7fb6205f9a31d2d634364b2951c5a2b59d7781"
+      }
+    },
+    {
+      "name": "Ease out",
+      "definition": "The move starts quickly and slows as it reaches its destination.",
+      "prompt": "Send the dot quickly toward the right mark and glide to a stop without overshooting.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Both dots leave and arrive together. Watch the spacing between ticks.",
+      "scene": "studio:easeout",
+      "source": "https://www.adobe.com/uk/creativecloud/animation/discover/easing.html",
+      "jev": {
+        "name": "Ease out",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.82,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "4cba4d7d029d3f9278428fd7b8b4b7aa9e8342cf3df7a753c47df01f370485fb"
+      }
+    },
+    {
+      "name": "Bounce easing",
+      "definition": "A moving element rebounds from a boundary in successively smaller jumps.",
+      "prompt": "Drop the dot onto the baseline and give it three smaller bounces. Keep it above the line on every rebound.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Look at which side of the target the dot can reach.",
+      "scene": "studio:bounce",
+      "source": "https://morphic.com/ai-glossary/easing-easing-functions",
+      "jev": {
+        "name": "Bounce easing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.83,
+          "fidelity": 0.88
+        },
+        "pass": true,
+        "requestSha256": "09909c3c4801d0de238285f5648bf3b19e3dccdbfffcd441d5573d30d5e08279"
+      }
+    },
+    {
+      "name": "Elastic easing",
+      "definition": "An elastic easing curve carries a value past its target and back through it before settling.",
+      "prompt": "Slide the dot past its mark, then let it spring back and forth across the target with decreasing travel.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Look at which side of the target the dot can reach.",
+      "scene": "studio:elastic",
+      "source": "https://morphic.com/ai-glossary/easing-easing-functions",
+      "jev": {
+        "name": "Elastic easing",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.81,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "8151af02a9337cb9d79901fe2b2e57058ac7e39c7fdac9d853a2a1679c4c90a0"
+      }
+    },
+    {
+      "name": "Rotation",
+      "definition": "Rotation turns an object around its own axis.",
+      "prompt": "Rotate the marked disc one full turn about its own center. Lock the center in place.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Watch whether the orange disc changes position.",
+      "scene": "studio:rotate",
+      "source": "https://blender.stackexchange.com/questions/193871/how-to-utilize-local-rotation-axis-with-animation-nodes",
+      "jev": {
+        "name": "Rotation",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.89,
+          "fidelity": 0.97
+        },
+        "pass": true,
+        "requestSha256": "8ba6a7e4f41cba1ff0aebe490b41ff1aaec141403901b4f4e90951af7e5d56fa"
+      }
+    },
+    {
+      "name": "Revolution",
+      "definition": "Revolution carries an object around an external axis or point.",
+      "prompt": "Orbit the small disc once around the center marker. Keep the notch pointing upward throughout.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Watch whether the orange disc changes position.",
+      "scene": "studio:orbit",
+      "source": "https://keydifferences.com/difference-between-rotation-and-revolution.html",
+      "editorialReason": "Describes movement about a separate external point.",
+      "jev": {
+        "name": "Revolution",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.86,
+          "fidelity": 0.8
+        },
+        "pass": true,
+        "requestSha256": "77df257003d3a00679ee5145f61e127de2f506f33efabc43f7b8fbb15181ba10"
+      }
+    },
+    {
+      "name": "Damped oscillation",
+      "definition": "The size of each oscillation decreases over time.",
+      "prompt": "Swing the bead across the center three times, halving its travel each cycle until it settles.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Check the distance from the center on successive swings.",
+      "scene": "studio:damp",
+      "source": "https://physics-simulations.org/simulation/damped-oscillations/",
+      "editorialReason": "Includes an interactive damping control and amplitude decay.",
+      "jev": {
+        "name": "Damped oscillation",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.86,
+          "fidelity": 0.92
+        },
+        "pass": true,
+        "requestSha256": "19aded7e0bd4080b3cfb8efbfa88ae36255482f4adda408452086c9b89481702"
+      }
+    },
+    {
+      "name": "Simple harmonic motion",
+      "definition": "An ideal sinusoidal oscillation repeats with constant amplitude and period.",
+      "prompt": "Move the bead back and forth in a sine wave. Keep each cycle the same length and slow smoothly at both ends.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Check the distance from the center on successive swings.",
+      "scene": "studio:sine",
+      "source": "https://www.animations.physics.unsw.edu.au/mechanics/chapter4_simpleharmonicmotion.html",
+      "editorialReason": "UNSW illustrates the sinusoidal movement and relates it to circular motion.",
+      "jev": {
+        "name": "Simple harmonic motion",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.81,
+          "fidelity": 0.91
+        },
+        "pass": true,
+        "requestSha256": "bc63a76a0a360b2099f59658f3fc1155506bc424915c860f187eaeec832f5ccb"
+      }
+    },
+    {
+      "name": "Motion blur",
+      "definition": "Motion during an exposure leaves a continuous streak along the direction of travel.",
+      "prompt": "Give the moving ball a short horizontal blur proportional to its speed. Keep the background sharp.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Look for a continuous streak or distinct silhouettes.",
+      "scene": "studio:blur",
+      "source": "https://www.adobe.com/creativecloud/photography/technique/motion-blur.html",
+      "editorialReason": "The page ties long exposures to visible movement streaks.",
+      "jev": {
+        "name": "Motion blur",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.81,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "8f40d7fcce7215a3479f73c106e2635289d5e14f58aaa9697aeb207f41221121"
+      }
+    },
+    {
+      "name": "Stroboscopic effect",
+      "definition": "Separated flashes or samples show distinct phases of movement.",
+      "prompt": "Show the moving ball at six evenly spaced instants on one frame, with crisp gaps between impressions.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Look for a continuous streak or distinct silhouettes.",
+      "scene": "studio:strobe",
+      "source": "https://www.electrical4u.com/stroboscopic-motion/",
+      "jev": {
+        "name": "Stroboscopic effect",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.86,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "69bffaa013339fd8d2995bb4a6ca9dcc7e2380c967dcaaa1d34f7b4192c363b0"
+      }
+    },
+    {
+      "name": "Clipping mask",
+      "definition": "The visible area of a base layer limits what shows on a layer above it.",
+      "prompt": "Clip the product photo to a circular shape layer. Slide the circle across the stationary image.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Watch the hard silhouette and the soft painted edge.",
+      "scene": "studio:clip",
+      "source": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html",
+      "editorialReason": "Adobe demonstrates how the base layer controls visibility.",
+      "jev": {
+        "name": "Clipping mask",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.88,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "49fc9bf76bf9810758a595b8d882803926e7895505ab3d810b8b93f6f6372b6b"
+      }
+    },
+    {
+      "name": "Layer mask",
+      "definition": "A grayscale mask controls the opacity of different parts of a layer.",
+      "prompt": "Paint a soft white stripe into a black layer mask to reveal the label. Feather both edges into the dark field.",
+      "category": "Motion design",
+      "section": "Motion design",
+      "cue": "Watch the hard silhouette and the soft painted edge.",
+      "scene": "studio:mask",
+      "source": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/add-layer-masks.html",
+      "editorialReason": "Adobe describes painting on the mask to show or hide regions.",
+      "jev": {
+        "name": "Layer mask",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.82,
+          "fidelity": 0.92
+        },
+        "pass": true,
+        "requestSha256": "64cee6f3c31f8d9278bb281f6b27fd4f91c52c4332e70d5be099b3680f315bfe"
+      }
+    },
+    {
+      "name": "Fade in",
+      "definition": "A fade in gradually raises an audio signal from silence.",
+      "prompt": "Fade the opening chord up from silence over three seconds. Hold the pitch steady.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for which end of the phrase is quiet.",
+      "scene": "wave:fadein",
+      "source": "https://filmora.wondershare.com/guide/fade-in-out.html",
+      "jev": {
+        "name": "Fade in",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.91,
+          "fidelity": 0.98
+        },
+        "pass": true,
+        "requestSha256": "1228f82a60f35b1ff317561946b47e8c0659ae7d25ead4085f86d670969307aa"
+      }
+    },
+    {
+      "name": "Fade out",
+      "definition": "A fade out smoothly lowers a sound toward silence.",
+      "prompt": "Start the chord at its normal level and fade it to silence before the final cut.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for which end of the phrase is quiet.",
+      "scene": "wave:fadeout",
+      "source": "https://filmora.wondershare.com/guide/fade-in-out.html",
+      "jev": {
+        "name": "Fade out",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.96,
+          "executable": 0.82,
+          "fidelity": 0.97
+        },
+        "pass": true,
+        "requestSha256": "1b2c5d0984f1279739cc91ae4a628c7d4f5395d5c6822581f98362302bd05096"
+      }
+    },
+    {
+      "name": "Low-pass filter",
+      "definition": "A low-pass filter attenuates frequencies above its cutoff.",
+      "prompt": "Low-pass the music at 450 Hz so the high notes recede and the bass remains.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for the bass under the bright upper notes.",
+      "scene": "wave:lowpass",
+      "source": "https://www.audeobox.com/learn/glossary/low-pass-filter/",
+      "jev": {
+        "name": "Low-pass filter",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.87,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "cb4146eb9cbd54983d0a1e7bbbae5a1c8d33ba290be617519deec0cc0a52f774"
+      }
+    },
+    {
+      "name": "High-pass filter",
+      "definition": "A high-pass filter attenuates frequencies below its cutoff.",
+      "prompt": "High-pass the same music at 900 Hz to thin out the bass and leave the bright notes.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for the bass under the bright upper notes.",
+      "scene": "wave:highpass",
+      "source": "https://electronica.org.uk/frequencystate/filters-low-pass-high-pass-band-pass/",
+      "jev": {
+        "name": "High-pass filter",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.88,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "77418dd76789191cd9cbafbe702e6714fef42a06510f8c11b606ba154182a893"
+      }
+    },
+    {
+      "name": "Delay",
+      "definition": "A delayed copy of a sound arrives later as a distinct repeat.",
+      "prompt": "Repeat each pluck at 320 ms intervals and turn each echo down until it disappears.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Count the echoes or listen for a smooth tail.",
+      "scene": "wave:delay",
+      "source": "https://sonicsandbox.app/learn/delay/",
+      "jev": {
+        "name": "Delay",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.85,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "963bcdd1cac685a9ad471704d29560877abd11e30a816784c22b21ca1294855a"
+      }
+    },
+    {
+      "name": "Reverb",
+      "definition": "Dense reflections blend into a decaying tail that suggests a space.",
+      "prompt": "Put the pluck in a small hall. Let the reflections decay smoothly for about one second.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Count the echoes or listen for a smooth tail.",
+      "scene": "wave:reverb",
+      "source": "https://audio.com/blog/what-is-reverb",
+      "jev": {
+        "name": "Reverb",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.82,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "7d7bc7920cc8794e6e6f2451e661d0d2a51990379783f3057f6b728bc737f7c5"
+      }
+    },
+    {
+      "name": "Tremolo",
+      "definition": "Tremolo varies a sound’s amplitude periodically.",
+      "prompt": "Pulse the level of the sustained note five times per second without moving its pitch.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for a change in loudness or a change in tuning.",
+      "scene": "wave:tremolo",
+      "source": "https://www.audeobox.com/learn/glossary/tremolo/",
+      "jev": {
+        "name": "Tremolo",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.89,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "da28405316ebefa868573f7f81ee096122350c770cbf317fd162abd5d876150a"
+      }
+    },
+    {
+      "name": "Vibrato",
+      "definition": "Vibrato varies the pitch around a central note.",
+      "prompt": "Rock the sustained note gently above and below pitch five times per second. Hold its level steady.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen for a change in loudness or a change in tuning.",
+      "scene": "wave:vibrato",
+      "source": "https://unison.audio/pitch-modulation/",
+      "jev": {
+        "name": "Vibrato",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.86,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "a4c4013373c8899f15c035734eba3d4022cf0fb34f6ab80c1be030abbe7b67dd"
+      }
+    },
+    {
+      "name": "Pitch shift",
+      "definition": "Pitch shifting transposes audio and can preserve its original duration.",
+      "prompt": "Transpose the three-note phrase up one octave. Keep the start and release of each note in place.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen to where the final note lands.",
+      "scene": "wave:pitch",
+      "source": "https://tembrica.com/en/pitch",
+      "jev": {
+        "name": "Pitch shift",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.85,
+          "fidelity": 0.94
+        },
+        "pass": true,
+        "requestSha256": "fdec2aaa998e8d73833897c6948bace24afdbabdfe1106ba69bdc660bd87790c"
+      }
+    },
+    {
+      "name": "Time stretching",
+      "definition": "Time stretching changes the duration of audio independently of its pitch.",
+      "prompt": "Play the phrase at half speed with pitch preservation. Double the length of each note and gap.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen to where the final note lands.",
+      "scene": "wave:stretch",
+      "source": "https://webiano.digital/knowledge-base/audio/audio-effects/time-stretching/",
+      "jev": {
+        "name": "Time stretching",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.87,
+          "fidelity": 0.93
+        },
+        "pass": true,
+        "requestSha256": "adf191d3266da96d56b3e26fb617d32659c03cd2ed162079d70ae5796a685747"
+      }
+    },
+    {
+      "name": "Stereo panning",
+      "definition": "Panning changes the perceived position of a sound between stereo channels.",
+      "prompt": "Pan the tone from the left speaker to the right over the length of the shot. Keep the pitch fixed.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Use headphones and follow the note between your ears.",
+      "scene": "wave:pan",
+      "source": "https://www.musehub.com/learn/what-is-panning",
+      "jev": {
+        "name": "Stereo panning",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.79,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "51f1605847ca6a753433012319017f42874a68057acef5fa0784b07a1c2644fa"
+      }
+    },
+    {
+      "name": "Mono audio",
+      "definition": "Mono carries one channel of sound, which can be sent equally to both speakers.",
+      "prompt": "Fold the cue to mono and send the same signal to both speakers. Keep it centered for the whole shot.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Use headphones and follow the note between your ears.",
+      "scene": "wave:mono",
+      "source": "https://musicproductionforwomen.com/post/mono-vs-stereo-audio",
+      "jev": {
+        "name": "Mono audio",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.87,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "63b4f2fa1d280bc2f2137c113ab93512fe6c173f7be1a256aecde72285436328"
+      }
+    },
+    {
+      "name": "Crescendo",
+      "definition": "A passage gradually grows louder.",
+      "prompt": "Play eight even pulses on the same note, making each one a little louder than the last.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen to the strength of the repeated notes.",
+      "scene": "wave:crescendo",
+      "source": "https://yousician.com/blog/crescendo",
+      "jev": {
+        "name": "Crescendo",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.87,
+          "fidelity": 0.96
+        },
+        "pass": true,
+        "requestSha256": "91b664398e709682997029125cf569c1355cb10373671ff984f7317e4ad04c95"
+      }
+    },
+    {
+      "name": "Diminuendo",
+      "definition": "A passage gradually gets quieter.",
+      "prompt": "Repeat the same note eight times at a steady tempo and reduce the level with each attack.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Listen to the strength of the repeated notes.",
+      "scene": "wave:dim",
+      "source": "https://www.clrn.org/what-does-diminuendo-mean-in-music/",
+      "jev": {
+        "name": "Diminuendo",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.87,
+          "fidelity": 0.97
+        },
+        "pass": true,
+        "requestSha256": "f62205b2dc7ee612a15154ed7cc4c434200bd076460e072a3189eb3af376c361"
+      }
+    },
+    {
+      "name": "Slapback delay",
+      "definition": "Slapback adds one short, distinct echo close behind the original.",
+      "prompt": "Add a single quieter echo 110 ms after the pluck. Turn feedback off.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Use headphones to locate the returning sound.",
+      "scene": "wave:slap",
+      "source": "https://buhraudio.com/blog/slapback-delay-explained",
+      "jev": {
+        "name": "Slapback delay",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.9,
+          "fidelity": 0.95
+        },
+        "pass": true,
+        "requestSha256": "947ba586aeb49ad7dd11154f7fcb33de6770b0824cd5128235a5424112f8f0d8"
+      }
+    },
+    {
+      "name": "Ping-pong delay",
+      "definition": "Ping-pong delay alternates echoes between left and right channels.",
+      "prompt": "Send the pluck through a stereo delay with a 320 ms interval. Alternate sides and fade each repeat.",
+      "category": "Sound design",
+      "section": "Sound design",
+      "cue": "Use headphones to locate the returning sound.",
+      "scene": "wave:ping",
+      "source": "https://squelchy.studio/modules/ping-pong",
+      "jev": {
+        "name": "Ping-pong delay",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.83,
+          "fidelity": 0.92
+        },
+        "pass": true,
+        "requestSha256": "85e9bf31c41a871b6db07ea627f0173b99f47bf74d84a6e1dac0f7e0b90f295a"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "tone",
+      "category": "Color grading",
+      "question": "Give this shot a color signature.",
+      "cue": "Watch the warm label and the deep green leaves.",
+      "options": [
+        {
+          "name": "Split toning",
+          "label": "Tint lights and shadows separately",
+          "scene": "studio:split",
+          "prompt": "Cool the shadows toward teal and warm the highlights toward amber. Keep the paper label close to neutral."
+        },
+        {
+          "name": "Monochrome",
+          "label": "Use a single family of tones",
+          "scene": "studio:mono",
+          "prompt": "Take the product shot to black and white. Keep enough contrast to separate the cap from the glass."
+        }
+      ]
+    },
+    {
+      "id": "intensity",
+      "category": "Color grading",
+      "question": "Make the colors pop.",
+      "cue": "Compare the label with the already rich amber glass.",
+      "options": [
+        {
+          "name": "Saturation",
+          "label": "Strengthen every color",
+          "scene": "studio:sat",
+          "prompt": "Raise overall saturation until the amber bottle looks richer. Stop before the orange loses detail."
+        },
+        {
+          "name": "Vibrance",
+          "label": "Favor muted colors",
+          "scene": "studio:vib",
+          "prompt": "Bring up the muted gold in the backdrop with vibrance. Keep the amber glass close to its original color."
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "category": "Color grading",
+      "question": "Open up one end of the tonal range.",
+      "cue": "Look at the dark cap first, then the white label.",
+      "options": [
+        {
+          "name": "Lift",
+          "label": "Raise the dark end",
+          "scene": "studio:lift",
+          "prompt": "Lift the black point until the ribs on the cap are visible. Keep the brightest paper near its starting level."
+        },
+        {
+          "name": "Gain",
+          "label": "Raise the bright end",
+          "scene": "studio:gain",
+          "prompt": "Raise gain to brighten the label and the glass highlights. Keep the darkest leaf shadows anchored."
+        }
+      ]
+    },
+    {
+      "id": "clipping",
+      "category": "Color grading",
+      "question": "See where the texture disappears.",
+      "cue": "The cap goes solid black on one side. The label goes flat white on the other.",
+      "options": [
+        {
+          "name": "Crushed blacks",
+          "label": "Lose shadow detail",
+          "scene": "studio:black",
+          "prompt": "For a stark silhouette, crush the darkest leaves to black. Preserve the midtones in the bottle."
+        },
+        {
+          "name": "Clipped highlights",
+          "label": "Lose highlight detail",
+          "scene": "studio:white",
+          "prompt": "Push exposure until the patch of sunlight clips to white. Keep the lettering on the bottle legible."
+        }
+      ]
+    },
+    {
+      "id": "temperature",
+      "category": "Color grading",
+      "question": "Change the time of day with color.",
+      "cue": "Follow the tint of the white paper around the bottle.",
+      "options": [
+        {
+          "name": "Warm white balance",
+          "label": "Warm the scene",
+          "scene": "studio:warm",
+          "prompt": "Warm the neutral label and wall slightly to suggest late afternoon. Keep exposure fixed."
+        },
+        {
+          "name": "Cool white balance",
+          "label": "Cool the scene",
+          "scene": "studio:cool",
+          "prompt": "Shift the wall and paper toward a cool morning blue. Preserve the orange of the glass."
+        }
+      ]
+    },
+    {
+      "id": "glow",
+      "category": "Color grading",
+      "question": "Draw the eye toward the light.",
+      "cue": "Watch the corners and the glow around the label.",
+      "options": [
+        {
+          "name": "Vignette",
+          "label": "Shade the edges",
+          "scene": "studio:vignette",
+          "prompt": "Add a broad, soft dark vignette centered on the product. Keep the label at its original exposure."
+        },
+        {
+          "name": "Bloom",
+          "label": "Spread the highlights",
+          "scene": "studio:bloom",
+          "prompt": "Add a restrained glow to the brightest reflections on the glass. Keep the type crisp."
+        }
+      ]
+    },
+    {
+      "id": "process",
+      "category": "Color grading",
+      "question": "Give the image a film treatment.",
+      "cue": "Compare the neutral label and the shadows on the table.",
+      "options": [
+        {
+          "name": "Bleach bypass",
+          "label": "Build dense, muted contrast",
+          "scene": "studio:bleach",
+          "prompt": "Apply a bleach bypass look to the bottle shot. Cut saturation in half and deepen the shadows with an S-curve, keeping detail in the white label."
+        },
+        {
+          "name": "Cross processing",
+          "label": "Shift the color relationships",
+          "scene": "studio:cross",
+          "prompt": "Simulate a cross-processed print with greenish shadows and warm yellow highlights. Hold the camera still."
+        }
+      ]
+    },
+    {
+      "id": "key",
+      "category": "Color grading",
+      "question": "Light the same bottle two ways.",
+      "cue": "Look at the amount of the frame left in shadow.",
+      "options": [
+        {
+          "name": "High-key lighting",
+          "label": "Surround it with soft light",
+          "scene": "studio:high",
+          "prompt": "Light the bottle against a pale sweep. Add broad fill until the shadows under the cap are soft and open."
+        },
+        {
+          "name": "Low-key lighting",
+          "label": "Let most of the set fall dark",
+          "scene": "studio:low",
+          "prompt": "Flag the fill and use a narrow side light. Let the background fall dark while a strip of light catches the label."
+        }
+      ]
+    },
+    {
+      "id": "placement",
+      "category": "Framing",
+      "question": "Where should the product sit?",
+      "cue": "Follow the guide lines as the framing settles.",
+      "options": [
+        {
+          "name": "Rule of thirds",
+          "label": "Align with a third",
+          "scene": "studio:third",
+          "prompt": "Slide the bottle onto the right vertical third. Keep the tabletop near the lower horizontal third."
+        },
+        {
+          "name": "Center framing",
+          "label": "Align with the center",
+          "scene": "studio:center",
+          "prompt": "Reframe until the bottle is centered horizontally with the cap on the vertical centerline."
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "category": "Framing",
+      "question": "Leave room for a headline.",
+      "cue": "Notice how much of the backdrop remains available.",
+      "options": [
+        {
+          "name": "Negative space",
+          "label": "Open space beside the subject",
+          "scene": "studio:space",
+          "prompt": "Move the bottle to the right and clear the left half of the frame for two lines of copy."
+        },
+        {
+          "name": "Fill the frame",
+          "label": "Move in for detail",
+          "scene": "studio:fill",
+          "prompt": "Push in until the bottle label fills the frame. Let the cap and base fall outside the crop."
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "category": "Framing",
+      "question": "Guide the eye toward the bottle.",
+      "cue": "Watch how the set directs your eye to the label.",
+      "options": [
+        {
+          "name": "Leading lines",
+          "label": "Point lines inward",
+          "scene": "studio:lines",
+          "prompt": "Run two seams in the tabletop from the lower corners toward the foot of the bottle."
+        },
+        {
+          "name": "Frame within a frame",
+          "label": "Surround the subject",
+          "scene": "studio:frame",
+          "prompt": "Shoot through a narrow arch and center the bottle inside it. Leave a sliver of space above the cap."
+        }
+      ]
+    },
+    {
+      "id": "bars",
+      "category": "Framing",
+      "question": "Fit one aspect ratio inside another.",
+      "cue": "Watch where the unused space falls.",
+      "options": [
+        {
+          "name": "Letterboxing",
+          "label": "Add bars above and below",
+          "scene": "studio:letter",
+          "prompt": "Fit the full widescreen master into a 16:9 frame. Center it with equal black bars above and below."
+        },
+        {
+          "name": "Pillarboxing",
+          "label": "Add bars on either side",
+          "scene": "studio:pillar",
+          "prompt": "Fit the full 4:3 archival shot into the 16:9 sequence. Keep the proportions and center the side bars."
+        }
+      ]
+    },
+    {
+      "id": "circle",
+      "category": "Transitions",
+      "question": "Open or close the scene in a circle.",
+      "cue": "The opening stays centered on the label.",
+      "options": [
+        {
+          "name": "Iris in",
+          "label": "Open from a point",
+          "scene": "studio:in",
+          "prompt": "Start on black and open a circular window from the label until the whole shot is visible."
+        },
+        {
+          "name": "Iris out",
+          "label": "Close to a point",
+          "scene": "studio:out",
+          "prompt": "Close an iris around the label over twelve frames. Finish on solid black."
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "category": "Transitions",
+      "question": "Bring the next shot in from the side.",
+      "cue": "Watch whether the bottle crosses the edge or travels with it.",
+      "options": [
+        {
+          "name": "Wipe transition",
+          "label": "Reveal a stationary image",
+          "scene": "studio:wipe",
+          "prompt": "Reveal the cool setup with a straight edge traveling left to right. Keep both product shots stationary."
+        },
+        {
+          "name": "Push transition",
+          "label": "Move both shots together",
+          "scene": "studio:push",
+          "prompt": "Push the cool shot in from the left and move the warm shot right at the same speed. Keep their edges touching."
+        }
+      ]
+    },
+    {
+      "id": "dip",
+      "category": "Transitions",
+      "question": "Pass through a solid color.",
+      "cue": "Check the frame exactly halfway through.",
+      "options": [
+        {
+          "name": "Dip to black",
+          "label": "Darken between shots",
+          "scene": "studio:dipblack",
+          "prompt": "Fade the warm set to black in eight frames. Bring the second setup up from black over the next eight."
+        },
+        {
+          "name": "Dip to white",
+          "label": "Brighten between shots",
+          "scene": "studio:dipwhite",
+          "prompt": "Fade the first setup to white, then fade the next one in from that same white over six frames."
+        }
+      ]
+    },
+    {
+      "id": "tiles",
+      "category": "Transitions",
+      "question": "Reveal the next scene in pieces.",
+      "cue": "Watch the edges of the mask rather than the subject.",
+      "options": [
+        {
+          "name": "Venetian blinds transition",
+          "label": "Open parallel strips",
+          "scene": "studio:blinds",
+          "prompt": "Reveal the second shot through eight horizontal blinds. Open all eight together over half a second."
+        },
+        {
+          "name": "Checkerboard transition",
+          "label": "Alternate squares",
+          "scene": "studio:checker",
+          "prompt": "Replace the warm product shot with the cool one on an eight-by-four grid. Reveal alternating squares over six frames, then the remaining squares over six more."
+        }
+      ]
+    },
+    {
+      "id": "sweep",
+      "category": "Transitions",
+      "question": "Choose the shape of the reveal.",
+      "cue": "The boundary turns on the left and splits in two on the right.",
+      "options": [
+        {
+          "name": "Clock wipe",
+          "label": "Sweep around a pivot",
+          "scene": "studio:clock",
+          "prompt": "Start at twelve o’clock and wipe clockwise around the center of the label for one full turn."
+        },
+        {
+          "name": "Barn doors transition",
+          "label": "Open from the center",
+          "scene": "studio:doors",
+          "prompt": "Open two vertical edges outward from the center. Reveal the cooler shot between them."
+        }
+      ]
+    },
+    {
+      "id": "radial",
+      "category": "Transitions",
+      "question": "Blur the shot into motion.",
+      "cue": "Look at the direction of the streaks near the corners.",
+      "options": [
+        {
+          "name": "Zoom blur",
+          "label": "Streak away from a point",
+          "scene": "studio:zoom",
+          "prompt": "Build a brief zoom blur centered on the label, stretching the outside edges radially. Resolve back to sharp focus."
+        },
+        {
+          "name": "Spin blur",
+          "label": "Curve around a point",
+          "scene": "studio:spin",
+          "prompt": "Spin the blur around the middle of the label. Keep the axis readable and lengthen the streaks toward the corners."
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "category": "Motion design",
+      "question": "Which end should feel softer?",
+      "cue": "Both dots leave and arrive together. Watch the spacing between ticks.",
+      "options": [
+        {
+          "name": "Ease in",
+          "label": "Start slowly",
+          "scene": "studio:easein",
+          "prompt": "Ease the dot into motion from the left. Build speed continuously until it crosses the right mark."
+        },
+        {
+          "name": "Ease out",
+          "label": "Finish slowly",
+          "scene": "studio:easeout",
+          "prompt": "Send the dot quickly toward the right mark and glide to a stop without overshooting."
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "category": "Motion design",
+      "question": "Give the landing some spring.",
+      "cue": "Look at which side of the target the dot can reach.",
+      "options": [
+        {
+          "name": "Bounce easing",
+          "label": "Bounce off the line",
+          "scene": "studio:bounce",
+          "prompt": "Drop the dot onto the baseline and give it three smaller bounces. Keep it above the line on every rebound."
+        },
+        {
+          "name": "Elastic easing",
+          "label": "Spring past the line",
+          "scene": "studio:elastic",
+          "prompt": "Slide the dot past its mark, then let it spring back and forth across the target with decreasing travel."
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "category": "Motion design",
+      "question": "Make the shape turn.",
+      "cue": "Watch whether the orange disc changes position.",
+      "options": [
+        {
+          "name": "Rotation",
+          "label": "Spin around its own center",
+          "scene": "studio:rotate",
+          "prompt": "Rotate the marked disc one full turn about its own center. Lock the center in place."
+        },
+        {
+          "name": "Revolution",
+          "label": "Orbit another point",
+          "scene": "studio:orbit",
+          "prompt": "Orbit the small disc once around the center marker. Keep the notch pointing upward throughout."
+        }
+      ]
+    },
+    {
+      "id": "swing",
+      "category": "Motion design",
+      "question": "Make the oscillation settle.",
+      "cue": "Check the distance from the center on successive swings.",
+      "options": [
+        {
+          "name": "Damped oscillation",
+          "label": "Lose energy over time",
+          "scene": "studio:damp",
+          "prompt": "Swing the bead across the center three times, halving its travel each cycle until it settles."
+        },
+        {
+          "name": "Simple harmonic motion",
+          "label": "Keep a steady rhythm",
+          "scene": "studio:sine",
+          "prompt": "Move the bead back and forth in a sine wave. Keep each cycle the same length and slow smoothly at both ends."
+        }
+      ]
+    },
+    {
+      "id": "shutter",
+      "category": "Motion design",
+      "question": "Show the path of a fast object.",
+      "cue": "Look for a continuous streak or distinct silhouettes.",
+      "options": [
+        {
+          "name": "Motion blur",
+          "label": "Blend the exposure",
+          "scene": "studio:blur",
+          "prompt": "Give the moving ball a short horizontal blur proportional to its speed. Keep the background sharp."
+        },
+        {
+          "name": "Stroboscopic effect",
+          "label": "Separate the positions",
+          "scene": "studio:strobe",
+          "prompt": "Show the moving ball at six evenly spaced instants on one frame, with crisp gaps between impressions."
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "category": "Motion design",
+      "question": "Put a picture inside a shape.",
+      "cue": "Watch the hard silhouette and the soft painted edge.",
+      "options": [
+        {
+          "name": "Clipping mask",
+          "label": "Use another layer’s outline",
+          "scene": "studio:clip",
+          "prompt": "Clip the product photo to a circular shape layer. Slide the circle across the stationary image."
+        },
+        {
+          "name": "Layer mask",
+          "label": "Paint visibility on the layer",
+          "scene": "studio:mask",
+          "prompt": "Paint a soft white stripe into a black layer mask to reveal the label. Feather both edges into the dark field."
+        }
+      ]
+    },
+    {
+      "id": "fade",
+      "category": "Sound design",
+      "question": "Bring the music in or take it out.",
+      "cue": "Listen for which end of the phrase is quiet.",
+      "options": [
+        {
+          "name": "Fade in",
+          "label": "Grow from silence",
+          "scene": "wave:fadein",
+          "prompt": "Fade the opening chord up from silence over three seconds. Hold the pitch steady."
+        },
+        {
+          "name": "Fade out",
+          "label": "Disappear into silence",
+          "scene": "wave:fadeout",
+          "prompt": "Start the chord at its normal level and fade it to silence before the final cut."
+        }
+      ]
+    },
+    {
+      "id": "filter",
+      "category": "Sound design",
+      "question": "Change the weight of the sound.",
+      "cue": "Listen for the bass under the bright upper notes.",
+      "options": [
+        {
+          "name": "Low-pass filter",
+          "label": "Keep the low end",
+          "scene": "wave:lowpass",
+          "prompt": "Low-pass the music at 450 Hz so the high notes recede and the bass remains."
+        },
+        {
+          "name": "High-pass filter",
+          "label": "Keep the high end",
+          "scene": "wave:highpass",
+          "prompt": "High-pass the same music at 900 Hz to thin out the bass and leave the bright notes."
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "category": "Sound design",
+      "question": "Give a short sound some space.",
+      "cue": "Count the echoes or listen for a smooth tail.",
+      "options": [
+        {
+          "name": "Delay",
+          "label": "Repeat the sound",
+          "scene": "wave:delay",
+          "prompt": "Repeat each pluck at 320 ms intervals and turn each echo down until it disappears."
+        },
+        {
+          "name": "Reverb",
+          "label": "Surround it with reflections",
+          "scene": "wave:reverb",
+          "prompt": "Put the pluck in a small hall. Let the reflections decay smoothly for about one second."
+        }
+      ]
+    },
+    {
+      "id": "modulate",
+      "category": "Sound design",
+      "question": "Make the sustained note waver.",
+      "cue": "Listen for a change in loudness or a change in tuning.",
+      "options": [
+        {
+          "name": "Tremolo",
+          "label": "Pulse the level",
+          "scene": "wave:tremolo",
+          "prompt": "Pulse the level of the sustained note five times per second without moving its pitch."
+        },
+        {
+          "name": "Vibrato",
+          "label": "Bend the pitch",
+          "scene": "wave:vibrato",
+          "prompt": "Rock the sustained note gently above and below pitch five times per second. Hold its level steady."
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "category": "Sound design",
+      "question": "Change the pitch or the duration.",
+      "cue": "Listen to where the final note lands.",
+      "options": [
+        {
+          "name": "Pitch shift",
+          "label": "Transpose the notes",
+          "scene": "wave:pitch",
+          "prompt": "Transpose the three-note phrase up one octave. Keep the start and release of each note in place."
+        },
+        {
+          "name": "Time stretching",
+          "label": "Lengthen the phrase",
+          "scene": "wave:stretch",
+          "prompt": "Play the phrase at half speed with pitch preservation. Double the length of each note and gap."
+        }
+      ]
+    },
+    {
+      "id": "stereo",
+      "category": "Sound design",
+      "question": "Move a sound across the screen.",
+      "cue": "Use headphones and follow the note between your ears.",
+      "options": [
+        {
+          "name": "Stereo panning",
+          "label": "Travel left to right",
+          "scene": "wave:pan",
+          "prompt": "Pan the tone from the left speaker to the right over the length of the shot. Keep the pitch fixed."
+        },
+        {
+          "name": "Mono audio",
+          "label": "Keep one centered signal",
+          "scene": "wave:mono",
+          "prompt": "Fold the cue to mono and send the same signal to both speakers. Keep it centered for the whole shot."
+        }
+      ]
+    },
+    {
+      "id": "dynamics",
+      "category": "Sound design",
+      "question": "Shape the energy of the phrase.",
+      "cue": "Listen to the strength of the repeated notes.",
+      "options": [
+        {
+          "name": "Crescendo",
+          "label": "Build note by note",
+          "scene": "wave:crescendo",
+          "prompt": "Play eight even pulses on the same note, making each one a little louder than the last."
+        },
+        {
+          "name": "Diminuendo",
+          "label": "Soften note by note",
+          "scene": "wave:dim",
+          "prompt": "Repeat the same note eight times at a steady tempo and reduce the level with each attack."
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "category": "Sound design",
+      "question": "Place an echo behind the sound.",
+      "cue": "Use headphones to locate the returning sound.",
+      "options": [
+        {
+          "name": "Slapback delay",
+          "label": "Add one quick repeat",
+          "scene": "wave:slap",
+          "prompt": "Add a single quieter echo 110 ms after the pluck. Turn feedback off."
+        },
+        {
+          "name": "Ping-pong delay",
+          "label": "Bounce repeats between channels",
+          "scene": "wave:ping",
+          "prompt": "Send the pluck through a stereo delay with a 320 ms interval. Alternate sides and fade each repeat."
+        }
+      ]
+    }
+  ],
+  "promptRubric": {
+    "questions": {
+      "specificity": {
+        "type": "noul",
+        "instructions": "Does the term describe a distinct observable visual, sound, or editorial choice relevant to a production brief?"
+      },
+      "executable": {
+        "type": "noul",
+        "instructions": "Does the example prompt give the editor or filmmaker enough concrete direction to perform the requested operation on the subject?"
+      },
+      "fidelity": {
+        "type": "noul",
+        "instructions": "Does the example prompt demonstrate the stated technique without contradicting its plain-language definition?"
+      }
+    },
+    "thresholds": {
+      "specificity": 0.62,
+      "executable": 0.68,
+      "fidelity": 0.72
+    }
+  },
+  "revisions": [
+    {
+      "prior": {
+        "name": "Checkerboard transition",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.6,
+          "fidelity": 0.87
+        },
+        "pass": false,
+        "requestSha256": "afae9ec5ebd579e0c29ccdbc4204904b7592d9794163e6216318fd0c1e40b50f"
+      },
+      "originalPrompt": "Bring in the second setup through alternating squares, then fill the remaining squares to complete the cut."
+    },
+    {
+      "prior": {
+        "name": "Bleach bypass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.63,
+          "fidelity": 0.8
+        },
+        "pass": false,
+        "requestSha256": "b4a8700981e7d396a860960b27001884c293eb847f5ec2ad95edfa9696642839"
+      },
+      "originalPrompt": "Emulate bleach bypass with deep shadows and reduced saturation. Hold detail in the white label."
+    }
+  ]
+}

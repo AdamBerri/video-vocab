@@ -1,0 +1,16 @@
+{
+  "questions": {
+    "software": {
+      "type": "noul",
+      "instructions": "Does the announcement promote cloud software, a developer platform/API, or a web-based software product used for work, collaboration, development or creation? Exclude pure entertainment, hardware, unrelated press and model research with no usable product."
+    },
+    "release": {
+      "type": "noul",
+      "instructions": "Is this announcement about a new software product, a new feature, integration, or a specific release becoming available? It should give evidence of an actual product introduction. Exclude generic demos without announcement context, recaps, recruitment, fundraising, events and promotions or discounts alone."
+    }
+  },
+  "thresholds": {
+    "software": 0.78,
+    "release": 0.72
+  }
+}

@@ -1,0 +1,25 @@
+# Frame Tricks
+
+> Explore 200 original, interactive motion studies. Each has one adjustable control, three pause points and an editing direction. An agent can share an offline player and recover exact settings from the user's choice.
+
+## Start
+
+- [Explore the library](https://frametricks.com/)
+- [Play a study with custom timing](https://frametricks.com/#dolly-zoom?level=65&seconds=3&beat=2)
+- [Agent workflow](https://github.com/AdamBerri/video-vocab/blob/main/docs/agents.md)
+- [Motion Studies skill](https://github.com/AdamBerri/video-vocab/blob/main/skills/motion-studies/SKILL.md)
+- [Guided sets](https://github.com/AdamBerri/video-vocab/blob/main/docs/paths.md)
+- [Category index](https://github.com/AdamBerri/video-vocab/blob/main/docs/catalog.md)
+- [Quality and limitations](https://github.com/AdamBerri/video-vocab/blob/main/docs/quality.md)
+
+## Machine-readable files
+
+- [Studies](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/skills/motion-studies/studies.json)
+- [Study schema](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/docs/studies.schema.json)
+- [Guided sets](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/skills/motion-studies/paths.json)
+
+## Downloads
+
+- [Offline player](https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html)
+- [Skill bundle](https://github.com/AdamBerri/video-vocab/releases/latest/download/motion-studies.zip)
+- [GIF collection](https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-GIFs.zip)

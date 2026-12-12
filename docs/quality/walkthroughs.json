@@ -1,0 +1,3081 @@
+{
+  "rubric": {
+    "model": "gemini-decision-1",
+    "weights": {
+      "video": 0.7,
+      "checks": 0.3
+    },
+    "thresholds": {
+      "reviewDimensionBelow": 0.75,
+      "targetComposite": 90,
+      "requireAllActions": true
+    },
+    "questions": {
+      "purpose": "Does the product clearly help someone discover, isolate and learn an animation technique, rather than just watch a film? A clear path into a purpose-built demo counts. Judge the UI, not the production value of the film.",
+      "flow": "Can someone follow the intended task in this recording without guessing their location or losing the result? Judge the visible sequence, the next action and how clearly state changes are communicated.",
+      "readability": "Is the active content legible at this viewport with comfortably sized labels and controls, no clipped text, awkward wraps or obscured actions? Ignore recording compression.",
+      "craft": "Does the UI itself have a distinctive, polished visual identity, careful spacing, hierarchy and balanced proportions worthy of a professional motion design tool? Ignore the attractiveness of third party media.",
+      "response": "Do changes in the UI feel direct, stable and smooth, with timely visual feedback and no disorienting jumps or dead moments? Ignore the green tap indicators and capture framerate.",
+      "delight": "Would an editor likely enjoy exploring more techniques in this specific interface because the interactions and examples feel expressive, satisfying and playful?",
+      "control": "Is there a shopping cart checkout where the user enters a payment card number?"
+    }
+  },
+  "rows": [
+    {
+      "id": "desktop-tour-Data",
+      "goal": "Browse the entire Data collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Rank change": true,
+        "Chart tracer": true,
+        "Donut build": true,
+        "Route trace": true,
+        "Find the trend": true,
+        "Flow map": true,
+        "Gauge sweep": true,
+        "Heat map": true,
+        "Stacked growth": true,
+        "Count and underline": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8118,
+        "control": 0.035,
+        "flow": 0.7034,
+        "delight": 0.8702,
+        "craft": 0.7987,
+        "purpose": 0.897,
+        "readability": 0.8728
+      },
+      "total": 87.8,
+      "video": 82.56,
+      "actions": 100.0,
+      "clipSha": "450c5e604521c7071018d518fb9770cddd797f05df90d67b0d7850914a52e116"
+    },
+    {
+      "id": "desktop-tour-Generative",
+      "goal": "Browse the entire Generative collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Harmonic orb": true,
+        "Rosette trace": true,
+        "Seed spirals": true,
+        "Living mosaic": true,
+        "Magnetic lines": true,
+        "Dune mesh": true,
+        "Branch growth": true,
+        "Pendulum plot": true,
+        "Infinite rooms": true,
+        "Ribbon current": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.7012,
+        "flow": 0.7415,
+        "control": 0.0426,
+        "readability": 0.8861,
+        "delight": 0.8724,
+        "craft": 0.8351,
+        "response": 0.8306
+      },
+      "total": 86.78,
+      "video": 81.12,
+      "actions": 100.0,
+      "clipSha": "c242aa8de9e3cbbda461ec56cac340fa73a05e7b578f8ef3c90a7066ec76ca7d"
+    },
+    {
+      "id": "desktop-tour-Materials",
+      "goal": "Browse the entire Materials collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Pleated halo": true,
+        "Silk wave": true,
+        "Fluted glass": true,
+        "Foil fold": true,
+        "Soap film": true,
+        "Ink plume": true,
+        "Liquid metal": true,
+        "Clay press": true,
+        "Paper tear": true,
+        "Sand drawing": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8726,
+        "control": 0.0265,
+        "response": 0.8653,
+        "flow": 0.7931,
+        "purpose": 0.4204,
+        "delight": 0.8701,
+        "craft": 0.8155
+      },
+      "total": 84.1,
+      "video": 77.28,
+      "actions": 100.0,
+      "clipSha": "0d92969e833519113fd1c0dd87abf8d114e7b8aeb7f5f2f08f393eaea215e102"
+    },
+    {
+      "id": "desktop-tour-Product",
+      "goal": "Browse the entire Product collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Phone turn": true,
+        "Key travel": true,
+        "Can spin": true,
+        "Laptop hinge": true,
+        "Dial detents": true,
+        "Box reveal": true,
+        "Finish swap": true,
+        "Watch crown": true,
+        "Lens stack": true,
+        "Label swing": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.865,
+        "delight": 0.8812,
+        "purpose": 0.7746,
+        "craft": 0.701,
+        "flow": 0.6779,
+        "control": 0.0329,
+        "response": 0.8069
+      },
+      "total": 84.91,
+      "video": 78.44,
+      "actions": 100.0,
+      "clipSha": "0f824e7cc6610c13369ca46e1132aef36fd492277703e3e028c9b255bedab7d7"
+    },
+    {
+      "id": "phone-tour-Data",
+      "goal": "Browse the entire Data collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Rank change": true,
+        "Chart tracer": true,
+        "Donut build": true,
+        "Route trace": true,
+        "Find the trend": true,
+        "Flow map": true,
+        "Gauge sweep": true,
+        "Heat map": true,
+        "Stacked growth": true,
+        "Count and underline": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.7607,
+        "response": 0.7492,
+        "control": 0.0512,
+        "purpose": 0.7712,
+        "readability": 0.7764,
+        "flow": 0.6078,
+        "craft": 0.6724
+      },
+      "total": 80.61,
+      "video": 72.3,
+      "actions": 100.0,
+      "clipSha": "7f29cb99f2f7e91363db71d9ac1a34a04e2c720906029bd6294804bf5174aa75"
+    },
+    {
+      "id": "phone-tour-Generative",
+      "goal": "Browse the entire Generative collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Harmonic orb": true,
+        "Rosette trace": true,
+        "Seed spirals": true,
+        "Living mosaic": true,
+        "Magnetic lines": true,
+        "Dune mesh": true,
+        "Branch growth": true,
+        "Pendulum plot": true,
+        "Infinite rooms": true,
+        "Ribbon current": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7265,
+        "delight": 0.8633,
+        "control": 0.042,
+        "purpose": 0.8299,
+        "craft": 0.6818,
+        "flow": 0.7495,
+        "readability": 0.8491
+      },
+      "total": 84.83,
+      "video": 78.33,
+      "actions": 100.0,
+      "clipSha": "79ecaf91ba7e4989dcd8367f73a5aec9e0487f5a09a935cb13f6a9577c64df18"
+    },
+    {
+      "id": "phone-tour-Materials",
+      "goal": "Browse the entire Materials collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Pleated halo": true,
+        "Silk wave": true,
+        "Fluted glass": true,
+        "Foil fold": true,
+        "Soap film": true,
+        "Ink plume": true,
+        "Liquid metal": true,
+        "Clay press": true,
+        "Paper tear": true,
+        "Sand drawing": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.6871,
+        "purpose": 0.7995,
+        "control": 0.0458,
+        "flow": 0.8018,
+        "readability": 0.7555,
+        "response": 0.7724,
+        "delight": 0.8511
+      },
+      "total": 84.45,
+      "video": 77.79,
+      "actions": 100.0,
+      "clipSha": "d22fa4e64e1eba32fbb8d8401106356a45202980d58d6b6dd3a267922c56fd85"
+    },
+    {
+      "id": "phone-tour-Product",
+      "goal": "Browse the entire Product collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Phone turn": true,
+        "Key travel": true,
+        "Can spin": true,
+        "Laptop hinge": true,
+        "Dial detents": true,
+        "Box reveal": true,
+        "Finish swap": true,
+        "Watch crown": true,
+        "Lens stack": true,
+        "Label swing": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8903,
+        "readability": 0.8477,
+        "control": 0.0829,
+        "delight": 0.8631,
+        "flow": 0.7305,
+        "response": 0.838,
+        "craft": 0.7584
+      },
+      "total": 87.49,
+      "video": 82.13,
+      "actions": 100.0,
+      "clipSha": "adedf40390b7d93324dd1f2ed2d440c94e423300ba371a2eda1d4c8c34d9eba4"
+    },
+    {
+      "id": "desktop-tour-Cuts",
+      "goal": "Browse the entire Cuts collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Match on action": true,
+        "Film burn": true,
+        "Film advance": true,
+        "Slice relay": true,
+        "Smash cut": true,
+        "Freeze poster": true,
+        "Jump sequence": true,
+        "Shape bridge": true,
+        "Zoom through": true,
+        "Split takeover": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8305,
+        "purpose": 0.8251,
+        "craft": 0.7709,
+        "control": 0.0119,
+        "flow": 0.7697,
+        "delight": 0.9013,
+        "readability": 0.8634
+      },
+      "total": 87.88,
+      "video": 82.68,
+      "actions": 100.0,
+      "clipSha": "e11a06e5f96dbb298de4d4990f6ed69023d27c2771712db7a11dd89a21a37f0c"
+    },
+    {
+      "id": "desktop-tour-Mechanics",
+      "goal": "Browse the entire Mechanics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Meshing gears": true,
+        "Split flap": true,
+        "Scissor lift": true,
+        "Slider crank": true,
+        "Conveyor": true,
+        "Rack and pinion": true,
+        "Counterweight": true,
+        "Click mechanism": true,
+        "Folding bridge": true,
+        "Cam follower": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7808,
+        "readability": 0.8257,
+        "purpose": 0.8893,
+        "control": 0.0458,
+        "craft": 0.8248,
+        "flow": 0.6456,
+        "delight": 0.8626
+      },
+      "total": 86.34,
+      "video": 80.48,
+      "actions": 100.0,
+      "clipSha": "3fa6ee8d903f88b46aab5a9a6cdbe802d7c36539130f9e6ec59127d5c4b0d383"
+    },
+    {
+      "id": "desktop-tour-Optics",
+      "goal": "Browse the entire Optics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Kaleidoscope": true,
+        "Moiré drift": true,
+        "Bokeh pull": true,
+        "Long exposure": true,
+        "Blind shadows": true,
+        "Waterline": true,
+        "Floor reflection": true,
+        "Anamorphic type": true,
+        "Glass caustic": true,
+        "Iris pull": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8414,
+        "craft": 0.7892,
+        "delight": 0.8569,
+        "flow": 0.7168,
+        "readability": 0.8685,
+        "control": 0.0313,
+        "response": 0.8279
+      },
+      "total": 87.17,
+      "video": 81.68,
+      "actions": 100.0,
+      "clipSha": "2df7828194730179cfcbb120d2efed6f636b93b4800034fac1d6b67a3676bbcf"
+    },
+    {
+      "id": "desktop-tour-Physics",
+      "goal": "Browse the entire Physics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Domino run": true,
+        "String pluck": true,
+        "Billiard collision": true,
+        "Hourglass": true,
+        "Gravity turn": true,
+        "Coupled springs": true,
+        "Buoyant rebound": true,
+        "Taut line": true,
+        "Pinned cloth": true,
+        "Water jet": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8249,
+        "delight": 0.8811,
+        "craft": 0.8723,
+        "control": 0.0297,
+        "readability": 0.8324,
+        "purpose": 0.867,
+        "flow": 0.7418
+      },
+      "total": 88.56,
+      "video": 83.66,
+      "actions": 100.0,
+      "clipSha": "387494257ff103011689a7fb9d83ddcaa83ab6e3656affbbec798b530a0df227"
+    },
+    {
+      "id": "desktop-tour-Workflows",
+      "goal": "Browse the entire Workflows collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Command palette": true,
+        "Live filter": true,
+        "Card handoff": true,
+        "Code change": true,
+        "Calendar snap": true,
+        "Live cursors": true,
+        "Upload complete": true,
+        "Timeline trim": true,
+        "Version scrub": true,
+        "Inbox zero": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7943,
+        "readability": 0.8931,
+        "purpose": 0.9121,
+        "craft": 0.8778,
+        "response": 0.8789,
+        "delight": 0.9144,
+        "control": 0.0301
+      },
+      "total": 91.49,
+      "video": 87.84,
+      "actions": 100.0,
+      "clipSha": "295875ef9ebb8f99ba26875792bbbfdfdbf352797a81b084bfebb59ab8007f27"
+    },
+    {
+      "id": "phone-tour-Cuts",
+      "goal": "Browse the entire Cuts collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Match on action": true,
+        "Film burn": true,
+        "Film advance": true,
+        "Slice relay": true,
+        "Smash cut": true,
+        "Freeze poster": true,
+        "Jump sequence": true,
+        "Shape bridge": true,
+        "Zoom through": true,
+        "Split takeover": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8479,
+        "delight": 0.8565,
+        "response": 0.7899,
+        "craft": 0.6451,
+        "flow": 0.7312,
+        "control": 0.0403,
+        "purpose": 0.807
+      },
+      "total": 84.57,
+      "video": 77.96,
+      "actions": 100.0,
+      "clipSha": "d3629eca6e68ee5612309f7f1b5bf44509b3cd6063a87290881b0b579aef8bf8"
+    },
+    {
+      "id": "phone-tour-Mechanics",
+      "goal": "Browse the entire Mechanics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Meshing gears": true,
+        "Split flap": true,
+        "Scissor lift": true,
+        "Slider crank": true,
+        "Conveyor": true,
+        "Rack and pinion": true,
+        "Counterweight": true,
+        "Click mechanism": true,
+        "Folding bridge": true,
+        "Cam follower": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.6377,
+        "response": 0.7543,
+        "flow": 0.732,
+        "readability": 0.8497,
+        "control": 0.0517,
+        "purpose": 0.8663,
+        "delight": 0.829
+      },
+      "total": 84.47,
+      "video": 77.82,
+      "actions": 100.0,
+      "clipSha": "ae46e897ff2de80035ca37d26ccab0700ac25da81637c23dfc0812c01b67db33"
+    },
+    {
+      "id": "phone-tour-Optics",
+      "goal": "Browse the entire Optics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Kaleidoscope": true,
+        "Moiré drift": true,
+        "Bokeh pull": true,
+        "Long exposure": true,
+        "Blind shadows": true,
+        "Waterline": true,
+        "Floor reflection": true,
+        "Anamorphic type": true,
+        "Glass caustic": true,
+        "Iris pull": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8285,
+        "readability": 0.8249,
+        "control": 0.0368,
+        "flow": 0.8164,
+        "purpose": 0.909,
+        "delight": 0.8661,
+        "craft": 0.6193
+      },
+      "total": 86.75,
+      "video": 81.07,
+      "actions": 100.0,
+      "clipSha": "16066f92fdfdac1c3a7fb02cb2595f5220e2196359ae1e2593b5a0d2045aca3b"
+    },
+    {
+      "id": "phone-tour-Physics",
+      "goal": "Browse the entire Physics collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Domino run": true,
+        "String pluck": true,
+        "Billiard collision": true,
+        "Hourglass": true,
+        "Gravity turn": true,
+        "Coupled springs": true,
+        "Buoyant rebound": true,
+        "Taut line": true,
+        "Pinned cloth": true,
+        "Water jet": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8649,
+        "delight": 0.8613,
+        "craft": 0.7425,
+        "purpose": 0.8614,
+        "flow": 0.7691,
+        "control": 0.0676,
+        "readability": 0.834
+      },
+      "total": 87.55,
+      "video": 82.22,
+      "actions": 100.0,
+      "clipSha": "7744ba12de07a3560fc3a03d6d6cc0d2c4b5a75b5e9559080f1c7711d745a439"
+    },
+    {
+      "id": "phone-tour-Workflows",
+      "goal": "Browse the entire Workflows collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Command palette": true,
+        "Live filter": true,
+        "Card handoff": true,
+        "Code change": true,
+        "Calendar snap": true,
+        "Live cursors": true,
+        "Upload complete": true,
+        "Timeline trim": true,
+        "Version scrub": true,
+        "Inbox zero": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7987,
+        "flow": 0.6355,
+        "delight": 0.8507,
+        "craft": 0.7552,
+        "control": 0.0463,
+        "purpose": 0.8923,
+        "readability": 0.7785
+      },
+      "total": 84.96,
+      "video": 78.51,
+      "actions": 100.0,
+      "clipSha": "eaada386eff6fbd44af2c64e290ebd41dec5b1c90a9acbd72833812cadff8223"
+    },
+    {
+      "id": "desktop-tour-Camera",
+      "goal": "Browse the entire Camera collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Dolly zoom": true,
+        "Rack focus": true,
+        "Fly through": true,
+        "Crane reveal": true,
+        "Fisheye": true,
+        "Camera shake": true,
+        "Crash zoom": true,
+        "Camera roll": true,
+        "Pull back": true,
+        "Parallax": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9215,
+        "response": 0.8165,
+        "readability": 0.8453,
+        "delight": 0.8478,
+        "craft": 0.7911,
+        "control": 0.0258,
+        "flow": 0.703
+      },
+      "total": 87.46,
+      "video": 82.09,
+      "actions": 100.0,
+      "clipSha": "c81c29930bf9f1210362d5f329ead7cfe7d5e42a16764eb909ee17bc2475859d"
+    },
+    {
+      "id": "desktop-tour-Space",
+      "goal": "Browse the entire Space collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Gimbal rings": true,
+        "Pendulum transfer": true,
+        "Double helix": true,
+        "Nested cubes": true,
+        "Isometric rise": true,
+        "Orbit": true,
+        "Exploded view": true,
+        "Card fan": true,
+        "Path following": true,
+        "Perspective tilt": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8805,
+        "control": 0.0238,
+        "delight": 0.8669,
+        "craft": 0.7674,
+        "response": 0.8276,
+        "purpose": 0.86,
+        "flow": 0.7573
+      },
+      "total": 87.86,
+      "video": 82.66,
+      "actions": 100.0,
+      "clipSha": "2afc1b558e3691d20896921f3433cd111ec9f8a22fc596a13a0fb69578cf9048"
+    },
+    {
+      "id": "desktop-tour-Timing",
+      "goal": "Browse the entire Timing collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Anticipation": true,
+        "Pendulum wave": true,
+        "Impact frame": true,
+        "Follow through": true,
+        "Stepped motion": true,
+        "Stagger": true,
+        "Elastic easing": true,
+        "Speed ramp": true,
+        "Bounce": true,
+        "Wave field": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.835,
+        "control": 0.01,
+        "readability": 0.9036,
+        "delight": 0.8863,
+        "purpose": 0.9238,
+        "flow": 0.7426,
+        "response": 0.8387
+      },
+      "total": 89.85,
+      "video": 85.5,
+      "actions": 100.0,
+      "clipSha": "84b8db75b572bccc6db1dd620b9a0510a9e495e4410e539dfdeab1fe2dadfd9c"
+    },
+    {
+      "id": "desktop-tour-Transitions",
+      "goal": "Browse the entire Transitions collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Venetian blinds": true,
+        "Page curl": true,
+        "Tile flip": true,
+        "Ink spread": true,
+        "Through the O": true,
+        "Whip pan": true,
+        "Foreground wipe": true,
+        "Shape mask": true,
+        "Graphic match": true,
+        "Push": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0212,
+        "purpose": 0.9203,
+        "response": 0.8719,
+        "craft": 0.8081,
+        "readability": 0.8964,
+        "flow": 0.7676,
+        "delight": 0.8428
+      },
+      "total": 89.58,
+      "video": 85.12,
+      "actions": 100.0,
+      "clipSha": "b7cce3618ad939b433e0f84d97d1748b1025887e461b5bb73e5ce4818931f3f0"
+    },
+    {
+      "id": "desktop-tour-Type",
+      "goal": "Browse the entire Type collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Type cylinder": true,
+        "Tracking burst": true,
+        "Typewriter": true,
+        "Outline echo": true,
+        "Kinetic type": true,
+        "Letter cascade": true,
+        "Rolling numerals": true,
+        "Write on": true,
+        "Line reveal": true,
+        "Text knockout": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7554,
+        "control": 0.0463,
+        "readability": 0.8671,
+        "craft": 0.7564,
+        "response": 0.8091,
+        "delight": 0.8646,
+        "purpose": 0.8688
+      },
+      "total": 87.42,
+      "video": 82.02,
+      "actions": 100.0,
+      "clipSha": "ad1a13d45835b5e425d69e97ac8273571d716ea01d8a3b9152c026c4f798a84b"
+    },
+    {
+      "id": "phone-tour-Camera",
+      "goal": "Browse the entire Camera collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Dolly zoom": true,
+        "Rack focus": true,
+        "Fly through": true,
+        "Crane reveal": true,
+        "Fisheye": true,
+        "Camera shake": true,
+        "Crash zoom": true,
+        "Camera roll": true,
+        "Pull back": true,
+        "Parallax": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8785,
+        "craft": 0.6975,
+        "control": 0.0312,
+        "readability": 0.8314,
+        "response": 0.8412,
+        "delight": 0.85,
+        "flow": 0.6994
+      },
+      "total": 85.98,
+      "video": 79.97,
+      "actions": 100.0,
+      "clipSha": "f0bc72f42675c2723429c6056648ec81dee0743b7ecdcfbf3bd4e3ec42d80a84"
+    },
+    {
+      "id": "phone-tour-Space",
+      "goal": "Browse the entire Space collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Gimbal rings": true,
+        "Pendulum transfer": true,
+        "Double helix": true,
+        "Nested cubes": true,
+        "Isometric rise": true,
+        "Orbit": true,
+        "Exploded view": true,
+        "Card fan": true,
+        "Path following": true,
+        "Perspective tilt": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8575,
+        "response": 0.8238,
+        "purpose": 0.9144,
+        "craft": 0.7758,
+        "flow": 0.7116,
+        "control": 0.0464,
+        "delight": 0.8489
+      },
+      "total": 87.54,
+      "video": 82.2,
+      "actions": 100.0,
+      "clipSha": "c7e74323e09c682fa54461a20f6b7fc743deccbae64d921c510e578b36efdd02"
+    },
+    {
+      "id": "phone-tour-Timing",
+      "goal": "Browse the entire Timing collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Anticipation": true,
+        "Pendulum wave": true,
+        "Impact frame": true,
+        "Follow through": true,
+        "Stepped motion": true,
+        "Stagger": true,
+        "Elastic easing": true,
+        "Speed ramp": true,
+        "Bounce": true,
+        "Wave field": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.8296,
+        "purpose": 0.9389,
+        "craft": 0.8098,
+        "readability": 0.8385,
+        "control": 0.0328,
+        "delight": 0.8668,
+        "flow": 0.7129
+      },
+      "total": 88.29,
+      "video": 83.28,
+      "actions": 100.0,
+      "clipSha": "a125bc204d59ad5ab16ef63cbb098f8728565a27db8e1ea331ce1ecc4b8bbf7e"
+    },
+    {
+      "id": "phone-tour-Transitions",
+      "goal": "Browse the entire Transitions collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Venetian blinds": true,
+        "Page curl": true,
+        "Tile flip": true,
+        "Ink spread": true,
+        "Through the O": true,
+        "Whip pan": true,
+        "Foreground wipe": true,
+        "Shape mask": true,
+        "Graphic match": true,
+        "Push": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.6127,
+        "readability": 0.8362,
+        "control": 0.0546,
+        "response": 0.8005,
+        "purpose": 0.9116,
+        "delight": 0.844,
+        "flow": 0.803
+      },
+      "total": 86.09,
+      "video": 80.13,
+      "actions": 100.0,
+      "clipSha": "e799d682dd031a2bd7e5f9c59b0a555c269be3e77f71e344067f5ec933849d7b"
+    },
+    {
+      "id": "phone-tour-Type",
+      "goal": "Browse the entire Type collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Type cylinder": true,
+        "Tracking burst": true,
+        "Typewriter": true,
+        "Outline echo": true,
+        "Kinetic type": true,
+        "Letter cascade": true,
+        "Rolling numerals": true,
+        "Write on": true,
+        "Line reveal": true,
+        "Text knockout": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7617,
+        "readability": 0.8364,
+        "delight": 0.8545,
+        "control": 0.0328,
+        "flow": 0.7687,
+        "purpose": 0.8986,
+        "craft": 0.5927
+      },
+      "total": 84.98,
+      "video": 78.54,
+      "actions": 100.0,
+      "clipSha": "11c97fdddbc82b2c61cc55177312283e32fb039fb44b252c54fbebb9bd1d2433"
+    },
+    {
+      "id": "desktop-tour-Effects",
+      "goal": "Browse the entire Effects collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Signal tear": true,
+        "Water ripple": true,
+        "Halftone": true,
+        "Channel split": true,
+        "Time slice": true,
+        "Motion trails": true,
+        "Particle breakup": true,
+        "Light sweep": true,
+        "Pixel scatter": true,
+        "Polarity switch": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0404,
+        "purpose": 0.8053,
+        "response": 0.8073,
+        "readability": 0.8227,
+        "craft": 0.8371,
+        "delight": 0.8513,
+        "flow": 0.7169
+      },
+      "total": 86.47,
+      "video": 80.68,
+      "actions": 100.0,
+      "clipSha": "5222616a31e9b2f1b31061678ae25488993a4373a79683e8fd2eedb037ae3dac"
+    },
+    {
+      "id": "desktop-tour-Forms",
+      "goal": "Browse the entire Forms collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Ribbon knot": true,
+        "Accordion fold": true,
+        "Liquid union": true,
+        "Radial bloom": true,
+        "Squircle": true,
+        "Möbius strip": true,
+        "Contour lines": true,
+        "Over and under": true,
+        "Shape relay": true,
+        "Pinwheel": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0326,
+        "delight": 0.885,
+        "response": 0.7947,
+        "readability": 0.868,
+        "craft": 0.7733,
+        "flow": 0.699,
+        "purpose": 0.8851
+      },
+      "total": 87.23,
+      "video": 81.75,
+      "actions": 100.0,
+      "clipSha": "4dad6fb154487ad17923cdde9489e9ba00a242738dd3c6894479657c2a4886e3"
+    },
+    {
+      "id": "desktop-tour-Interface",
+      "goal": "Browse the entire Interface collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Cursor lens": true,
+        "Button to check": true,
+        "Comment pins": true,
+        "Stack to grid": true,
+        "Message merge": true,
+        "Code to output": true,
+        "Wave to words": true,
+        "Shortlist": true,
+        "Color ripple": true,
+        "Thumbnail to detail": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7589,
+        "purpose": 0.8595,
+        "control": 0.0359,
+        "response": 0.8415,
+        "readability": 0.8372,
+        "delight": 0.8711,
+        "craft": 0.7941
+      },
+      "total": 87.89,
+      "video": 82.7,
+      "actions": 100.0,
+      "clipSha": "b521802eef2ea01f47a257c0dc79c547d6786c3c6f62517e10bc6e2357996471"
+    },
+    {
+      "id": "desktop-tour-Light",
+      "goal": "Browse the entire Light collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Eclipse": true,
+        "Prism split": true,
+        "Light leak": true,
+        "Neon ignition": true,
+        "Long shadow": true,
+        "Light tracer": true,
+        "Pool light": true,
+        "Spotlight reveal": true,
+        "Lens flare": true,
+        "Volumetric rays": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8801,
+        "response": 0.8181,
+        "control": 0.037,
+        "purpose": 0.9138,
+        "flow": 0.8384,
+        "craft": 0.8077,
+        "readability": 0.8697
+      },
+      "total": 89.82,
+      "video": 85.46,
+      "actions": 100.0,
+      "clipSha": "d93b79f116abd022b309624073ff819d98ac35406902c8ed05acf106616a168e"
+    },
+    {
+      "id": "desktop-tour-Particles",
+      "goal": "Browse the entire Particles collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Particle vortex": true,
+        "Magnetic type": true,
+        "Starburst": true,
+        "Flow field": true,
+        "Depth drift": true,
+        "Constellation": true,
+        "Particle fountain": true,
+        "Star tunnel": true,
+        "Point cloud morph": true,
+        "Radial spectrum": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0479,
+        "readability": 0.896,
+        "purpose": 0.7458,
+        "craft": 0.8467,
+        "response": 0.8527,
+        "delight": 0.9031,
+        "flow": 0.7541
+      },
+      "total": 88.31,
+      "video": 83.31,
+      "actions": 100.0,
+      "clipSha": "2e11c3187135996aa8407b48e5e162b7a237cfbfb39a37775690de5a7e4283bc"
+    },
+    {
+      "id": "phone-tour-Effects",
+      "goal": "Browse the entire Effects collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Signal tear": true,
+        "Water ripple": true,
+        "Halftone": true,
+        "Channel split": true,
+        "Time slice": true,
+        "Motion trails": true,
+        "Particle breakup": true,
+        "Light sweep": true,
+        "Pixel scatter": true,
+        "Polarity switch": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.6878,
+        "flow": 0.7218,
+        "readability": 0.8293,
+        "control": 0.0348,
+        "response": 0.8016,
+        "delight": 0.8089,
+        "purpose": 0.9256
+      },
+      "total": 85.71,
+      "video": 79.58,
+      "actions": 100.0,
+      "clipSha": "879aab45d57c29965c298644c18bfc504e493ea0d916ef50dce1a775bf85ae85"
+    },
+    {
+      "id": "phone-tour-Forms",
+      "goal": "Browse the entire Forms collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Ribbon knot": true,
+        "Accordion fold": true,
+        "Liquid union": true,
+        "Radial bloom": true,
+        "Squircle": true,
+        "Möbius strip": true,
+        "Contour lines": true,
+        "Over and under": true,
+        "Shape relay": true,
+        "Pinwheel": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8365,
+        "purpose": 0.919,
+        "response": 0.7965,
+        "control": 0.0485,
+        "flow": 0.6853,
+        "craft": 0.6108,
+        "delight": 0.8804
+      },
+      "total": 85.17,
+      "video": 78.81,
+      "actions": 100.0,
+      "clipSha": "c71cbc2b692ec665ae56ee25dfe35c5a3b0ef9bef6256071bd343df80831f58f"
+    },
+    {
+      "id": "phone-tour-Interface",
+      "goal": "Browse the entire Interface collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Cursor lens": true,
+        "Button to check": true,
+        "Comment pins": true,
+        "Stack to grid": true,
+        "Message merge": true,
+        "Code to output": true,
+        "Wave to words": true,
+        "Shortlist": true,
+        "Color ripple": true,
+        "Thumbnail to detail": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.7238,
+        "delight": 0.8536,
+        "response": 0.7924,
+        "flow": 0.7056,
+        "readability": 0.8303,
+        "control": 0.0461,
+        "purpose": 0.8564
+      },
+      "total": 85.56,
+      "video": 79.37,
+      "actions": 100.0,
+      "clipSha": "74dbc479365b7fb8db46743d872718b54a7cfefbb0130707174c21ed9e8d9538"
+    },
+    {
+      "id": "phone-tour-Light",
+      "goal": "Browse the entire Light collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Eclipse": true,
+        "Prism split": true,
+        "Light leak": true,
+        "Neon ignition": true,
+        "Long shadow": true,
+        "Light tracer": true,
+        "Pool light": true,
+        "Spotlight reveal": true,
+        "Lens flare": true,
+        "Volumetric rays": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7753,
+        "craft": 0.7285,
+        "control": 0.0325,
+        "response": 0.7986,
+        "purpose": 0.8723,
+        "readability": 0.7724,
+        "delight": 0.8288
+      },
+      "total": 85.72,
+      "video": 79.6,
+      "actions": 100.0,
+      "clipSha": "6d991da73beb6c8785c2c241bccee57df8d4977546222e7ce27f47e6badcdf3e"
+    },
+    {
+      "id": "phone-tour-Particles",
+      "goal": "Browse the entire Particles collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Particle vortex": true,
+        "Magnetic type": true,
+        "Starburst": true,
+        "Flow field": true,
+        "Depth drift": true,
+        "Constellation": true,
+        "Particle fountain": true,
+        "Star tunnel": true,
+        "Point cloud morph": true,
+        "Radial spectrum": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8399,
+        "flow": 0.7267,
+        "control": 0.0425,
+        "craft": 0.6895,
+        "readability": 0.7989,
+        "purpose": 0.882,
+        "response": 0.8071
+      },
+      "total": 85.35,
+      "video": 79.07,
+      "actions": 100.0,
+      "clipSha": "9cffd5a9e5d2304408647f9b544ea0f877aa4d2a0eae3d3572f0446fa239253c"
+    },
+    {
+      "id": "desktop-tour-Logos",
+      "goal": "Browse the entire Logos collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Grid lockup": true,
+        "Spark assembly": true,
+        "Ribbon monogram": true,
+        "Ink stamp": true,
+        "Opening bars": true,
+        "Dot to wordmark": true,
+        "Orbit lock": true,
+        "Outline to solid": true,
+        "Hidden arrow": true,
+        "Mosaic resolve": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7999,
+        "control": 0.0201,
+        "readability": 0.8525,
+        "craft": 0.7864,
+        "purpose": 0.8743,
+        "flow": 0.7726,
+        "delight": 0.8909
+      },
+      "total": 88.06,
+      "video": 82.94,
+      "actions": 100.0,
+      "clipSha": "7e99a1d5064b078f40f083818170d000101a30cdf5f7b1deb553456db7132d1f"
+    },
+    {
+      "id": "phone-tour-Logos",
+      "goal": "Browse the entire Logos collection, view every example individually and see what distinguishes each technique.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Grid lockup": true,
+        "Spark assembly": true,
+        "Ribbon monogram": true,
+        "Ink stamp": true,
+        "Opening bars": true,
+        "Dot to wordmark": true,
+        "Orbit lock": true,
+        "Outline to solid": true,
+        "Hidden arrow": true,
+        "Mosaic resolve": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8375,
+        "delight": 0.8423,
+        "response": 0.6544,
+        "readability": 0.6724,
+        "craft": 0.6193,
+        "flow": 0.537,
+        "control": 0.0406
+      },
+      "total": 78.57,
+      "video": 69.38,
+      "actions": 100.0,
+      "clipSha": "264c21b20aaff099794195948662cc72c624a1388cd9709954956f23fce30445"
+    },
+    {
+      "id": "desktop-breakdown",
+      "goal": "Inspect three key moments with explanatory notes, then resume the loop.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "advancing cues": true,
+        "resume": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.75,
+        "purpose": 0.9004,
+        "craft": 0.7638,
+        "control": 0.0289,
+        "flow": 0.4811,
+        "delight": 0.7969,
+        "readability": 0.8196
+      },
+      "total": 82.64,
+      "video": 75.2,
+      "actions": 100.0,
+      "clipSha": "7843d1782e070ba93803ab2a8822a956488cfc9972ca52d0445cab9141ea6ef0"
+    },
+    {
+      "id": "desktop-collection",
+      "goal": "Filter the animation library by category and explore within that category without losing your place.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "matching camera set": true,
+        "next in family": true,
+        "previous in family": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.8533,
+        "flow": 0.7159,
+        "delight": 0.7197,
+        "control": 0.0291,
+        "response": 0.6768,
+        "readability": 0.8829,
+        "purpose": 0.9208
+      },
+      "total": 85.64,
+      "video": 79.49,
+      "actions": 100.0,
+      "clipSha": "2d53cd9f788d789674bdfb778d9f5265b798bc874ecc955e1c971072be000424"
+    },
+    {
+      "id": "desktop-contrast",
+      "goal": "Compare the copper ring with its shallowest folds before changing any settings, then switch back.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "shallowest folds": true,
+        "normal": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0322,
+        "response": 0.7208,
+        "readability": 0.7665,
+        "flow": 0.4642,
+        "delight": 0.7836,
+        "purpose": 0.8527,
+        "craft": 0.7242
+      },
+      "total": 80.31,
+      "video": 71.87,
+      "actions": 100.0,
+      "clipSha": "39de1a457c35caa3b934a45544add6c9c8e7e2b6a2d79d20f5e8c920dcead2f7"
+    },
+    {
+      "id": "desktop-discovery",
+      "goal": "Find an original animation on the home page, watch it in isolation and step through two more ideas.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "original demo on arrival": true,
+        "moving": true,
+        "distinct choices": true,
+        "back": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9129,
+        "delight": 0.8258,
+        "readability": 0.8685,
+        "control": 0.0326,
+        "craft": 0.7976,
+        "response": 0.6579,
+        "flow": 0.6116
+      },
+      "total": 84.53,
+      "video": 77.91,
+      "actions": 100.0,
+      "clipSha": "894af913bcce98c10154fc5e12b4cb864de839353b073fb473347b8fdc2eedfd"
+    },
+    {
+      "id": "desktop-empty",
+      "goal": "Recover from a search with no results and then find typography.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "helpful empty": true,
+        "found": true,
+        "open result": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9011,
+        "delight": 0.7565,
+        "craft": 0.8228,
+        "response": 0.8686,
+        "control": 0.0388,
+        "flow": 0.7769,
+        "readability": 0.8977
+      },
+      "total": 88.61,
+      "video": 83.73,
+      "actions": 100.0,
+      "clipSha": "5f8d1f32b0e8d6dea743a9cd0aefd9128e43020271f753ad775202bbf9fec284"
+    },
+    {
+      "id": "desktop-favorite",
+      "goal": "Open the empty saved collection, recover to exploration and save the first animation.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "empty": true,
+        "recovered": true,
+        "bookmark": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.8459,
+        "craft": 0.6885,
+        "control": 0.0385,
+        "response": 0.7294,
+        "flow": 0.5539,
+        "delight": 0.7594,
+        "purpose": 0.8752
+      },
+      "total": 81.94,
+      "video": 74.2,
+      "actions": 100.0,
+      "clipSha": "a7199e2aa8a2f27e60648bac7cd9ac62558355d30b1339167a6cbef2e87dc9bb"
+    },
+    {
+      "id": "desktop-input",
+      "goal": "Browse with keyboard or swipes, watch in expanded view, then exit it.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "browse": true,
+        "focus": true,
+        "exit": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8881,
+        "craft": 0.8799,
+        "delight": 0.8105,
+        "readability": 0.8531,
+        "control": 0.0364,
+        "flow": 0.6548,
+        "response": 0.7513
+      },
+      "total": 86.44,
+      "video": 80.63,
+      "actions": 100.0,
+      "clipSha": "2f1afddaf9f79536d240ea9016b716d62e8233e6fbf83572ebf72b35a58f0b9c"
+    },
+    {
+      "id": "desktop-prompt",
+      "goal": "Open the animation prompt, personalize it, copy the draft and restore the original.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "draft copied": true,
+        "reset": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9219,
+        "delight": 0.8238,
+        "craft": 0.785,
+        "readability": 0.8253,
+        "flow": 0.6485,
+        "response": 0.8387,
+        "control": 0.0473
+      },
+      "total": 86.5,
+      "video": 80.72,
+      "actions": 100.0,
+      "clipSha": "0ac8c271ea745038637e7bfd15570405bfc49b4dc0f3a893b046d0f9ee774257"
+    },
+    {
+      "id": "desktop-recent",
+      "goal": "Browse only the new additions. Narrow them to a single category and open one of the new animations.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "100 new": true,
+        "ten new product shots": true,
+        "opens phone turn": true,
+        "next is new": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "craft": 0.7348,
+        "delight": 0.6918,
+        "control": 0.0336,
+        "purpose": 0.7063,
+        "flow": 0.3491,
+        "readability": 0.8092,
+        "response": 0.7051
+      },
+      "total": 76.62,
+      "video": 66.61,
+      "actions": 100.0,
+      "clipSha": "3f1c67cbaeca4da80fdfeb61dfb56b47ff852df0f16783b82078d1906e44f737"
+    },
+    {
+      "id": "desktop-reduced",
+      "goal": "With reduced motion enabled, inspect a still, intentionally start the animation, pause and change examples.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "still": true,
+        "manual play": true,
+        "respects preference": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7223,
+        "readability": 0.8936,
+        "craft": 0.7664,
+        "purpose": 0.9328,
+        "control": 0.0232,
+        "flow": 0.5405,
+        "delight": 0.7255
+      },
+      "total": 83.45,
+      "video": 76.35,
+      "actions": 100.0,
+      "clipSha": "3b3b47c7f757ba133ee84b69059f2476a59c7c77124568d2fe7b0d3585c10f03"
+    },
+    {
+      "id": "desktop-reference",
+      "goal": "From a motion study, find the references, try a related example and return to the controls.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "linked examples": true,
+        "external separate": true,
+        "back to controls": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.6326,
+        "response": 0.6474,
+        "flow": 0.429,
+        "control": 0.026,
+        "delight": 0.8267,
+        "craft": 0.8299,
+        "purpose": 0.9198
+      },
+      "total": 80.0,
+      "video": 71.42,
+      "actions": 100.0,
+      "clipSha": "dc41a0e707295c7611150b462175a96ecf6b9308f3b1d8528b8ff17bf7bd89b8"
+    },
+    {
+      "id": "desktop-saved",
+      "goal": "Bookmark an animation, visit another one, recover the saved item after reloading, then remove it.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "saved": true,
+        "one saved": true,
+        "restored": true,
+        "saved setting": true,
+        "removed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.7935,
+        "response": 0.7011,
+        "purpose": 0.841,
+        "control": 0.0388,
+        "delight": 0.7908,
+        "craft": 0.8408,
+        "flow": 0.3503
+      },
+      "total": 80.37,
+      "video": 71.96,
+      "actions": 100.0,
+      "clipSha": "6c1f6e81417a6299321b75da9e17098c617f7949f52a8dcbdb0dc2538bc1e963"
+    },
+    {
+      "id": "desktop-search",
+      "goal": "Search for a whip motion, pick a result and use the library to explore other animations.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "found": true,
+        "open result": true,
+        "open another": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8787,
+        "readability": 0.8402,
+        "delight": 0.7564,
+        "craft": 0.7856,
+        "response": 0.655,
+        "flow": 0.503,
+        "control": 0.0229
+      },
+      "total": 81.55,
+      "video": 73.65,
+      "actions": 100.0,
+      "clipSha": "fbde7806c7f75e26934ff9bab4235560b4d1212951fea407bd44121f84a7d50a"
+    },
+    {
+      "id": "desktop-share",
+      "goal": "Share a customized animation, change views and open the copied address to restore it.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "changed": true,
+        "copied": true,
+        "new page state": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.5937,
+        "control": 0.0505,
+        "delight": 0.7836,
+        "purpose": 0.8501,
+        "craft": 0.7745,
+        "flow": 0.2421,
+        "readability": 0.7968
+      },
+      "total": 77.14,
+      "video": 67.35,
+      "actions": 100.0,
+      "clipSha": "4bfb3107c9c5accca27ea08cc2e6e94e8d677a053cc88b0cae1827a534918812"
+    },
+    {
+      "id": "desktop-shortcuts",
+      "goal": "Discover keyboard controls, return to the library and browse into a second example.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "quick guide": true,
+        "returned and advanced": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.9084,
+        "response": 0.8546,
+        "purpose": 0.9318,
+        "delight": 0.8287,
+        "flow": 0.8023,
+        "craft": 0.7762,
+        "control": 0.029
+      },
+      "total": 89.52,
+      "video": 85.03,
+      "actions": 100.0,
+      "clipSha": "d3d8d12183900e87b70bb57c7c70f7aa0d97970999a1eedf9d69934c340e3fbc"
+    },
+    {
+      "id": "desktop-timing",
+      "goal": "Pause, seek to a different point, advance a frame and replay at half speed.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "pause": true,
+        "scrub": true,
+        "step": true,
+        "half-speed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.5637,
+        "craft": 0.7851,
+        "readability": 0.8237,
+        "purpose": 0.8515,
+        "response": 0.7419,
+        "control": 0.0336,
+        "delight": 0.7581
+      },
+      "total": 82.78,
+      "video": 75.4,
+      "actions": 100.0,
+      "clipSha": "db360935121bd1300226952f0854ef5c2281757c2c9663d9c2992296f929469d"
+    },
+    {
+      "id": "desktop-tune",
+      "goal": "Change two animation controls, compare the customized version with the default, then reset.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "changed": true,
+        "original": true,
+        "restore mine": true,
+        "reset": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9117,
+        "response": 0.6963,
+        "readability": 0.7102,
+        "delight": 0.8197,
+        "craft": 0.8369,
+        "flow": 0.4981,
+        "control": 0.0423
+      },
+      "total": 82.18,
+      "video": 74.55,
+      "actions": 100.0,
+      "clipSha": "69b8dc10370434876d429b7b5caf7530c36a430a9a2217d272402998a8eb452b"
+    },
+    {
+      "id": "phone-breakdown",
+      "goal": "Inspect three key moments with explanatory notes, then resume the loop.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "advancing cues": true,
+        "resume": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0171,
+        "craft": 0.7423,
+        "readability": 0.4502,
+        "purpose": 0.9237,
+        "response": 0.6716,
+        "delight": 0.6943,
+        "flow": 0.6698
+      },
+      "total": 78.44,
+      "video": 69.2,
+      "actions": 100.0,
+      "clipSha": "a05c65c5193a9eb8c29342e9722d80524aa749f12c12b581ca4a430e9f2504f4"
+    },
+    {
+      "id": "phone-collection",
+      "goal": "Filter the animation library by category and explore within that category without losing your place.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "matching camera set": true,
+        "next in family": true,
+        "previous in family": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.6498,
+        "purpose": 0.7827,
+        "control": 0.0497,
+        "craft": 0.7899,
+        "flow": 0.4751,
+        "readability": 0.5354,
+        "delight": 0.7668
+      },
+      "total": 76.66,
+      "video": 66.66,
+      "actions": 100.0,
+      "clipSha": "b0874c9f961f863d2081b836973f9ad54da2ae8fd7865af516c658256aaf7b25"
+    },
+    {
+      "id": "phone-contrast",
+      "goal": "Compare the copper ring with its shallowest folds before changing any settings, then switch back.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "shallowest folds": true,
+        "normal": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.6826,
+        "delight": 0.6987,
+        "craft": 0.7927,
+        "control": 0.0257,
+        "purpose": 0.9182,
+        "readability": 0.7356,
+        "flow": 0.5838
+      },
+      "total": 81.47,
+      "video": 73.53,
+      "actions": 100.0,
+      "clipSha": "a08ff7396c5c88e7514f6117dbda959552105321747f05a138ed65ffa3a2f88e"
+    },
+    {
+      "id": "phone-discovery",
+      "goal": "Find an original animation on the home page, watch it in isolation and step through two more ideas.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "original demo on arrival": true,
+        "moving": true,
+        "distinct choices": true,
+        "back": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.7783,
+        "control": 0.0474,
+        "delight": 0.8432,
+        "readability": 0.7089,
+        "response": 0.6649,
+        "craft": 0.6916,
+        "flow": 0.3494
+      },
+      "total": 77.09,
+      "video": 67.27,
+      "actions": 100.0,
+      "clipSha": "be38f77d302d429c44045f6d111644629e5f761edd0a58af8f31855a6e73d08f"
+    },
+    {
+      "id": "phone-empty",
+      "goal": "Recover from a search with no results and then find typography.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "helpful empty": true,
+        "found": true,
+        "open result": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.7433,
+        "delight": 0.7266,
+        "response": 0.4937,
+        "craft": 0.6913,
+        "flow": 0.5581,
+        "control": 0.039,
+        "purpose": 0.9086
+      },
+      "total": 78.09,
+      "video": 68.69,
+      "actions": 100.0,
+      "clipSha": "fe15f31545cb69f7e1197db540d50b9fcbc63e2d45a5b6a0772a91b741ba22ab"
+    },
+    {
+      "id": "phone-favorite",
+      "goal": "Open the empty saved collection, recover to exploration and save the first animation.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "empty": true,
+        "recovered": true,
+        "bookmark": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.8998,
+        "readability": 0.6361,
+        "delight": 0.8196,
+        "response": 0.6349,
+        "flow": 0.5539,
+        "control": 0.0331,
+        "craft": 0.6341
+      },
+      "total": 78.75,
+      "video": 69.64,
+      "actions": 100.0,
+      "clipSha": "e8c032ec6f539037771f5b70adf424e9e56c6962bd7e3a51a09c2126e7c70e31"
+    },
+    {
+      "id": "phone-input",
+      "goal": "Browse with keyboard or swipes, watch in expanded view, then exit it.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "browse": true,
+        "focus": true,
+        "exit": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.6421,
+        "control": 0.0392,
+        "purpose": 0.9162,
+        "flow": 0.6416,
+        "delight": 0.7218,
+        "response": 0.7056,
+        "craft": 0.5801
+      },
+      "total": 79.09,
+      "video": 70.12,
+      "actions": 100.0,
+      "clipSha": "c077da2be52f1bfc7dae2f07fa5ff140e863c382daad9dc9ae3dfd7a901eba07"
+    },
+    {
+      "id": "phone-prompt",
+      "goal": "Open the animation prompt, personalize it, copy the draft and restore the original.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "draft copied": true,
+        "reset": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0459,
+        "purpose": 0.9136,
+        "craft": 0.6896,
+        "response": 0.723,
+        "readability": 0.6288,
+        "flow": 0.689,
+        "delight": 0.714
+      },
+      "total": 80.84,
+      "video": 72.63,
+      "actions": 100.0,
+      "clipSha": "5cb6585e59d13ddfbc4354b0ac59311e2272a75516ce24f29869d68f918b55bb"
+    },
+    {
+      "id": "phone-recent",
+      "goal": "Browse only the new additions. Narrow them to a single category and open one of the new animations.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "100 new": true,
+        "ten new product shots": true,
+        "opens phone turn": true,
+        "next is new": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.6227,
+        "flow": 0.7371,
+        "control": 0.0413,
+        "delight": 0.7704,
+        "craft": 0.7779,
+        "purpose": 0.8422,
+        "response": 0.6854
+      },
+      "total": 81.75,
+      "video": 73.93,
+      "actions": 100.0,
+      "clipSha": "344a33d234b8b35857197da17b9b9979eb2e4870d644eb12214bc2f5a2926005"
+    },
+    {
+      "id": "phone-reduced",
+      "goal": "With reduced motion enabled, inspect a still, intentionally start the animation, pause and change examples.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "still": true,
+        "manual play": true,
+        "respects preference": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.4935,
+        "readability": 0.6998,
+        "response": 0.7395,
+        "craft": 0.7392,
+        "delight": 0.7246,
+        "purpose": 0.8502,
+        "control": 0.01
+      },
+      "total": 79.55,
+      "video": 70.78,
+      "actions": 100.0,
+      "clipSha": "915ebb050ea96458d6cf18159984cd2c9526c8e51dc632d928f8e5c516aed0b5"
+    },
+    {
+      "id": "phone-reference",
+      "goal": "From a motion study, find the references, try a related example and return to the controls.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "linked examples": true,
+        "external separate": true,
+        "back to controls": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.5636,
+        "delight": 0.682,
+        "craft": 0.6286,
+        "control": 0.0332,
+        "response": 0.5485,
+        "purpose": 0.8936,
+        "readability": 0.4211
+      },
+      "total": 73.6,
+      "video": 62.29,
+      "actions": 100.0,
+      "clipSha": "7d02ca6d6dcb4c407e80f9984fdae486808af1b78e901ba0e339ea65a2d322f0"
+    },
+    {
+      "id": "phone-saved",
+      "goal": "Bookmark an animation, visit another one, recover the saved item after reloading, then remove it.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "saved": true,
+        "one saved": true,
+        "restored": true,
+        "saved setting": true,
+        "removed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9167,
+        "flow": 0.3468,
+        "response": 0.5586,
+        "readability": 0.6099,
+        "control": 0.0184,
+        "delight": 0.7656,
+        "craft": 0.7099
+      },
+      "total": 75.59,
+      "video": 65.12,
+      "actions": 100.0,
+      "clipSha": "0fd8ce5e867e59a7a94c6d5b7db4b9fe30791f5649cab66bc39e5115fbd37324"
+    },
+    {
+      "id": "phone-search",
+      "goal": "Search for a whip motion, pick a result and use the library to explore other animations.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "found": true,
+        "open result": true,
+        "open another": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9043,
+        "flow": 0.5189,
+        "readability": 0.6568,
+        "delight": 0.7842,
+        "control": 0.0472,
+        "response": 0.6365,
+        "craft": 0.6616
+      },
+      "total": 78.56,
+      "video": 69.37,
+      "actions": 100.0,
+      "clipSha": "dec64d1e595d90f2934391602af2a26ad3cf38583238f88828af735e77f6735d"
+    },
+    {
+      "id": "phone-share",
+      "goal": "Share a customized animation, change views and open the copied address to restore it.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "changed": true,
+        "copied": true,
+        "new page state": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.1879,
+        "delight": 0.8272,
+        "response": 0.3897,
+        "purpose": 0.887,
+        "control": 0.063,
+        "craft": 0.5831,
+        "readability": 0.5744
+      },
+      "total": 70.24,
+      "video": 57.49,
+      "actions": 100.0,
+      "clipSha": "2abfdcf80e976ab14db9bba879dca590083fb4576393d0f18858297116d1d5d1"
+    },
+    {
+      "id": "phone-shortcuts",
+      "goal": "Discover keyboard controls, return to the library and browse into a second example.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "quick guide": true,
+        "returned and advanced": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.5204,
+        "craft": 0.5111,
+        "control": 0.0372,
+        "delight": 0.8417,
+        "readability": 0.5779,
+        "purpose": 0.9204,
+        "response": 0.645
+      },
+      "total": 76.86,
+      "video": 66.94,
+      "actions": 100.0,
+      "clipSha": "561f1526e44f0daf5e8cfdff351b7c15c3dbd4877847c683a5718630c89ee759"
+    },
+    {
+      "id": "phone-timing",
+      "goal": "Pause, seek to a different point, advance a frame and replay at half speed.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "pause": true,
+        "scrub": true,
+        "step": true,
+        "half-speed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7126,
+        "delight": 0.5676,
+        "purpose": 0.8233,
+        "craft": 0.7269,
+        "response": 0.8624,
+        "readability": 0.7931,
+        "control": 0.0417
+      },
+      "total": 82.34,
+      "video": 74.77,
+      "actions": 100.0,
+      "clipSha": "e96341645fc6551b569faf43e0ea7f35a35ec28f97edd8f42c48e9a6d1e38dd1"
+    },
+    {
+      "id": "phone-tune",
+      "goal": "Change two animation controls, compare the customized version with the default, then reset.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "changed": true,
+        "original": true,
+        "restore mine": true,
+        "reset": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0448,
+        "readability": 0.7435,
+        "flow": 0.6163,
+        "delight": 0.7715,
+        "response": 0.7212,
+        "purpose": 0.9289,
+        "craft": 0.6881
+      },
+      "total": 82.14,
+      "video": 74.49,
+      "actions": 100.0,
+      "clipSha": "0087189db3bca361be36301617b4a66cc409d748dcb001f44c6664f05ed07c06"
+    },
+    {
+      "id": "desktop-brief",
+      "goal": "Describe a room stretching around a stationary person in plain English, then inspect the matched animation.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "matched dolly zoom": true,
+        "inspected": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8173,
+        "control": 0.0532,
+        "flow": 0.7281,
+        "response": 0.8253,
+        "purpose": 0.9489,
+        "readability": 0.824,
+        "craft": 0.8397
+      },
+      "total": 88.14,
+      "video": 83.06,
+      "actions": 100.0,
+      "clipSha": "2c04277d8f82a8419b770ad699d08ba32e43d2669d2a95d70559f3c330be6c7c"
+    },
+    {
+      "id": "desktop-export",
+      "goal": "Export the selected motion as a looping GIF. Verify that playback still works after the download.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "export": true,
+        "resumed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.6262,
+        "delight": 0.7285,
+        "craft": 0.77,
+        "control": 0.0202,
+        "readability": 0.7681,
+        "purpose": 0.887,
+        "flow": 0.4058
+      },
+      "total": 78.83,
+      "video": 69.76,
+      "actions": 100.0,
+      "clipSha": "ad161c4a6050372758c23768fea4204774b956cdc5ec07338c80550fa1c37786"
+    },
+    {
+      "id": "desktop-goal",
+      "goal": "Choose a brand introduction by goal, compare two of its studies and return to the full collection.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "first selection": true,
+        "five options": true,
+        "second selection": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.844,
+        "purpose": 0.8805,
+        "response": 0.7264,
+        "control": 0.0389,
+        "craft": 0.8093,
+        "readability": 0.8498,
+        "flow": 0.2952
+      },
+      "total": 81.39,
+      "video": 73.42,
+      "actions": 100.0,
+      "clipSha": "874bc12992fc03d9dacaab1c933525ab6ae68d0626e5e25be9d97bf9bb27aac8"
+    },
+    {
+      "id": "desktop-handoff",
+      "goal": "Tune the chart at 3 seconds, pause on the second beat, personalize its prompt and copy the exact selection for the agent.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "prompt edit": true,
+        "timing": true,
+        "id and level": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "flow": 0.7465,
+        "purpose": 0.9388,
+        "control": 0.0428,
+        "delight": 0.8696,
+        "craft": 0.8496,
+        "readability": 0.7975,
+        "response": 0.7863
+      },
+      "total": 88.2,
+      "video": 83.14,
+      "actions": 100.0,
+      "clipSha": "b71c2c68c2adf3bfb18bc67b1ca35783621607e3265a8bd52ae824aac7826464"
+    },
+    {
+      "id": "desktop-install",
+      "goal": "Choose the right agent, copy the installation command, then copy a request with the current animation.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Claude install": true,
+        "Codex install": true,
+        "precise example": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8163,
+        "craft": 0.843,
+        "response": 0.8525,
+        "purpose": 0.8898,
+        "flow": 0.6828,
+        "control": 0.0298,
+        "readability": 0.8083
+      },
+      "total": 87.08,
+      "video": 81.54,
+      "actions": 100.0,
+      "clipSha": "2a28c356769250dab3a434a2bb51adec1384e943fd44bbfb52d4f634f71d18f7"
+    },
+    {
+      "id": "desktop-paste",
+      "goal": "Paste a player selection into search. Explore the selected set and then continue browsing the full library.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "specific time": true,
+        "exact level": true,
+        "second study": true,
+        "unfiltered": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.7643,
+        "response": 0.6694,
+        "purpose": 0.7754,
+        "flow": 0.4179,
+        "control": 0.0525,
+        "delight": 0.744,
+        "craft": 0.7183
+      },
+      "total": 77.71,
+      "video": 68.16,
+      "actions": 100.0,
+      "clipSha": "73a3e6f78f15fd2a32a263e21246817f7a4f4b77fea360b451b302eaf5552439"
+    },
+    {
+      "id": "desktop-related",
+      "goal": "Browse related approaches from a study. Play the short selection and inspect another study before returning.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "three nearby options": true,
+        "shortlist": true,
+        "different choice": true,
+        "returned to origin": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.6397,
+        "delight": 0.8078,
+        "craft": 0.7632,
+        "flow": 0.449,
+        "control": 0.0254,
+        "response": 0.6855,
+        "purpose": 0.8941
+      },
+      "total": 79.46,
+      "video": 70.66,
+      "actions": 100.0,
+      "clipSha": "2bbeed13063d360d2c2ad1fa62e0d9459b2833b00e02be04edf4f6bd27fbdd0d"
+    },
+    {
+      "id": "desktop-resume",
+      "goal": "Open a shortlist from an agent. Check the selected beat, compare a second example and restore the first one with its own settings.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "cue restored": true,
+        "second study": true,
+        "restored intensity": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0408,
+        "craft": 0.7364,
+        "readability": 0.8421,
+        "delight": 0.778,
+        "purpose": 0.9086,
+        "response": 0.8029,
+        "flow": 0.5206
+      },
+      "total": 83.53,
+      "video": 76.48,
+      "actions": 100.0,
+      "clipSha": "61a152dcb8b78f3b5e4ad7e78a8279310cd23cda3ef83a3a1ea49f21971086af"
+    },
+    {
+      "id": "desktop-sharelist",
+      "goal": "Bookmark two animations and export them to your agent with their own timing settings.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "both saved": true,
+        "independent settings": true,
+        "current duration retained": true,
+        "first level retained": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7047,
+        "purpose": 0.8248,
+        "flow": 0.3207,
+        "control": 0.0268,
+        "craft": 0.6837,
+        "delight": 0.7764,
+        "readability": 0.7895
+      },
+      "total": 77.83,
+      "video": 68.33,
+      "actions": 100.0,
+      "clipSha": "578c1252ea9debf7e3b86459b4351b732864fb8b0f43339b5e9cfae95aed11d0"
+    },
+    {
+      "id": "desktop-skill",
+      "goal": "Open the skill instructions, copy the suggested request, download the skill and return to the demo.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "instructions": true,
+        "copy": true,
+        "download": true,
+        "return": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8056,
+        "readability": 0.7901,
+        "flow": 0.7463,
+        "craft": 0.807,
+        "purpose": 0.8953,
+        "response": 0.8092,
+        "control": 0.0309
+      },
+      "total": 86.62,
+      "video": 80.89,
+      "actions": 100.0,
+      "clipSha": "56f975226b771efd39eeff317e656dda347a37816a551b19e0c6921e63493f83"
+    },
+    {
+      "id": "phone-brief",
+      "goal": "Describe a room stretching around a stationary person in plain English, then inspect the matched animation.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "matched dolly zoom": true,
+        "inspected": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "response": 0.7838,
+        "delight": 0.8366,
+        "flow": 0.7868,
+        "control": 0.0562,
+        "readability": 0.6773,
+        "craft": 0.7958,
+        "purpose": 0.9348
+      },
+      "total": 86.18,
+      "video": 80.25,
+      "actions": 100.0,
+      "clipSha": "70c8a75740b8484119846ed18eef95a0e7ed2ef57aaef99d656829a0345870f1"
+    },
+    {
+      "id": "phone-export",
+      "goal": "Export the selected motion as a looping GIF. Verify that playback still works after the download.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "export": true,
+        "resumed": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0289,
+        "response": 0.537,
+        "craft": 0.6381,
+        "delight": 0.6708,
+        "flow": 0.3271,
+        "readability": 0.6057,
+        "purpose": 0.8019
+      },
+      "total": 71.77,
+      "video": 59.68,
+      "actions": 100.0,
+      "clipSha": "6bd4dac2843a883fe0c0f5b3e1eb3f88c4e6a587333c9c89fca729984906c2ee"
+    },
+    {
+      "id": "phone-goal",
+      "goal": "Choose a brand introduction by goal, compare two of its studies and return to the full collection.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "first selection": true,
+        "five options": true,
+        "second selection": true,
+        "all studies": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.5021,
+        "purpose": 0.8499,
+        "response": 0.6379,
+        "control": 0.0351,
+        "flow": 0.3902,
+        "delight": 0.7851,
+        "craft": 0.6896
+      },
+      "total": 74.97,
+      "video": 64.25,
+      "actions": 100.0,
+      "clipSha": "0a81811cf6b24a2943700132353df03e0e58ad9a5a9279a4f0aad998b3e52f3a"
+    },
+    {
+      "id": "phone-handoff",
+      "goal": "Tune the chart at 3 seconds, pause on the second beat, personalize its prompt and copy the exact selection for the agent.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "prompt edit": true,
+        "timing": true,
+        "id and level": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "readability": 0.4089,
+        "response": 0.6633,
+        "purpose": 0.9188,
+        "control": 0.0584,
+        "flow": 0.5471,
+        "delight": 0.8002,
+        "craft": 0.7256
+      },
+      "total": 77.41,
+      "video": 67.73,
+      "actions": 100.0,
+      "clipSha": "8bda44132afa047da9f7e2d5c64d8087b4d97a6fe5541a34c499b6bdb8fdd2d7"
+    },
+    {
+      "id": "phone-install",
+      "goal": "Choose the right agent, copy the installation command, then copy a request with the current animation.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "Claude install": true,
+        "Codex install": true,
+        "precise example": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.7184,
+        "flow": 0.6449,
+        "control": 0.0534,
+        "response": 0.7398,
+        "readability": 0.4946,
+        "craft": 0.6495,
+        "purpose": 0.8799
+      },
+      "total": 78.15,
+      "video": 68.79,
+      "actions": 100.0,
+      "clipSha": "0c111edfca466e537c4ecf6930fcbe2826dfbe9aef448bb9cf0e44e0ca049b1e"
+    },
+    {
+      "id": "phone-paste",
+      "goal": "Paste a player selection into search. Explore the selected set and then continue browsing the full library.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "specific time": true,
+        "exact level": true,
+        "second study": true,
+        "unfiltered": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.939,
+        "response": 0.6356,
+        "control": 0.0387,
+        "craft": 0.8049,
+        "delight": 0.8107,
+        "readability": 0.5913,
+        "flow": 0.4905
+      },
+      "total": 79.84,
+      "video": 71.2,
+      "actions": 100.0,
+      "clipSha": "2f244bdb0302a90fe15388ee9432ed2fc4d4835b80e0746a6b29e600f1489ab7"
+    },
+    {
+      "id": "phone-related",
+      "goal": "Browse related approaches from a study. Play the short selection and inspect another study before returning.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "three nearby options": true,
+        "shortlist": true,
+        "different choice": true,
+        "returned to origin": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.8113,
+        "purpose": 0.8897,
+        "craft": 0.6189,
+        "response": 0.5081,
+        "flow": 0.474,
+        "control": 0.0198,
+        "readability": 0.2316
+      },
+      "total": 71.23,
+      "video": 58.89,
+      "actions": 100.0,
+      "clipSha": "9579b7d0aecf2a9e4f7427e1ec262575ddc922e40e95921261b3714b410a72e4"
+    },
+    {
+      "id": "phone-resume",
+      "goal": "Open a shortlist from an agent. Check the selected beat, compare a second example and restore the first one with its own settings.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "cue restored": true,
+        "second study": true,
+        "restored intensity": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "delight": 0.7356,
+        "purpose": 0.9194,
+        "flow": 0.3917,
+        "response": 0.6192,
+        "craft": 0.6732,
+        "control": 0.04,
+        "readability": 0.3767
+      },
+      "total": 73.35,
+      "video": 61.93,
+      "actions": 100.0,
+      "clipSha": "a3870a53cbc1e6d38ab4390250b93876f15a459de7d94d080c0d6c85b4ab78bb"
+    },
+    {
+      "id": "phone-sharelist",
+      "goal": "Bookmark two animations and export them to your agent with their own timing settings.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "both saved": true,
+        "independent settings": true,
+        "current duration retained": true,
+        "first level retained": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "purpose": 0.9388,
+        "response": 0.7683,
+        "flow": 0.5828,
+        "craft": 0.7229,
+        "control": 0.0313,
+        "readability": 0.6207,
+        "delight": 0.7696
+      },
+      "total": 81.37,
+      "video": 73.39,
+      "actions": 100.0,
+      "clipSha": "224766957900703f9704879f9ab29e85c72eb8f2338f6f94f3fe2a9c089b0775"
+    },
+    {
+      "id": "phone-skill",
+      "goal": "Open the skill instructions, copy the suggested request, download the skill and return to the demo.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "model": "gemini-decision-1",
+      "checks": {
+        "instructions": true,
+        "copy": true,
+        "download": true,
+        "return": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "scores": {
+        "control": 0.0394,
+        "craft": 0.6751,
+        "readability": 0.5476,
+        "delight": 0.7415,
+        "flow": 0.4469,
+        "response": 0.5944,
+        "purpose": 0.9263
+      },
+      "total": 75.87,
+      "video": 65.53,
+      "actions": 100.0,
+      "clipSha": "c144ebad86a5f2179e3bb2d4b3645613f14a7cbfe26d989eba2449d8370b7d29"
+    }
+  ]
+}

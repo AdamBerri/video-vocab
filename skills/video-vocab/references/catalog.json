@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "sources": {
+    "camera": {
+      "title": "StudioBinder · Types of camera movement",
+      "url": "https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/"
+    },
+    "cuts": {
+      "title": "Adobe · Cuts in film",
+      "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+    },
+    "split": {
+      "title": "DINFOS · How to edit video with the J-cut and L-cut",
+      "url": "https://pavilion.dinfos.edu/How-To/Article/2286253/how-to-edit-video-with-the-j-cut-and-l-cut/"
+    },
+    "ease": {
+      "title": "MDN · Cubic Bézier curves",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function/cubic-bezier"
+    },
+    "easing": {
+      "title": "MDN · Easing functions",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function"
+    },
+    "dip": {
+      "title": "Adobe · Video dissolve transitions",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/list-of-video-dissolve-transitions.html"
+    },
+    "type": {
+      "title": "Adobe · Animating text",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+    },
+    "time": {
+      "title": "Adobe · Time-stretching and time-remapping",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html"
+    },
+    "hold": {
+      "title": "Adobe · Freeze a frame for a portion of a clip",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/freeze-a-frame-for-a-portion-of-a-clip-using-time-remapping.html"
+    },
+    "duck": {
+      "title": "Adobe · Automatically duck audio",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html"
+    },
+    "fadeout": {
+      "title": "Adobe · Fade in or fade out clip audio",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-transitions/fade-in-or-fade-out-clip-audio.html"
+    },
+    "parallax": {
+      "title": "Motif Motion · Parallax and 2.5D animation",
+      "url": "https://motifmotion.com/animation-styles-guide"
+    },
+    "foreground-wipe": {
+      "title": "How To Film School · Foreground wipe",
+      "url": "https://howtofilmschool.com/dictionary/foreground-wipe/"
+    },
+    "whip-pan": {
+      "title": "StudioBinder · Types of Editing Transitions in Film",
+      "url": "https://www.studiobinder.com/blog/types-of-editing-transitions-in-film/"
+    }
+  },
+  "comparisons": [
+    {
+      "id": "title-motion",
+      "category": "Title motion",
+      "example": "Make the title pop.",
+      "question": "Should it slide neatly into place, or shoot past its mark and settle back?",
+      "cue": "Watch where the baseline lands.",
+      "publisher_example": {
+        "description": "Compare MDN’s interactive easing curves and its ball that goes past the boundary and returns.",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function/cubic-bezier#bouncing_effect"
+      },
+      "preview": "assets/title-motion.gif",
+      "terms": [
+        {
+          "id": "ease-out",
+          "name": "Ease-out",
+          "label": "Land gently",
+          "meaning": "The title moves quickly at first and slows as it reaches its final position.",
+          "prompt": "Move the title up 64 px over 0.5 s with ease-out. Finish on its baseline.",
+          "source": "easing"
+        },
+        {
+          "id": "overshoot",
+          "name": "Overshoot",
+          "label": "Go past, then settle",
+          "meaning": "The title crosses its resting position, reverses a short distance, then stops.",
+          "prompt": "Move the title up 64 px, pass its baseline by 10 px, then settle back within 0.5 s.",
+          "source": "ease"
+        }
+      ]
+    },
+    {
+      "id": "closer",
+      "category": "Camera distance",
+      "example": "Bring me closer to the subject.",
+      "question": "Should the whole view enlarge together, or should it feel like the camera is moving through the space?",
+      "cue": "Compare the foreground rings with the mountain.",
+      "publisher_example": {
+        "description": "StudioBinder shows a push-in from The Godfather and a zoom from Full Metal Jacket.",
+        "url": "https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/"
+      },
+      "preview": "assets/closer.gif",
+      "terms": [
+        {
+          "id": "zoom-in",
+          "name": "Zoom in",
+          "label": "Enlarge the view",
+          "meaning": "A zoom narrows the field of view from a fixed camera position. A digital crop can approximate the framing change.",
+          "prompt": "Over 1.2 s zoom from a medium view to a tighter view, keeping the subject centered. For flat footage, animate scale from 100% to 135% if resolution permits.",
+          "source": "camera"
+        },
+        {
+          "id": "dolly-in",
+          "name": "Dolly in",
+          "label": "Travel forward",
+          "meaning": "The camera advances. Nearby objects grow faster than distant ones, changing their relative positions or sizes.",
+          "prompt": "Move the camera toward the subject over 1.2 s. Let the near objects expand faster than the background. Use camera-ready footage, a 3D scene, or depth layers.",
+          "source": "camera"
+        }
+      ]
+    },
+    {
+      "id": "look-around",
+      "category": "Camera direction",
+      "example": "Reveal more of the surroundings.",
+      "question": "Should we look across the landscape, or look up from the shore to the sky?",
+      "cue": "The tripod stays in one place.",
+      "publisher_example": {
+        "description": "StudioBinder’s tilt section breaks down the dinosaur reveal in Jurassic Park.",
+        "url": "https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/"
+      },
+      "preview": "assets/look-around.gif",
+      "terms": [
+        {
+          "id": "pan",
+          "name": "Pan",
+          "label": "Look sideways",
+          "meaning": "The camera turns horizontally from a fixed position.",
+          "prompt": "Pan right from the left shore to the sun over 1.5 s, keeping the horizon level.",
+          "source": "camera"
+        },
+        {
+          "id": "tilt",
+          "name": "Tilt",
+          "label": "Look upward",
+          "meaning": "The camera pivots vertically to reveal what is above or below.",
+          "prompt": "Tilt up from the shore toward the sky over 1.5 s, keeping the camera position fixed.",
+          "source": "camera"
+        }
+      ]
+    },
+    {
+      "id": "split-edit",
+      "category": "Sound across a cut",
+      "example": "Make these scenes flow together.",
+      "question": "Should we hear the beach before we see it, or keep hearing the station after the beach appears?",
+      "cue": "Compare when PICTURE and SOUND switch.",
+      "publisher_example": {
+        "description": "DINFOS walks through offsetting the sound and picture edit points in Premiere.",
+        "url": "https://pavilion.dinfos.edu/How-To/Article/2286253/how-to-edit-video-with-the-j-cut-and-l-cut/"
+      },
+      "preview": "assets/split-edit.gif",
+      "listen": "assets/split-edit.mp4",
+      "terms": [
+        {
+          "id": "j-cut",
+          "name": "J-cut",
+          "label": "Hear the next place early",
+          "meaning": "The incoming scene becomes audible while the outgoing picture is still on screen.",
+          "prompt": "Bring the beach ambience in 0.4 s before the picture cuts from the station to the shore.",
+          "source": "split"
+        },
+        {
+          "id": "l-cut",
+          "name": "L-cut",
+          "label": "Let the old sound linger",
+          "meaning": "Sound from the outgoing scene continues under the incoming picture.",
+          "prompt": "Cut the picture to the shore and carry the station sound for another 0.4 s.",
+          "source": "split"
+        }
+      ]
+    },
+    {
+      "id": "visual-transition",
+      "category": "Picture transitions",
+      "example": "Soften the switch between these scenes.",
+      "question": "Should the two pictures overlap, or should the screen briefly go dark between them?",
+      "cue": "Watch the midpoint of the change.",
+      "publisher_example": {
+        "description": "Adobe describes what the viewer sees at the midpoint of each dissolve.",
+        "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/list-of-video-dissolve-transitions.html"
+      },
+      "preview": "assets/visual-transition.gif",
+      "terms": [
+        {
+          "id": "cross-dissolve",
+          "name": "Cross dissolve",
+          "label": "Blend the pictures",
+          "meaning": "The outgoing and incoming pictures are visible together during the transition.",
+          "prompt": "Blend the outgoing station picture into the incoming shore picture over 0.6 s. Center the mix on the cut.",
+          "source": "dip"
+        },
+        {
+          "id": "dip-to-black",
+          "name": "Dip to black",
+          "label": "Pass through black",
+          "meaning": "The first picture fades to black, then the second picture fades up from black.",
+          "prompt": "Fade the station to black over 0.3 s, then bring the shore up from black over 0.3 s.",
+          "source": "dip"
+        }
+      ]
+    },
+    {
+      "id": "cover-cut",
+      "category": "Cutting for pace",
+      "example": "Tighten this bit where nothing happens.",
+      "question": "Should we see the moment skip ahead, or look at a detail while the time is removed?",
+      "cue": "Follow the moving train through the cut.",
+      "publisher_example": {
+        "description": "Adobe’s guide shows how cutaways redirect attention and how a jump cut compresses time.",
+        "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+      },
+      "preview": "assets/cover-cut.gif",
+      "terms": [
+        {
+          "id": "jump-cut",
+          "name": "Jump cut",
+          "label": "Skip ahead in the same view",
+          "meaning": "A cut between similar views makes a discontinuity in the action visible.",
+          "prompt": "Remove the wait in the middle of the take. Join the remaining shots in the same framing so the train jumps forward.",
+          "source": "cuts"
+        },
+        {
+          "id": "cutaway",
+          "name": "Cutaway",
+          "label": "Show a nearby detail",
+          "meaning": "The picture temporarily leaves the main action for a related subject, then returns.",
+          "prompt": "Cover the shortened pause with 0.8 s of the station clock, then return to the train farther down the platform. Keep the underlying sound continuous.",
+          "source": "cuts"
+        }
+      ]
+    },
+    {
+      "id": "moment",
+      "category": "Timing",
+      "example": "Let this moment hang.",
+      "question": "Should the action keep moving slowly, or should one exact frame stay on screen?",
+      "cue": "Watch the ball as it crosses the center mark.",
+      "publisher_example": {
+        "description": "Adobe’s frame-hold exercise freezes part of a clip before movement resumes.",
+        "url": "https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/freeze-a-frame-for-a-portion-of-a-clip-using-time-remapping.html"
+      },
+      "preview": "assets/moment.gif",
+      "terms": [
+        {
+          "id": "slow-motion",
+          "name": "Slow motion",
+          "label": "Keep moving, slowly",
+          "meaning": "The action takes longer to unfold as successive source frames continue to advance.",
+          "prompt": "Play the selected section at 25% speed through the center mark, then resume normal speed. Choose frame interpolation for the available footage.",
+          "source": "time"
+        },
+        {
+          "id": "freeze-frame",
+          "name": "Freeze frame",
+          "label": "Hold one instant",
+          "meaning": "A single source image stays on screen for a chosen duration.",
+          "prompt": "Hold the frame where the ball reaches the center mark for 0.7 s, then resume the action from that point.",
+          "source": "hold"
+        }
+      ]
+    },
+    {
+      "id": "caption-reveal",
+      "category": "Text reveals",
+      "example": "Make the words appear as we go.",
+      "question": "Should individual letters type on, or should each whole word arrive together?",
+      "cue": "Both captions finish with the same line.",
+      "publisher_example": {
+        "description": "Adobe’s range selector can address characters or whole words. Look for “Units and Based On.”",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+      },
+      "preview": "assets/caption-reveal.gif",
+      "terms": [
+        {
+          "id": "typewriter",
+          "name": "Typewriter reveal",
+          "label": "Letter by letter",
+          "meaning": "Characters appear in reading order while earlier characters stay visible.",
+          "prompt": "Reveal “Take it slow” one character at a time across 1.2 s. Anchor the full text block so the letters stay in place.",
+          "source": "type"
+        },
+        {
+          "id": "word-reveal",
+          "name": "Word-by-word reveal",
+          "label": "One whole word at a time",
+          "meaning": "Each successive word becomes visible as a unit while the earlier words remain.",
+          "prompt": "Reveal “Take”, then “it”, then “slow” on successive beats. Keep earlier words visible and reserve space for the whole line.",
+          "source": "type"
+        }
+      ]
+    },
+    {
+      "id": "music-level",
+      "category": "Audio levels",
+      "example": "Get the music out of the way here.",
+      "question": "Should the music return after the foreground cue, or disappear for the rest of the scene?",
+      "cue": "Follow the music level across the cue.",
+      "publisher_example": {
+        "description": "Adobe shows how to place and adjust the keyframes that lower music under a foreground track.",
+        "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html"
+      },
+      "preview": "assets/music-level.gif",
+      "listen": "assets/music-level.mp4",
+      "terms": [
+        {
+          "id": "ducking",
+          "name": "Audio ducking",
+          "label": "Dip and come back",
+          "meaning": "The background level falls while a foreground cue plays and recovers when it ends.",
+          "prompt": "Under the line of dialogue, lower the music by 12 dB as a starting point. Recover over 0.25 s once the line ends. Listen at the intended playback volume.",
+          "source": "duck"
+        },
+        {
+          "id": "fade-out",
+          "name": "Audio fade-out",
+          "label": "Fade to silence",
+          "meaning": "A sound gradually disappears over a chosen interval.",
+          "prompt": "Fade the music to silence across 0.7 s at the cue and leave it silent for the rest of this scene.",
+          "source": "fadeout"
+        }
+      ]
+    },
+    {
+      "id": "flat-pan-parallax",
+      "category": "Layered product motion",
+      "example": "Give this product still some movement.",
+      "question": "Should the whole still slide together, or should the foreground move faster so it feels layered?",
+      "cue": "Watch the plant slide past the bottle and the disk behind it.",
+      "publisher_example": {
+        "description": "Motif Motion shows how moving flat artwork at different speeds can suggest depth.",
+        "url": "https://motifmotion.com/animation-styles-guide"
+      },
+      "preview": "assets/flat-pan-parallax.gif",
+      "terms": [
+        {
+          "id": "flat-pan",
+          "name": "Flat pan",
+          "label": "Move the whole still together",
+          "meaning": "Every part of the still translates by the same amount without changing its relative position.",
+          "prompt": "Slide the full product still left 52 px over one second. Keep the plant, bottle, and background locked together.",
+          "source": "parallax"
+        },
+        {
+          "id": "parallax",
+          "name": "2.5D parallax",
+          "label": "Move the layers at different speeds",
+          "meaning": "Foreground artwork moves farther than middle and background artwork over the same interval.",
+          "prompt": "Separate the plant, bottle, and backdrop. Over one second, move them left by 104 px, 52 px, and 15 px respectively.",
+          "source": "parallax"
+        }
+      ]
+    },
+    {
+      "id": "hidden-cut",
+      "category": "Hiding a cut with movement",
+      "example": "Make this cut disappear in the motion.",
+      "question": "Should an object cross the lens to hide the cut, or should a fast blur carry us into the next shot?",
+      "cue": "Watch what fills the frame when the setup becomes the result.",
+      "publisher_example": {
+        "description": "How To Film School explains how a foreground object can fill the frame and conceal the edit.",
+        "url": "https://howtofilmschool.com/dictionary/foreground-wipe/"
+      },
+      "preview": "assets/hidden-cut.gif",
+      "poster_seconds": 1.1,
+      "terms": [
+        {
+          "id": "foreground-wipe",
+          "name": "Foreground wipe",
+          "label": "Let an object cover the cut",
+          "meaning": "A foreground object crosses the view and covers the shot on the cut frame.",
+          "prompt": "Let a dark package pass right to left close to the lens. Cut from setup to result while it covers the entire view.",
+          "source": "foreground-wipe"
+        },
+        {
+          "id": "whip-pan",
+          "name": "Whip-pan transition",
+          "label": "Carry the cut through motion blur",
+          "meaning": "Rapid movement in the same direction on each side of the cut carries the viewer into the new shot.",
+          "prompt": "Whip right out of the setup and match the rightward pan into the result. Cut where lateral motion blur is strongest.",
+          "source": "whip-pan"
+        }
+      ]
+    }
+  ]
+}

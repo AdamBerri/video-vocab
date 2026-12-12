@@ -1,0 +1,1215 @@
+{
+  "rubric": {
+    "clarity": {
+      "type": "noul",
+      "instructions": "Would a novice following the notes understand what visually changes in this named animation? Require concrete changes across time. Do not evaluate the implementation."
+    },
+    "usable": {
+      "type": "noul",
+      "instructions": "Is the editing prompt specific enough for a motion designer to stage this technique, with a subject, a visible action and a timing or end condition? Judge the supplied text only."
+    }
+  },
+  "threshold": 0.75,
+  "results": {
+    "particle-vortex": {
+      "model": "jev-1.14.0",
+      "hash": "dc62d530743166beff25b11e09d9a98119dc362365fff986badb0038776c3368",
+      "clarity": 0.89,
+      "usable": 0.92
+    },
+    "ribbon-knot": {
+      "model": "jev-1.14.0",
+      "hash": "5aacdc7bcf8ea6eaec944ed3aa5829e481584871053a926d1dcd24513dc90c34",
+      "clarity": 0.82,
+      "usable": 0.96
+    },
+    "type-cylinder": {
+      "model": "jev-1.14.0",
+      "hash": "8ef1aeff73ee0a066aec7af93e943bdf0fa888043c34b85d1dcf171795ecfaf4",
+      "clarity": 0.88,
+      "usable": 0.83
+    },
+    "dolly-zoom": {
+      "model": "jev-1.14.0",
+      "hash": "4f36ef5b2614197d4ca6391f319be303d72ca3e0dd56b5af2e9131da13f8b04d",
+      "clarity": 0.9,
+      "usable": 0.93
+    },
+    "cursor-magnifier": {
+      "model": "jev-1.14.0",
+      "hash": "ffc1c4f243714c89380076dbd2f1f3e7b023fc1d83241f220b18d53f8f0f04a2",
+      "clarity": 0.8,
+      "usable": 0.87
+    },
+    "eclipse": {
+      "model": "jev-1.14.0",
+      "hash": "6c28502d7c2cac36330bfa718115a4a0b00ad398da80cedcd82fe030365c6c74",
+      "clarity": 0.89,
+      "usable": 0.95
+    },
+    "gimbal": {
+      "model": "jev-1.14.0",
+      "hash": "2799f40155179d7490c86204cc6e5b97c716e09bc4e131b5573f24a2fc900120",
+      "clarity": 0.85,
+      "usable": 0.81
+    },
+    "shutters": {
+      "model": "jev-1.14.0",
+      "hash": "bdcf24883899bab5385b6338cecd2c6d758a4d879a678ea6acf0d80b9672338d",
+      "clarity": 0.83,
+      "usable": 0.91
+    },
+    "signal-tear": {
+      "model": "jev-1.14.0",
+      "hash": "70cd18bce42517a940c83f70ea3029ddf277ce2cbf570f2b7bc5e1f3211df8f7",
+      "clarity": 0.9,
+      "usable": 0.91
+    },
+    "anticipation": {
+      "model": "jev-1.14.0",
+      "hash": "94a03d1f97d776f7a2a4204e23ba03f0a8828f06e11d65aaa351e7dc56b72368",
+      "clarity": 0.82,
+      "usable": 0.92
+    },
+    "magnetic-type": {
+      "model": "jev-1.14.0",
+      "hash": "40eb3c8706d3357b09ded1fb10ca3ade7f64d4d9058f32a34888e788a4c3bb58",
+      "clarity": 0.76,
+      "usable": 0.92
+    },
+    "accordion": {
+      "model": "jev-1.14.0",
+      "hash": "dde428a371f72d5ad56e8650a082127fee50dd19b258e2d0b825e274d53cba9a",
+      "clarity": 0.86,
+      "usable": 0.81
+    },
+    "tracking": {
+      "model": "jev-1.14.0",
+      "hash": "6c3e02df2a72400c96b4d06f28acd3834cd372f10f25def2e255b7c797942eeb",
+      "clarity": 0.87,
+      "usable": 0.93
+    },
+    "rack-focus": {
+      "model": "jev-1.14.0",
+      "hash": "92a0c5c33b4d4de01cd010f8d963a233960e76e22cd241c77f664450163c5517",
+      "clarity": 0.93,
+      "usable": 0.97
+    },
+    "button-morph": {
+      "model": "jev-1.14.0",
+      "hash": "5704bb3fff962494a2a620911c4f2daf71da0b17015d54df918ab08367025cd2",
+      "clarity": 0.87,
+      "usable": 0.89
+    },
+    "prism": {
+      "model": "jev-1.14.0",
+      "hash": "77f42a03bacf710f837437554b87a4783671958aa1f8fce50da1172b1bb94bb2",
+      "clarity": 0.82,
+      "usable": 0.87
+    },
+    "cradle": {
+      "model": "jev-1.14.0",
+      "hash": "890c737975d267525735654e584527dfabc828d469e481cc2bcb0af69e117d5b",
+      "clarity": 0.86,
+      "usable": 0.92
+    },
+    "page-curl": {
+      "model": "jev-1.14.0",
+      "hash": "9d670adc2f03e99d8a9bc4f611ba055aab2a94a5c31b811d6f868f3ba760cb6d",
+      "clarity": 0.91,
+      "usable": 0.94
+    },
+    "ripple": {
+      "model": "jev-1.14.0",
+      "hash": "f5e9348c4f3cf473cdcbf8036c341aae27007bbc906fb0505ac0d189380b74d1",
+      "clarity": 0.86,
+      "usable": 0.88
+    },
+    "pendulum-wave": {
+      "model": "jev-1.14.0",
+      "hash": "7107c0cad889276f77d4af22658cb27e8a8ab301747d31a69c590d9b7ef8df03",
+      "clarity": 0.81,
+      "usable": 0.83
+    },
+    "starburst": {
+      "model": "jev-1.14.0",
+      "hash": "fa64e29ed4dffcf82865c30c95dc58bb3b9f1c53186ca5fa367e0e3ab3d9a21d",
+      "clarity": 0.9,
+      "usable": 0.93
+    },
+    "metaballs": {
+      "model": "jev-1.14.0",
+      "hash": "2e0122ce3ddcdd7a9bf11220d28e248ec5b271c61be7bb7872e147e4f2797dc0",
+      "clarity": 0.88,
+      "usable": 0.92
+    },
+    "typewriter-reveal": {
+      "model": "jev-1.14.0",
+      "hash": "45fcf579e3152c46c12a163ab4ef85294e0576b6c745631ec27ff2d5dbbff28d",
+      "clarity": 0.86,
+      "usable": 0.92
+    },
+    "fly-through": {
+      "model": "jev-1.14.0",
+      "hash": "819dddf72af8b1fe41cf7b60bd2de998ddad2d55be6b349801a85bddae587d69",
+      "clarity": 0.8,
+      "usable": 0.83
+    },
+    "annotation-pins": {
+      "model": "jev-1.14.0",
+      "hash": "689a7e03b5dee84240d1b99edd2d4e11218ae33b07e4cb9f8f739074d4fb8b63",
+      "clarity": 0.8,
+      "usable": 0.82
+    },
+    "light-leak": {
+      "model": "jev-1.14.0",
+      "hash": "c7358ad5a44811b5f4fbe4885a5abf03fe3c14e137cfc43a70d7282ed4f9d1a7",
+      "clarity": 0.88,
+      "usable": 0.9
+    },
+    "double-helix": {
+      "model": "jev-1.14.0",
+      "hash": "784acc20cd045022c697e67749d5dc233aa034661e64922e70ff669152252b3e",
+      "clarity": 0.79,
+      "usable": 0.84
+    },
+    "tile-flip": {
+      "model": "jev-1.14.0",
+      "hash": "a55cc599aaf6480eac7703cb952d3d82df8d88040ea0835459341da93850bd65",
+      "clarity": 0.85,
+      "usable": 0.92
+    },
+    "halftone": {
+      "model": "jev-1.14.0",
+      "hash": "7e1c146eabdceef6e5429f92e5f571e204698c6ea01a529cc8e55ee430788718",
+      "clarity": 0.87,
+      "usable": 0.94
+    },
+    "impact-frame": {
+      "model": "jev-1.14.0",
+      "hash": "732cb3aea798f7b3fe7a81d1c562292962cb13f046cb5eae469a024787fffc8c",
+      "clarity": 0.85,
+      "usable": 0.94
+    },
+    "current-field": {
+      "model": "jev-1.14.0",
+      "hash": "57ba0d0c30aa06ae61a1b2c6ad225be74ca09d6ee5fa7d3ddb78232e66492492",
+      "clarity": 0.86,
+      "usable": 0.96
+    },
+    "bloom": {
+      "model": "jev-1.14.0",
+      "hash": "de5ba68e37cd48582b4c622dd389cc7414a82946d9a7f2d4635bbd6064be242e",
+      "clarity": 0.81,
+      "usable": 0.88
+    },
+    "outline-echo": {
+      "model": "jev-1.14.0",
+      "hash": "a81ff6e84e1d239e0a50edc74f15c3e7254cdce49978eb917b9bfbe8fa569a99",
+      "clarity": 0.8,
+      "usable": 0.93
+    },
+    "crane-rise": {
+      "model": "jev-1.14.0",
+      "hash": "afd498afdf0c855c1c195f190da53311b374d379f01d0d0846efc5ec9021eb3e",
+      "clarity": 0.85,
+      "usable": 0.86
+    },
+    "grid-fan": {
+      "model": "jev-1.14.0",
+      "hash": "07067a6dc592040f73a4ac64d492ad07eff853fda280663d4281dd6b0af6ccce",
+      "clarity": 0.78,
+      "usable": 0.9
+    },
+    "neon": {
+      "model": "jev-1.14.0",
+      "hash": "a87ef753aea86b535fb2c2c253a35a66c053aa8edfc51ba442d62da9ee671e7c",
+      "clarity": 0.87,
+      "usable": 0.89
+    },
+    "nested-cubes": {
+      "model": "jev-1.14.0",
+      "hash": "f115440a9f28c1331a2e7b22fa778b28ebedfe21a841193fa01a5917e5bbd018",
+      "clarity": 0.84,
+      "usable": 0.93
+    },
+    "ink-spill": {
+      "model": "jev-1.14.0",
+      "hash": "977dada52610657093e13c2ebba5691bd9b3aa3676916a7c642f50c9d24dbf70",
+      "clarity": 0.88,
+      "usable": 0.87
+    },
+    "channel-split": {
+      "model": "jev-1.14.0",
+      "hash": "7d7c7f11687c094aacf301be4c7e7c1c6bad50c495b89652e7f8d6dd89d0189d",
+      "clarity": 0.86,
+      "usable": 0.91
+    },
+    "follow-through": {
+      "model": "jev-1.14.0",
+      "hash": "6921b936ed4fcb449510651d7923d03797f9f42c534723af7796936372a91599",
+      "clarity": 0.88,
+      "usable": 0.93
+    },
+    "snow-globe": {
+      "model": "jev-1.14.0",
+      "hash": "9c86d14eba19e979eb7d00bbeaf206d1aa3a8af2b7e83c52a88a85fbb7ee9439",
+      "clarity": 0.89,
+      "usable": 0.87
+    },
+    "supershape": {
+      "model": "jev-1.14.0",
+      "hash": "b50e2cbab0cbddefd0605aa973c28a9e2a329cf3b48acec7f1f16e64ed671903",
+      "clarity": 0.83,
+      "usable": 0.86
+    },
+    "fisheye": {
+      "model": "jev-1.14.0",
+      "hash": "12d06b3243989b4fc941054d28070e981b03af35dc3b1b2d73351a6618f0d504",
+      "clarity": 0.85,
+      "usable": 0.87
+    },
+    "message-merge": {
+      "model": "jev-1.14.0",
+      "hash": "d2c307ec7685859935b58fe0c6510f0827b40618294639e6dff7c9455d37f489",
+      "clarity": 0.85,
+      "usable": 0.78
+    },
+    "long-shadow": {
+      "model": "jev-1.14.0",
+      "hash": "75702da91ee6d7b635a0e513966ebcac4b2c1e8d90fbd37172f5b569c63b9774",
+      "clarity": 0.77,
+      "usable": 0.85
+    },
+    "isometric-rise": {
+      "model": "jev-1.14.0",
+      "hash": "24aae2c292a7477454417309010ca45f342677169daba3b66db5e1110bb42591",
+      "clarity": 0.88,
+      "usable": 0.92
+    },
+    "type-portal": {
+      "model": "jev-1.14.0",
+      "hash": "ab12df3e05028b338b0b7e5d26b302809e92c1185a2b908fbba917bdf36b604c",
+      "clarity": 0.91,
+      "usable": 0.95
+    },
+    "time-slice": {
+      "model": "jev-1.14.0",
+      "hash": "add2d612fb59389f614158626efc7a1140df06b9fa863f8ef326d2fdc4fa43ec",
+      "clarity": 0.76,
+      "usable": 0.85
+    },
+    "stepped-time": {
+      "model": "jev-1.14.0",
+      "hash": "f40488ebf7f3a28423116b80d6acff12e665ab02ec7e79d96226ea67280ae85f",
+      "clarity": 0.89,
+      "usable": 0.87
+    },
+    "constellation": {
+      "model": "jev-1.14.0",
+      "hash": "9d5f74050df37c80d272dc4ac3706d5dfe4c4ded2e3b23a72df4bb7d9497d1f5",
+      "clarity": 0.88,
+      "usable": 0.92
+    },
+    "mobius": {
+      "model": "jev-1.14.0",
+      "hash": "624b1261b1c316c336a7f8e80f874ff520de05c1e0370aadbcd6e2bafd43d6d6",
+      "clarity": 0.84,
+      "usable": 0.81
+    },
+    "camera-shake": {
+      "model": "jev-1.14.0",
+      "hash": "1255f978bd7bb2fe76d62940acc92af3d8ea53f371e956beaab0fbb4082b330c",
+      "clarity": 0.9,
+      "usable": 0.96
+    },
+    "code-to-execution": {
+      "model": "jev-1.14.0",
+      "hash": "61028f910bc70d9a398310ac3269252bc87712e4e8cb290951d45ae7119ad24a",
+      "clarity": 0.89,
+      "usable": 0.88
+    },
+    "light-path": {
+      "model": "jev-1.14.0",
+      "hash": "769bcda318ca1c3f386cd2c3ddf14a65e04c15325837d447decd87985af9db40",
+      "clarity": 0.85,
+      "usable": 0.83
+    },
+    "fountain": {
+      "model": "jev-1.14.0",
+      "hash": "e5b5cfaaa15a11ca6dec3f0c2b679fc6b781b9cfdf28d7830dbe71bc8124453c",
+      "clarity": 0.86,
+      "usable": 0.86
+    },
+    "contour-lines": {
+      "model": "jev-1.14.0",
+      "hash": "5999ed53a495c47218d89c96121114b2c61d496fcc55083d9e121f20da16f239",
+      "clarity": 0.77,
+      "usable": 0.92
+    },
+    "speech-to-transcript": {
+      "model": "jev-1.14.0",
+      "hash": "585f4345d50045659a25ece8a74841f80ca009e6d8e1fab654d3cea327cc12f6",
+      "clarity": 0.88,
+      "usable": 0.88
+    },
+    "caustics": {
+      "model": "jev-1.14.0",
+      "hash": "c2e9d1a8affe22f2ad9152fef9fd89f9ce30143e5607a1042daf713edd117d80",
+      "clarity": 0.78,
+      "usable": 0.92
+    },
+    "warp-speed": {
+      "model": "jev-1.14.0",
+      "hash": "a381c07b433ab5f6006e263f94a0a8083e915af935b2671cf1c03e3f7547203e",
+      "clarity": 0.92,
+      "usable": 0.95
+    },
+    "woven-loop": {
+      "model": "jev-1.14.0",
+      "hash": "d8c7f3dbc17ececebc49d54e183460db837c23828343637d876d69a7fe32275f",
+      "clarity": 0.76,
+      "usable": 0.86
+    },
+    "progressive-funnel": {
+      "model": "jev-1.14.0",
+      "hash": "f77a3323a7f8fe376637d996fabaa6b80cbd7254949aaf37a85ae0a839397b14",
+      "clarity": 0.89,
+      "usable": 0.84
+    },
+    "spotlight": {
+      "model": "jev-1.14.0",
+      "hash": "94b7b93b2396d03c532cd4aab1428eb59bddddf73265ad85f88a2d9f604dafed",
+      "clarity": 0.87,
+      "usable": 0.87
+    },
+    "point-cloud": {
+      "model": "jev-1.14.0",
+      "hash": "9401755906810ab05aa40fb0c147e7581317b9cb12dde3e1423a8b1fc138bc76",
+      "clarity": 0.85,
+      "usable": 0.79
+    },
+    "shape-relay": {
+      "model": "jev-1.14.0",
+      "hash": "0364efe62fed64a3d35900e9b35b6d372b8630dbf208d08b775bee8bddfafedf",
+      "clarity": 0.79,
+      "usable": 0.82
+    },
+    "radial-color-wipe": {
+      "model": "jev-1.14.0",
+      "hash": "5639ba83e5dfccdc3eb6b05e250293c0f5747377280379ba49b4a05bc4750f64",
+      "clarity": 0.92,
+      "usable": 0.87
+    },
+    "lens-flare": {
+      "model": "jev-1.14.0",
+      "hash": "3f5b2942100576925ab4327c24d73dc59e98d008aaaad64c6a5cdca741fc1478",
+      "clarity": 0.79,
+      "usable": 0.93
+    },
+    "spectrum": {
+      "model": "jev-1.14.0",
+      "hash": "22692de2cd32888d4e4f916dd13f7693869368904999b2bb9fe906796f266136",
+      "clarity": 0.79,
+      "usable": 0.92
+    },
+    "pinwheel": {
+      "model": "jev-1.14.0",
+      "hash": "577a5bc65a1e0a7874be0acc5f4ea454f9673d15d061927832a458fab7486e75",
+      "clarity": 0.88,
+      "usable": 0.92
+    },
+    "shared-element": {
+      "model": "jev-1.14.0",
+      "hash": "886975a654f6fb97ed317a31f363de68cc9fa4b6f20c8c2bdc81eaa3719f138b",
+      "clarity": 0.82,
+      "usable": 0.9
+    },
+    "light-fan": {
+      "model": "jev-1.14.0",
+      "hash": "1ebeda14c5f0f80c7502984c82398d5cca852517671a52de4af1bf925bb74cd4",
+      "clarity": 0.86,
+      "usable": 0.81
+    },
+    "stagger": {
+      "model": "jev-1.14.0",
+      "hash": "2d2f413478cef259404311d289c44542e0407681c76ab585154cab170feb8de9",
+      "clarity": 0.89,
+      "usable": 0.94
+    },
+    "kinetic-typography": {
+      "model": "jev-1.14.0",
+      "hash": "1f0ad09f59b1df8eecba847475e0fc77bb6b2336995b1cc6b48159e2c607e7e6",
+      "clarity": 0.78,
+      "usable": 0.9
+    },
+    "revolution": {
+      "model": "jev-1.14.0",
+      "hash": "e3bacee671b3038474fee65d934246ef708ad627d273caee4cfc915e7da31a63",
+      "clarity": 0.82,
+      "usable": 0.91
+    },
+    "motion-trail": {
+      "model": "jev-1.14.0",
+      "hash": "54ed02115ca72020dbf327c143a85930d8bddeeec6b04153a27fd37e6ae85a8b",
+      "clarity": 0.84,
+      "usable": 0.89
+    },
+    "whip-pan-transition": {
+      "model": "jev-1.14.0",
+      "hash": "6c613efc3e97ab29dd4caae72fee068708e138e4e47bbb62700bf93464bd567b",
+      "clarity": 0.91,
+      "usable": 0.96
+    },
+    "per-character-animation": {
+      "model": "jev-1.14.0",
+      "hash": "99caf8f6ec298ea948e3703ab96f5bc87da2b1a30ac6d5000e7fa9a03d8d1a79",
+      "clarity": 0.84,
+      "usable": 0.9
+    },
+    "particle-breakup": {
+      "model": "jev-1.14.0",
+      "hash": "d93d9ba50f08bd7199dd21f80ebd35f50be1f16652361b84e0edcd8dafbef0ce",
+      "clarity": 0.87,
+      "usable": 0.94
+    },
+    "elastic": {
+      "model": "jev-1.14.0",
+      "hash": "d68013cb4338b10da5aa45b85d214803a00c2d46514b5e1d44dae0df14c22f8e",
+      "clarity": 0.77,
+      "usable": 0.91
+    },
+    "foreground-wipe": {
+      "model": "jev-1.14.0",
+      "hash": "097f8a91238e654701fb291c6e25eedf1c8406fe27e14cb8a8a6f723054f60ac",
+      "clarity": 0.84,
+      "usable": 0.92
+    },
+    "odometer": {
+      "model": "jev-1.14.0",
+      "hash": "a9ec92daa42f31457823001c376ae3051c648e7fab0e804e8837b09b6088f560",
+      "clarity": 0.82,
+      "usable": 0.91
+    },
+    "exploded-view": {
+      "model": "jev-1.14.0",
+      "hash": "fb8cdce281d56cd843f41e4d1b672a01c78baf4e9565c3f7c42fdf4205096eea",
+      "clarity": 0.86,
+      "usable": 0.88
+    },
+    "clipping-mask": {
+      "model": "jev-1.14.0",
+      "hash": "1a2555def8b69d520a3948889fdcb368b903c4be1e5ebb9acd62d835b1ada4a9",
+      "clarity": 0.9,
+      "usable": 0.93
+    },
+    "zoom-in": {
+      "model": "jev-1.14.0",
+      "hash": "b63a95c36869e4b6990924996989ddea070866051357b62f2bb832da864b77fe",
+      "clarity": 0.93,
+      "usable": 0.95
+    },
+    "light-sweep": {
+      "model": "jev-1.14.0",
+      "hash": "9cf46218e759ded59094fe47d63550c0ce5edc8a7f7bc68e9d4e39d41d2f2d55",
+      "clarity": 0.86,
+      "usable": 0.95
+    },
+    "card-stack": {
+      "model": "jev-1.14.0",
+      "hash": "e273de808a6948f15b774af4a51e3db03a146956584d4e0f86865f1bf140c585",
+      "clarity": 0.87,
+      "usable": 0.77
+    },
+    "write-on": {
+      "model": "jev-1.14.0",
+      "hash": "ad780ed09354c8dc1914735f4362dedb3dbe14e8fc54b684d4e61191d94d0165",
+      "clarity": 0.85,
+      "usable": 0.93
+    },
+    "graphic-match-cut": {
+      "model": "jev-1.14.0",
+      "hash": "6ac78f469bf66bedbcc32dab33a4c7d3afdcc6f5211dc2973643cbf4abda1a21",
+      "clarity": 0.86,
+      "usable": 0.95
+    },
+    "motion-path": {
+      "model": "jev-1.14.0",
+      "hash": "5ef8fbb4ebb2f387bbda1ac00be0d77f066b709861f4ad455f6b8380296561a4",
+      "clarity": 0.82,
+      "usable": 0.94
+    },
+    "pixel-scatter": {
+      "model": "jev-1.14.0",
+      "hash": "f6e93e43b56135a11a4c885c4817e8b96142910505f8ba0ebdc3dad8d9e73be4",
+      "clarity": 0.87,
+      "usable": 0.92
+    },
+    "dutch-angle": {
+      "model": "jev-1.14.0",
+      "hash": "104f8ead7be16cd87677b1c02508d13003820e7f9882182e21b084e9358114d4",
+      "clarity": 0.84,
+      "usable": 0.85
+    },
+    "per-line-reveal": {
+      "model": "jev-1.14.0",
+      "hash": "a3c56cf24a5d920e3f62be32f25d3adbb5dd94139566d48b5f39d01307fedae8",
+      "clarity": 0.87,
+      "usable": 0.94
+    },
+    "bounce": {
+      "model": "jev-1.14.0",
+      "hash": "b220e32d025eede80abac115f980510f71805205416b2e877617fc9377c9db7b",
+      "clarity": 0.88,
+      "usable": 0.96
+    },
+    "push-transition": {
+      "model": "jev-1.14.0",
+      "hash": "ee74a8b8afd119e055944f30d392ac681b27dcbd4c772239fc538f63bdfabdbe",
+      "clarity": 0.84,
+      "usable": 0.87
+    },
+    "pull-back": {
+      "model": "jev-1.14.0",
+      "hash": "71ea6c7776b6d04e20b5877aceb5ad1cfb6ce5b97bd1542e1ad7c3a9a41afbeb",
+      "clarity": 0.91,
+      "usable": 0.85
+    },
+    "grouped-motion": {
+      "model": "jev-1.14.0",
+      "hash": "46ec194ec7ed2d4c4c5ea1da5ffefae7032eec0d2ca29a0eb9d17903f990f123",
+      "clarity": 0.75,
+      "usable": 0.83
+    },
+    "perspective-warp": {
+      "model": "jev-1.14.0",
+      "hash": "ab676ea33c15516ce2125fd9c103d509bfb79b8f0ad5c0cc031fc4bfa6d43e59",
+      "clarity": 0.87,
+      "usable": 0.83
+    },
+    "polarity-switch": {
+      "model": "jev-1.14.0",
+      "hash": "d624a86d45f6f4f09e1fd2a8ddc72182eade15ca173fca09c50a0de3c7d1a093",
+      "clarity": 0.87,
+      "usable": 0.88
+    },
+    "parallax": {
+      "model": "jev-1.14.0",
+      "hash": "471dc25e512478f7b41276b1b666582401111d30b908004eaf626d16b40721fd",
+      "clarity": 0.89,
+      "usable": 0.9
+    },
+    "text-knock-out": {
+      "model": "jev-1.14.0",
+      "hash": "55fd30ec193e541e6ab004eb74779c94b2c1a170ab6b8e8b660dc25a49832380",
+      "clarity": 0.77,
+      "usable": 0.95
+    },
+    "match-action": {
+      "model": "jev-1.14.0",
+      "hash": "fc2c41e4444c3dab3b6a84e0ed13b7f1d2ee59bc0fe064f1795d990157178004",
+      "clarity": 0.83,
+      "usable": 0.95
+    },
+    "film-burn": {
+      "model": "jev-1.14.0",
+      "hash": "f998994bcabfe64385eade795b273af596197002ae1d062d8cb5f6f0680e36ac",
+      "clarity": 0.91,
+      "usable": 0.9
+    },
+    "film-advance": {
+      "model": "jev-1.14.0",
+      "hash": "48165c51b1f925f4447ee67f3d4ee994b90614ba51a397d8bca55792b80b1e2c",
+      "clarity": 0.83,
+      "usable": 0.89
+    },
+    "slice-relay": {
+      "model": "jev-1.14.0",
+      "hash": "ab03063d538039641c56cb5209b43f5e21d5c4a9d4f361d147dde13e3f41fa1a",
+      "clarity": 0.87,
+      "usable": 0.91
+    },
+    "smash-cut": {
+      "model": "jev-1.14.0",
+      "hash": "6e716d11a4ed020c826f294d1d8a502176faf4b56a8415802f2baf41f5c5ee1e",
+      "clarity": 0.89,
+      "usable": 0.91
+    },
+    "freeze-poster": {
+      "model": "jev-1.14.0",
+      "hash": "e8ab5cdf967149941630a508300a40055a030a51ba76cf92e25382c3537fd5d9",
+      "clarity": 0.86,
+      "usable": 0.94
+    },
+    "jump-sequence": {
+      "model": "jev-1.14.0",
+      "hash": "e7b1f4b3fd4c51fca6390269bfabb90188a308b32eea6630dc59a49c87f31384",
+      "clarity": 0.86,
+      "usable": 0.92
+    },
+    "shape-bridge": {
+      "model": "jev-1.14.0",
+      "hash": "d56c1b1e5efb24d1869e7fee15af3ce6ff264730f45ef161876ce57ed089df06",
+      "clarity": 0.87,
+      "usable": 0.8
+    },
+    "zoom-cut": {
+      "model": "jev-1.14.0",
+      "hash": "9841e5d06b94d11844f2421fbc0250e1ffabfb5c5495b0c26e1b2985daeafc1f",
+      "clarity": 0.85,
+      "usable": 0.88
+    },
+    "split-compare": {
+      "model": "jev-1.14.0",
+      "hash": "0f13f7ff9d1b193521bcd3da17be3281939ff6db263436094b439ac83638a242",
+      "clarity": 0.88,
+      "usable": 0.79
+    },
+    "bar-race": {
+      "model": "jev-1.14.0",
+      "hash": "c5f988705dd69b6f3363bb6e2ebd261ad9a506684cf1dbc8a7f7f7fc302f9910",
+      "clarity": 0.91,
+      "usable": 0.93
+    },
+    "line-chase": {
+      "model": "jev-1.14.0",
+      "hash": "b34c7075e55e4600a050b99a8830043691822c1ecdf479243c4b233dca4704de",
+      "clarity": 0.86,
+      "usable": 0.94
+    },
+    "donut-build": {
+      "model": "jev-1.14.0",
+      "hash": "02edbca0b5b3e23662b799a7b91098d4c890915dda26a3502d17f38f0cbd66a5",
+      "clarity": 0.76,
+      "usable": 0.93
+    },
+    "route-trace": {
+      "model": "jev-1.14.0",
+      "hash": "e64810d3b5f48241be8df09561026e6001c14989a25203ac07ed873cc457d4f2",
+      "clarity": 0.86,
+      "usable": 0.95
+    },
+    "scatter-fit": {
+      "model": "jev-1.14.0",
+      "hash": "1c5bd6684c78e907e52a9cdcfdd098d87834bec018b1f40c38b287884273ddee",
+      "clarity": 0.82,
+      "usable": 0.8
+    },
+    "flow-map": {
+      "model": "jev-1.14.0",
+      "hash": "03615d2dfaf3679d8dd4baa07a2e7183ddda2777a5f62a178d14cefaa26c657c",
+      "clarity": 0.81,
+      "usable": 0.8
+    },
+    "speed-gauge": {
+      "model": "jev-1.14.0",
+      "hash": "92b0b7738a6136dcbe4ff3dd6a117262b9c38fee06298d41ef6eda71ce5fa112",
+      "clarity": 0.76,
+      "usable": 0.91
+    },
+    "heatmap": {
+      "model": "jev-1.14.0",
+      "hash": "9efaaf36fafb439877feb6fbc50fbdb9ec3d99c7f5f903fd97dc8ba343a6590f",
+      "clarity": 0.85,
+      "usable": 0.89
+    },
+    "stacked-bars": {
+      "model": "jev-1.14.0",
+      "hash": "e6c645f0734ffef499bb885ac72c4d3992effe7ee6e3fe3f3e824aa89a0c50d0",
+      "clarity": 0.8,
+      "usable": 0.81
+    },
+    "number-proof": {
+      "model": "jev-1.14.0",
+      "hash": "1cd892da6845b74e1914d7560119aa1676d22a0d67a7213d85be295abf31771c",
+      "clarity": 0.85,
+      "usable": 0.95
+    },
+    "harmonic-orb": {
+      "model": "jev-1.14.0",
+      "hash": "7d5904d0758ec967e0b24d3bff6a29c2c2df3b4b0ec327ac3dec980136188924",
+      "clarity": 0.8,
+      "usable": 0.88
+    },
+    "rosette-trace": {
+      "model": "jev-1.14.0",
+      "hash": "cb24561b21ee211a2e54856f5ed190829c3f07d3ba86c286b2c2c868a8d1b81a",
+      "clarity": 0.81,
+      "usable": 0.93
+    },
+    "sunflower": {
+      "model": "jev-1.14.0",
+      "hash": "a3ecf135d5e1af7f8fa6389e2c069210c8eb57d0ad6ca3b3990bec362e9c3beb",
+      "clarity": 0.86,
+      "usable": 0.9
+    },
+    "cell-mosaic": {
+      "model": "jev-1.14.0",
+      "hash": "a4345189419f9a95587e9787987393de8181b96fb62265b8162699cc0a746bd0",
+      "clarity": 0.85,
+      "usable": 0.89
+    },
+    "magnet-lines": {
+      "model": "jev-1.14.0",
+      "hash": "e0e5df3cf574c20d21681e3861499bb33c1c84edc0a4ad9539b712f87ffed3c8",
+      "clarity": 0.82,
+      "usable": 0.86
+    },
+    "dune-mesh": {
+      "model": "jev-1.14.0",
+      "hash": "e5a4061f5870b3865c5ab0412f864a3ee39142b2e9fd0edfa03654228b04a7df",
+      "clarity": 0.89,
+      "usable": 0.87
+    },
+    "branch-growth": {
+      "model": "jev-1.14.0",
+      "hash": "cecb3bcd1e747019bc576b2437ffb12bbd7aa67e0d2dbb11894b1d52c200539d",
+      "clarity": 0.88,
+      "usable": 0.89
+    },
+    "pendulum-plot": {
+      "model": "jev-1.14.0",
+      "hash": "44935ee8877bea367ee762a4033035e34c8c518081edecc27459938bb94b90c9",
+      "clarity": 0.87,
+      "usable": 0.92
+    },
+    "recursive-door": {
+      "model": "jev-1.14.0",
+      "hash": "cd5a40ab05f2ea11a2b7ae61acbf61b9f6d2501e8fc4bf850405075ef6242ea4",
+      "clarity": 0.78,
+      "usable": 0.82
+    },
+    "woven-noise": {
+      "model": "jev-1.14.0",
+      "hash": "ed84b7567d9a66981732d372cbaa54d3c8ed1c912f41c03b58f436fbd301204c",
+      "clarity": 0.85,
+      "usable": 0.84
+    },
+    "grid-lockup": {
+      "model": "jev-1.14.0",
+      "hash": "3d66c8bfe624c61d5684b05699fdfd0679a71ceb581510c46f23d19de0784f56",
+      "clarity": 0.89,
+      "usable": 0.94
+    },
+    "spark-construction": {
+      "model": "jev-1.14.0",
+      "hash": "7450661c69a5d949037a52ae0eb0dae2bbfc0b893611da4780f9b1097c22902f",
+      "clarity": 0.85,
+      "usable": 0.91
+    },
+    "loop-monogram": {
+      "model": "jev-1.14.0",
+      "hash": "5cfbe0e71a3b80041e8c64a560f57f292fffead9ef05db1acac3f209f7a7f6e6",
+      "clarity": 0.82,
+      "usable": 0.9
+    },
+    "stamp-mark": {
+      "model": "jev-1.14.0",
+      "hash": "c81638154fd6f4098f8be43541a000f7773c5e5b12640c2b6a2dbf0c8bd5218f",
+      "clarity": 0.86,
+      "usable": 0.95
+    },
+    "logo-shutter": {
+      "model": "jev-1.14.0",
+      "hash": "69325fde44fa292ee859a6209a6166eec23338f6fd035318462213b5528422ac",
+      "clarity": 0.91,
+      "usable": 0.87
+    },
+    "dot-to-word": {
+      "model": "jev-1.14.0",
+      "hash": "dd6ff8fb981457233c54ae89f198e0ac59f18c0ba5c5dfe9a09e72d11fbd901f",
+      "clarity": 0.87,
+      "usable": 0.94
+    },
+    "orbit-lock": {
+      "model": "jev-1.14.0",
+      "hash": "0b383add6a468607175045ea43387099c71cc52c41a652347d38cab11553b1bf",
+      "clarity": 0.93,
+      "usable": 0.96
+    },
+    "outline-fill": {
+      "model": "jev-1.14.0",
+      "hash": "3c8948c8958fb08756d5b2bc90cfd28a5655be80ae3758a114e9419d6071bf66",
+      "clarity": 0.83,
+      "usable": 0.89
+    },
+    "negative-space": {
+      "model": "jev-1.14.0",
+      "hash": "a720630dbab9c66e6054f2c41c912d3263b51b9721951ed1c5b9339d34d0fdc6",
+      "clarity": 0.81,
+      "usable": 0.76
+    },
+    "tile-logo": {
+      "model": "jev-1.14.0",
+      "hash": "766e76a83b154924f56f71e26e7075f9169ac1c52119c48f88ff4ea8f693771e",
+      "clarity": 0.91,
+      "usable": 0.94
+    },
+    "pleated-halo": {
+      "model": "jev-1.14.0",
+      "hash": "8ac8f8f17637cb56cda236acdebf121fb817b12d4acc24db3147380c21ec9b64",
+      "clarity": 0.76,
+      "usable": 0.8
+    },
+    "silk-wave": {
+      "model": "jev-1.14.0",
+      "hash": "3519383960c12ac6fd17034b64f66c92be05c28a09b1f22bbd532e4e58b38fc3",
+      "clarity": 0.87,
+      "usable": 0.91
+    },
+    "glass-ribs": {
+      "model": "jev-1.14.0",
+      "hash": "9a6f182bd5cc4a019a27cf8a8b4861f9f2f946a93c6ff5acb95ddcf0897a80a2",
+      "clarity": 0.85,
+      "usable": 0.92
+    },
+    "foil-fold": {
+      "model": "jev-1.14.0",
+      "hash": "c44c5747f1a385ba10a05227831a8b3fcd7f7421302f5c0b85a90621ff5b1761",
+      "clarity": 0.85,
+      "usable": 0.94
+    },
+    "soap-film": {
+      "model": "jev-1.14.0",
+      "hash": "07f9dc6b0a039462921d77ff8a07796e99ea253570048ba09380b4db10ef6a62",
+      "clarity": 0.87,
+      "usable": 0.94
+    },
+    "ink-plume": {
+      "model": "jev-1.14.0",
+      "hash": "cb9c503800b235803499c0f403ce0520d0053528ca197db84ffcabf781b3878f",
+      "clarity": 0.9,
+      "usable": 0.9
+    },
+    "liquid-metal": {
+      "model": "jev-1.14.0",
+      "hash": "88ffe94d8ac6d128f5dcdfcc90e6955c9a698a30a3ad9dd9fbd6c13b43ab1a33",
+      "clarity": 0.86,
+      "usable": 0.8
+    },
+    "clay-press": {
+      "model": "jev-1.14.0",
+      "hash": "9a9ee1bf0e7758608f2eeb6de2449f91a523a8ee63b93cd5e272ea7bf2d8ef8b",
+      "clarity": 0.87,
+      "usable": 0.92
+    },
+    "paper-rip": {
+      "model": "jev-1.14.0",
+      "hash": "81d32c873d547dad6cc928dbf8ae8578b1dc08d4355c46e3c1c920fc7e388286",
+      "clarity": 0.88,
+      "usable": 0.93
+    },
+    "sand-trace": {
+      "model": "jev-1.14.0",
+      "hash": "fa92e88b5c9a9cc3ec7253afd13306ffbde4a1dd6141b28f8bb4d6bb08177e8e",
+      "clarity": 0.87,
+      "usable": 0.87
+    },
+    "gear-mesh": {
+      "model": "jev-1.14.0",
+      "hash": "b176194e2231c1eafb6f8d7263d335aa505bce9b234e319abe951b413848ad0e",
+      "clarity": 0.76,
+      "usable": 0.84
+    },
+    "flip-clock": {
+      "model": "jev-1.14.0",
+      "hash": "6eb0a2c627e7c1f855bd18813902d0abe44eed840a920b5a91e55b5df78b99e3",
+      "clarity": 0.86,
+      "usable": 0.93
+    },
+    "scissor-lift": {
+      "model": "jev-1.14.0",
+      "hash": "98c8dc5b8c54c20529da5f3394cd8c195e2b16dbe2dbd480008c24013c529243",
+      "clarity": 0.88,
+      "usable": 0.93
+    },
+    "crank-slider": {
+      "model": "jev-1.14.0",
+      "hash": "62fd279cffb3fc123a2d53fea86db72e0f37e1f169016ba8b1950cb92a27f822",
+      "clarity": 0.78,
+      "usable": 0.91
+    },
+    "belt-feed": {
+      "model": "jev-1.14.0",
+      "hash": "424110da5f036260fd84ec144df05c4f467be1f21c1dc1942387d723e1cef623",
+      "clarity": 0.81,
+      "usable": 0.81
+    },
+    "rack-pinion": {
+      "model": "jev-1.14.0",
+      "hash": "3a056e13c467b409e2b5839eae29720098c01dbf08d632ee843c74c0b3c45328",
+      "clarity": 0.79,
+      "usable": 0.82
+    },
+    "pulley": {
+      "model": "jev-1.14.0",
+      "hash": "87572007b6c18a394a56da2e3d6c2ab1fb7de0d46d0a8e37f7e39e982bbd0020",
+      "clarity": 0.86,
+      "usable": 0.87
+    },
+    "click-pen": {
+      "model": "jev-1.14.0",
+      "hash": "cbd05f1aba06955d6f3a03b125cd98c4039ab6c7d7cd984c114b1ecb6839ea46",
+      "clarity": 0.86,
+      "usable": 0.92
+    },
+    "fold-bridge": {
+      "model": "jev-1.14.0",
+      "hash": "1784bbd8a558f1ae7322a5ad7220765187252b12f77ae8b413ddcd1186808dbd",
+      "clarity": 0.87,
+      "usable": 0.92
+    },
+    "cam-follower": {
+      "model": "jev-1.14.0",
+      "hash": "db4fee2de799b7a190b4906dc638a4ce8579f3a772181d4d2ae909b04c71adbb",
+      "clarity": 0.86,
+      "usable": 0.93
+    },
+    "kaleidoscope": {
+      "model": "jev-1.14.0",
+      "hash": "b2481240e4234f66f4060ba8a6522a4d4c27eac81af9740178c66c15e69b6d5c",
+      "clarity": 0.8,
+      "usable": 0.86
+    },
+    "moire": {
+      "model": "jev-1.14.0",
+      "hash": "95b369bb818d6374efa2cd3688f75d385ab7d8ceacaeaca7c4a1d07b517b1753",
+      "clarity": 0.85,
+      "usable": 0.89
+    },
+    "bokeh": {
+      "model": "jev-1.14.0",
+      "hash": "d5de7e9b9655fcfe328a2413f5e0179e391043fc5afc3d6d36eaf3ca4f7384f0",
+      "clarity": 0.89,
+      "usable": 0.87
+    },
+    "long-exposure": {
+      "model": "jev-1.14.0",
+      "hash": "eb185a74cd657469870c382a2b2ddc4c44cd5effa3c9f9f8342b62f4b251beb1",
+      "clarity": 0.91,
+      "usable": 0.94
+    },
+    "blind-shadow": {
+      "model": "jev-1.14.0",
+      "hash": "26d732f1fff5f34bd433729e7f43cbe95aaf0541e867d82f349b4ee7a2d1cdab",
+      "clarity": 0.85,
+      "usable": 0.91
+    },
+    "waterline": {
+      "model": "jev-1.14.0",
+      "hash": "cef7ae7a0bf1f447d3474e7053bc6d14634247b7527b1a13d0049255c074f184",
+      "clarity": 0.81,
+      "usable": 0.92
+    },
+    "mirror-floor": {
+      "model": "jev-1.14.0",
+      "hash": "0232deb2cd1321271ea3e372005fc3c3bd976355b9224ef8bddb0fdc79c8e735",
+      "clarity": 0.83,
+      "usable": 0.9
+    },
+    "anamorphic": {
+      "model": "jev-1.14.0",
+      "hash": "4f486d9171dbfe46de435206ea48a92d4b80417ee031321d7b52c9080cb91e4f",
+      "clarity": 0.8,
+      "usable": 0.85
+    },
+    "light-caustic": {
+      "model": "jev-1.14.0",
+      "hash": "62162c401423686d6cafb8e7f3dda4307ecdad0391390c52a810f7ba44e7170b",
+      "clarity": 0.87,
+      "usable": 0.83
+    },
+    "iris-pull": {
+      "model": "jev-1.14.0",
+      "hash": "dc16b9fae4fd472570537ac96ba62d1f3c1ba6ecc144edc33fba6392fda54a57",
+      "clarity": 0.91,
+      "usable": 0.87
+    },
+    "domino-run": {
+      "model": "jev-1.14.0",
+      "hash": "46d6da03924d41f04d7eab253803c0f32b85a45387802efc6262ae7ffa439c27",
+      "clarity": 0.76,
+      "usable": 0.88
+    },
+    "pluck-string": {
+      "model": "jev-1.14.0",
+      "hash": "3997c9b79a77ed62bf4a39471c0fb40a95335ab06fa3fc95e7f9ffb17c4d5d04",
+      "clarity": 0.82,
+      "usable": 0.93
+    },
+    "elastic-hit": {
+      "model": "jev-1.14.0",
+      "hash": "5d906824250c121acae0c39010f4d4f4d0cb36b713e9087370a63e51f7e38ef1",
+      "clarity": 0.8,
+      "usable": 0.84
+    },
+    "hourglass": {
+      "model": "jev-1.14.0",
+      "hash": "e8eb6c009a254a64e667d98186fd7780388c5df20390f36e5778f72d5e5779ff",
+      "clarity": 0.86,
+      "usable": 0.92
+    },
+    "orbit-slingshot": {
+      "model": "jev-1.14.0",
+      "hash": "bd2c3bf37d304305c59207ea2da6e0988d32e959bcab49a7a46a9b39a1b790fb",
+      "clarity": 0.86,
+      "usable": 0.94
+    },
+    "spring-chain": {
+      "model": "jev-1.14.0",
+      "hash": "fe79701afb869e615efefbd9b9169fa9af24ef428995273d2642459a35c64e6a",
+      "clarity": 0.79,
+      "usable": 0.88
+    },
+    "buoyancy": {
+      "model": "jev-1.14.0",
+      "hash": "99a9818ba439ecfc91f312a5aac502c5bfad4dc40815a852fba77587b1fd08bc",
+      "clarity": 0.83,
+      "usable": 0.94
+    },
+    "tether-ball": {
+      "model": "jev-1.14.0",
+      "hash": "1fb32ff4f198f3ffaa9c93d063e08abb9fe6f392f787ebe750534e9257a2163e",
+      "clarity": 0.85,
+      "usable": 0.92
+    },
+    "cloth-pin": {
+      "model": "jev-1.14.0",
+      "hash": "10b40541bb123f3a0395922300b2ba24bb145e16ec1ced60bb6517fdc780879b",
+      "clarity": 0.82,
+      "usable": 0.9
+    },
+    "jet-arc": {
+      "model": "jev-1.14.0",
+      "hash": "63f9ff2d3e7f2907db9009f07b861cb2a080d8bb48605b1ea1f5276cd83b28b5",
+      "clarity": 0.87,
+      "usable": 0.9
+    },
+    "phone-turn": {
+      "model": "jev-1.14.0",
+      "hash": "c5e8f4149144ed56235f90d317d14fd9ddf33be6bf428e3be523208f5ce30611",
+      "clarity": 0.92,
+      "usable": 0.95
+    },
+    "key-travel": {
+      "model": "jev-1.14.0",
+      "hash": "8d897a993fd9ec7cd8bcbd135386f3579888506c575646a69fa91c89e50e5a6c",
+      "clarity": 0.8,
+      "usable": 0.91
+    },
+    "can-spin": {
+      "model": "jev-1.14.0",
+      "hash": "f47268226b0d033bdc9fb15eb3baeaa7e03a1ed67c0a54ce82307d51f57e391d",
+      "clarity": 0.9,
+      "usable": 0.95
+    },
+    "laptop-open": {
+      "model": "jev-1.14.0",
+      "hash": "fa89ed2cd04a58662a80fa4b0b41916b876753ffd78eeb2225d2df2bbeba766e",
+      "clarity": 0.9,
+      "usable": 0.91
+    },
+    "dial-turn": {
+      "model": "jev-1.14.0",
+      "hash": "6df9198e5eba5a3b17d40ab4cdb9ea26db875603cd57dfbb993ac90a332eb1fb",
+      "clarity": 0.84,
+      "usable": 0.9
+    },
+    "package-lift": {
+      "model": "jev-1.14.0",
+      "hash": "d04eb9121cc7a112317544fe125a794ad6a456b64e5db3d4e1ded1fa8a13b220",
+      "clarity": 0.85,
+      "usable": 0.95
+    },
+    "swatch-switch": {
+      "model": "jev-1.14.0",
+      "hash": "ff190898cdb2ad798f42a4932575639ebbcf1321d0d86a207aa2e632f5145853",
+      "clarity": 0.87,
+      "usable": 0.93
+    },
+    "watch-crown": {
+      "model": "jev-1.14.0",
+      "hash": "7e661c3f3b5ed6377fa7c0ac01826481635914e279851017ab80c5c541238802",
+      "clarity": 0.84,
+      "usable": 0.95
+    },
+    "lens-stack": {
+      "model": "jev-1.14.0",
+      "hash": "6b39856357391186c2cab4dd4e5a5510beff14cbdf4ac482d6fb182ab9af0733",
+      "clarity": 0.79,
+      "usable": 0.86
+    },
+    "fabric-tag": {
+      "model": "jev-1.14.0",
+      "hash": "b95855527e611ae1c2ba53e41efd0b507bed79fefec76ae1619afcc3c2b382ee",
+      "clarity": 0.76,
+      "usable": 0.89
+    },
+    "command-palette": {
+      "model": "jev-1.14.0",
+      "hash": "125451bf962e49f7113f01d743ff8f0d12f4746b877f66c124fed46478e07f9b",
+      "clarity": 0.88,
+      "usable": 0.83
+    },
+    "search-filter": {
+      "model": "jev-1.14.0",
+      "hash": "87142f9bc83f6d5aadf32df8c62bfcf45b6b7bc8af7b6b5874cc7b045a9218e5",
+      "clarity": 0.81,
+      "usable": 0.91
+    },
+    "kanban-drop": {
+      "model": "jev-1.14.0",
+      "hash": "12a3a976cef713f182669220416e398828cd71dc39ee78bc526d08103219a85e",
+      "clarity": 0.83,
+      "usable": 0.93
+    },
+    "diff-view": {
+      "model": "jev-1.14.0",
+      "hash": "443ae5817beea73ef364641e6aa1deb0a9b208ee7b36e55851bf2aba95f8db31",
+      "clarity": 0.84,
+      "usable": 0.82
+    },
+    "calendar-snap": {
+      "model": "jev-1.14.0",
+      "hash": "7e5f1808dbf5760252ae122301a4927b2ebb7e6b88a254702f1b061699d14cb3",
+      "clarity": 0.81,
+      "usable": 0.84
+    },
+    "multiplayer": {
+      "model": "jev-1.14.0",
+      "hash": "043dc6ffe8450da86d1dd36f3b8919c4b23638525847e047a14abb5180edbd10",
+      "clarity": 0.83,
+      "usable": 0.93
+    },
+    "upload-confirm": {
+      "model": "jev-1.14.0",
+      "hash": "155c8cf3b85b5412c259e195c7aeaf847ce55ee3e03a7bded20bc7edf5d3b676",
+      "clarity": 0.86,
+      "usable": 0.95
+    },
+    "timeline-trim": {
+      "model": "jev-1.14.0",
+      "hash": "79cf083fde3fdccc88196e9f9a58e4fb08d436a2a1deea4350cfe520505c8d48",
+      "clarity": 0.87,
+      "usable": 0.89
+    },
+    "version-scrub": {
+      "model": "jev-1.14.0",
+      "hash": "43f5f11460efe4059b77e03d10c4127e71f6d75948a32d4d70de7c334f92d7e5",
+      "clarity": 0.9,
+      "usable": 0.86
+    },
+    "inbox-zero": {
+      "model": "jev-1.14.0",
+      "hash": "e6e15bd48cfd97e5a7e3d9bf0a9c08c7323015daf1ade24f3c811924f536c0db",
+      "clarity": 0.9,
+      "usable": 0.95
+    },
+    "speed-ramp": {
+      "model": "jev-1.14.0",
+      "hash": "131c4b0083a8f2644c890ffb03dd5a2e5ac5d31bafdd8db4a48db94395e3d3cb",
+      "clarity": 0.85,
+      "usable": 0.94
+    }
+  }
+}

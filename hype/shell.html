@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>@@TITLE@@</title>
+  <meta name="description" content="@@DESCRIPTION@@">
+  <meta name="theme-color" content="#101011">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="@@TITLE@@">
+  <meta property="og:description" content="@@DESCRIPTION@@">
+  <meta property="og:url" content="@@LINK@@">
+  <meta property="og:image" content="@@COVER@@">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="@@LINK@@">
+  <link rel="icon" href="@@ICON@@">
+  @@STYLES@@
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="@@HOME@@"><svg viewBox="0 0 40 34" width="37" height="32" aria-hidden="true"><path fill="#ff5929" d="M2 2H36V9H2ZM2 9H11V32H2ZM11 14H24V21H11Z"/><path fill="#ffb188" d="M31 14Q32 22 40 23Q32 24 31 32Q30 24 22 23Q30 22 31 14Z"/></svg>Frame Tricks</a>
+      <button class="edition" id="collection" aria-label="Switch between research and launch examples"><span>Research</span><span id="paper-count">@@STUDIES@@</span></button>
+      <button id="game-mode" class="edition">Games</button>
+      <nav aria-label="Main">
+        <button id="open-index" aria-label="Find a shot" class="plain" title="Search the index (/)"><i data-icon="search"></i><span class="find-label">Find</span><span id="total">@@TOTAL@@</span></button>
+        <a href="https://github.com/AdamBerri/video-vocab" class="plain git" aria-label="GitHub" rel="noopener" target="_blank"><i data-icon="github"></i><span>GitHub</span></a>
+        <button id="open-skill" class="button white"><i data-icon="terminal"></i>Get the skill</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="viewer" aria-label="Video example">
+      <div class="credit">
+        <a id="credit" href="@@SOURCE@@" rel="noopener noreferrer" target="_blank"><strong></strong><span></span><i data-icon="external"></i></a>
+        <span id="window"></span>
+      </div>
+      <div id="player">
+        <div class="picture">
+          <div id="loading" hidden></div>
+          <video muted playsinline preload="auto" id="movie" aria-describedby="explainer" aria-label="@@NAME@@"></video>
+          <button id="surface" aria-label="Play"><span id="paused"><i data-icon="play"></i></span></button>
+          <p id="retry" hidden><span>Video unavailable</span> <button>Retry</button><a id="alternate" href="@@SOURCE@@" rel="noopener noreferrer" target="_blank">Open source ↗</a></p>
+        </div>
+        <div class="control-panel">
+          <div id="timeline">
+            <div class="line"><span id="elapsed"></span><span class="mark"></span></div>
+            <input id="scrub" aria-label="Frame" type="range" min="0" max="179" value="0" step="1">
+          </div>
+          <div class="controls">
+            <button id="play" class="icon" title="Play or pause (Space)" aria-label="Play"><i data-icon="play"></i></button>
+            <button class="icon" id="sound" title="Sound (M)" aria-label="Unmute"><i data-icon="muted"></i></button>
+            <span class="time"><span id="position">0.00</span> <span class="divide">/</span> <span id="duration">3.00s</span></span>
+            <div class="frames">
+              <button id="step-left" class="icon" aria-label="Previous frame" title="Previous frame (,)"><i data-icon="prior"></i></button>
+              <button id="step-right" class="icon" aria-label="Next frame" title="Next frame (.)"><i data-icon="after"></i></button>
+            </div>
+            <label class="speed"><select aria-label="Playback speed" id="rate"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><i data-icon="chevron"></i></label>
+            <button id="expand" class="icon" title="Full screen (F)" aria-label="Full screen"><i data-icon="maximize"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="deck">
+        <button id="previous" class="arrow" aria-label="Previous technique" title="Previous (←)"><i data-icon="back"></i></button>
+        <div class="steps"><span id="ord">01</span><div id="progress" aria-label="Jump to technique"></div><span id="end">@@TOTAL@@</span></div>
+        <button id="next" class="arrow" aria-label="Next technique" title="Next (→)">Next<i data-icon="next"></i></button>
+      </div>
+      <button id="compare-film" hidden></button>
+      <div id="paired-shots" hidden>
+        <span class="film-label">In this film</span>
+        <div id="film-cues" role="group" aria-label="Moments in this film"></div>
+      </div>
+    </section>
+    <article class="info">
+      <div class="meta"><span class="category" id="category"></span><div><button id="save" aria-pressed="false" class="icon" aria-label="Save technique"><i data-icon="save"></i></button><button id="share" class="icon" title="Copy link" aria-label="Copy link"><i data-icon="link"></i></button></div></div>
+      <h1 id="name" aria-live="polite">@@NAME@@</h1>
+      <p id="explainer">@@DESCRIPTION@@</p>
+      <div class="cue-actions">
+        <button id="setup" hidden>Setup <span></span></button>
+        <button id="moment"><i data-icon="target"></i><b>Payoff</b> <span></span></button>
+        <button id="replay" hidden><i data-icon="play"></i>Replay</button>
+      </div>
+      <div id="cue" hidden></div>
+      <section id="study" hidden aria-label="Academic source">
+        <div class="citation-title"><span id="paper-type"></span><a id="read-paper" target="_blank" rel="noopener noreferrer">Paper <i data-icon="external"></i></a></div>
+        <p id="finding"></p>
+        <details id="bibliography">
+          <summary><span id="citation"></span> <i data-icon="chevron"></i></summary>
+          <a target="_blank" rel="noopener noreferrer" id="paper-title"></a>
+          <p id="locator"></p>
+          <div id="review-note" hidden>
+            <strong>How this was checked</strong>
+            <p id="review-text"></p>
+            <a href="https://github.com/AdamBerri/video-vocab/blob/main/hype/COVERAGE.md" target="_blank" rel="noopener noreferrer">View the film audit ↗</a>
+          </div>
+        </details>
+      </section>
+      <section class="brief">
+        <div class="prompthead">
+          <label for="prompt" id="promptTitle">Prompts</label>
+          <button id="edit" class="smallbtn"><i data-icon="pencil"></i>Edit</button>
+          <button id="reset" class="smallbtn" hidden>Reset</button>
+        </div>
+        <div id="choices" role="group" aria-label="Choose a shot or technique prompt"></div>
+        <div id="reference" hidden>
+          <div class="ref-line"><span id="origin"></span><button id="related"></button></div>
+          <p id="meaning"></p>
+          <button id="variation" hidden></button>
+        </div>
+        <textarea id="prompt" readonly rows="4" aria-label="Editing prompt">@@PROMPT@@</textarea>
+        <div class="actions">
+          <button id="copy" class="button hot"><i data-icon="copy"></i><span>Copy prompt</span></button>
+          <button id="copy-brief" class="button" title="Copy the editing direction, technique tags, timecodes and source">Copy brief</button>
+        </div>
+      </section>
+    </article>
+  </main>
+  <footer class="wrap"><span class="shortcuts"><kbd>←</kbd><kbd>→</kbd> Browse <kbd>Space</kbd> Play / pause <kbd>M</kbd> Sound</span>
+    <a id="product" hidden href="#" target="_blank" rel="noopener noreferrer">Product notes <i data-icon="external"></i></a>
+    <a id="source" href="@@SOURCE@@" target="_blank" rel="noopener noreferrer">Original post <i data-icon="external"></i></a>
+    <a id="download" href="@@FULL@@">Watch on ShipScenes <i data-icon="external"></i></a>
+  </footer>
+  <dialog id="index" aria-labelledby="index-title">
+    <div class="dialoghead"><h2 id="index-title">Find a shot</h2><span id="result-count" role="status"></span><button class="icon close" aria-label="Close"><i data-icon="close"></i></button></div>
+    <div class="tabs"><button id="all" aria-pressed="true">Launches</button><button id="studies" aria-pressed="false">Research</button><button id="games" aria-pressed="false">Games</button><button id="studio" aria-pressed="false">Studio</button><button id="saved" aria-pressed="false"><i data-icon="save"></i>Saved <span id="count"></span></button></div>
+    <div class="filters">
+      <input type="search" id="search" placeholder="Describe the edit you want" aria-label="Search by author, editing request, company, feature or technique" autocomplete="off">
+      <select id="by-technique" aria-label="Filter by technique"><option value="">All techniques</option></select>
+      <select id="by-topic" aria-label="Filter research by topic" hidden><option value="">All topics</option></select>
+    </div>
+    <div id="try-search" aria-label="Example searches"><button>Hide a cut</button><button>Make the UI feel fast</button><button>Sync to music</button></div>
+    <section id="entries" aria-label="Technique list"></section>
+  </dialog>
+  <dialog id="skill" aria-labelledby="skill-title">
+    <div class="dialoghead"><h2 id="skill-title">Hype cuts for agents</h2><button class="icon close" aria-label="Close"><i data-icon="close"></i></button></div>
+    <p>Get @@GAMES@@ AAA game openings paired with SaaS examples, @@STUDIES@@ research lessons, @@TOTAL@@ launch videos with timecodes and prompts, and 12 original studio clips. The launches stream online.</p>
+    <a class="button hot" id="zip" href="@@ZIP@@" download="hype-cuts.zip"><i data-icon="download"></i>Download skill</a>
+    <p>Unzip the file and put the <code>hype-cuts</code> folder in your project.</p>
+    <dl><dt>Codex</dt><dd>.agents/skills/</dd><dt>Claude Code</dt><dd>.claude/skills/</dd></dl>
+    <div class="prompthead"><b>Try in a new chat</b><button class="smallbtn" id="agent"><i data-icon="copy"></i>Copy</button></div>
+    <p id="agent-example"></p>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Enable JavaScript to play the clips and browse techniques.</noscript>
+  @@APP@@
+</body></html>

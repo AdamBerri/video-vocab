@@ -1,0 +1,245 @@
+Visual hook|ad:visual|A physical surprise fills the opening shot.
+Question hook|ad:question|The question appears first. The next beat answers it.
+Surprise hook|ad:surprise|Watch the spring-loaded reveal interrupt the quiet first frame.
+Hook–body–close|ad:three|The opening, demonstration, and call to action each take a beat.
+Early branding|ad:early|The logo is visible from the first product shot.
+Verbal CTA|ad:verbal|Hear the call to action as it appears on screen.
+Offer-first opening|ad:offer|The offer appears before the product benefit.
+Text overlay|ad:overlay|A headline sits over the moving product.
+Sticker overlay|ad:sticker|A graphic badge pops onto the product footage.
+Creative safe zone|ad:safe|Keep the copy inside the clear area, away from the interface.
+Bumper ad|ad:bumper|One idea, one product, and a fast brand finish.
+Sound-led hook|audio:click|The click is the first beat. The product follows it.
+Cut to the beat|audio:beat|The scene changes on each marked beat.
+Creator-style ad|proof:creator|Handheld framing and direct address establish the format.
+Integrated branding|ad:integrated|The mark is printed on the object moving through the shot.
+Product-in-use shot|proof:use|Watch the product perform its intended job.
+Ad close|ad:close|The pitch resolves on a benefit and an action.
+End card|ad:end|The edit ends on a held logo and call to action.
+4-beat direct-response ad|ad:four|Hook, problem, solution, and action advance in order.
+Product card cue|ad:cue|The visual action points to the product card.
+Rapid-fire product picks|ad:picks|Three picks cut in one after the other.
+Headline hook|ad:headline|The opening headline leads the viewer into the demo.
+Testimonial|proof:testimonial|A customer speaks while their quote appears.
+Before-and-after|proof:before|The composition holds while the result replaces the starting state.
+Unboxing|proof:unboxing|The lid opens before the item is lifted out.
+In-context use|proof:context|The object is shown where it would actually be used.
+How-to ad|proof:how|Follow the numbered steps to the result.
+Comparison ad|proof:comparison|The two products go through the same visual test.
+Problem–solution|proof:problem|The obstacle appears, then the product resolves it.
+Product demo|proof:demo|Watch setup, one action, and the visible result.
+Product close-up|proof:close|The frame tightens around a single product detail.
+360° product view|product:spin|Watch the curved label and side surfaces change during the turn.
+Lifestyle product video|proof:lifestyle|The product travels through a recognizable daily scene.
+Split-screen proof|proof:split|The starting and ending examples play side by side.
+Social proof overlay|proof:social|The rating appears beside the relevant moment in the demo.
+Talking-head demo|proof:talk|The edit switches from the presenter to the feature.
+Screen-recording proof|ui:proof|The task completes on the actual interface mock-up.
+Product reveal|proof:reveal|The product begins concealed and is uncovered at the reveal.
+Green-screen teardown|proof:greenscreen|A presenter talks over the material being analyzed.
+Objection handling|proof:objection|The objection appears first, followed by the answer in action.
+Podcast-style ad|proof:podcast|Two microphone perspectives cut back and forth.
+Green Screen Duet|proof:duet|A foreground creator responds to an existing clip.
+In-medias-res hook|proof:mid|The scene opens while the action is already under way.
+Product walkthrough|ui:walk|A task moves from its starting state to completion.
+Cursor-follow zoom|ui:zoom|The tighter view follows the pointer.
+Click highlight|ui:click|The pulse is centered on the interaction.
+Result-first demo|ui:result|The completed state appears before the steps.
+Feature callout|ui:callout|The pointer and leader line single out one control.
+Punch-in|ui:punch|The framing cuts to a tighter view abruptly.
+Container transform|ui:container|The selected card grows into the destination view.
+Shared-axis transition|ui:axis|Both screens travel along the same horizontal axis.
+Fade-through|ui:fade|One view fades away before the other fades in.
+Directional continuity|ui:direction|Consecutive panels continue in the same direction.
+Grouped motion|ui:group|Several elements move as one unit.
+Scale transition|ui:scale|The interface content changes size on the transition.
+UI state change|ui:state|The button travels through ready, loading, and complete.
+Shared element|ui:shared|Watch the same chip persist as the rest of the view changes.
+Screen capture|ui:record|The cursor and interface changes are recorded together.
+Cursor scaling|ui:cursor-size|The pointer grows while the UI stays the same size.
+Cursor hiding|ui:cursor-hide|The pointer disappears before the final result holds.
+Cursor smoothing|ui:cursor-smooth|Compare the jagged route to the smoothed route.
+Cursor path editing|ui:cursor-path|The pointer follows a path with editable waypoints.
+Kinetic typography|type:kinetic|Words carry the rhythm through their own movement.
+Per-character animation|type:characters|The same motion ripples across individual letters.
+Text animator|type:animator|An animator changes the letters without changing the text.
+Range selector|type:range|Only letters in the moving selection are affected.
+Tracking animation|type:tracking|The space between letters grows and closes.
+Text on a path|type:path|The letters follow a curved baseline.
+Per-line reveal|type:lines|Each line appears together as a unit.
+Type hierarchy|type:hierarchy|The eye lands on the largest text before the supporting line.
+Intentional line break|type:break|The phrase wraps as a deliberate unit.
+Comment reply overlay|type:comment|A viewer question becomes the setup.
+Logo reveal|type:reveal|A hidden logo emerges gradually.
+Animated wordmark|type:wordmark|The letters move into their final arrangement.
+Logo lockup|type:lockup|The mark and wordmark resolve into one composition.
+Text knock-out|type:knockout|A moving image shows through the letter shapes.
+Symbol assembly|type:assembly|Separate pieces converge into one symbol.
+Copy dwell time|type:dwell|The clock runs only while the copy is fully readable.
+Contrast by weight|type:weight|Weight draws emphasis while size stays constant.
+Anticipation|motion:anticipation|A small move backward prepares the main move forward.
+Squash and stretch|motion:squash|The ball elongates in flight and flattens on impact.
+Follow-through|motion:follow|The tail keeps moving after the main body stops.
+Overlapping action|motion:overlap|Related parts begin and finish at different times.
+Secondary action|motion:secondary|A small arm wave supports the main jump.
+Arc of motion|motion:arc|Follow the curved path between the endpoints.
+Pose-to-pose animation|motion:poses|Key poses are placed first, then the gaps fill in.
+Straight-ahead animation|motion:straight|A drawing grows in order, one frame at a time.
+Exaggeration|motion:exaggerate|Compare the subtle movement with the larger one.
+Speed graph|motion:speedgraph|The bars chart how fast the dot moves, independent of position.
+Temporal interpolation|motion:temporal|The path stays fixed while the pace changes.
+Spatial interpolation|motion:spatial|The endpoints stay fixed while the route changes.
+Linear interpolation|motion:linear|Equal time intervals cover equal distances.
+Hold keyframe|motion:hold|The position stays fixed until it jumps to the next value.
+Anchor point|motion:anchor|The object rotates around the marked point.
+Auto-orient to path|motion:orient|The arrow nose points along the tangent.
+Stagger|motion:stagger|Identical motions start at offset times.
+Time remapping|motion:remap|The timeline maps changing output time to a different source time.
+Time stretch|motion:stretch|The same motion spreads over a longer interval.
+Speed ramp|motion:ramp|Watch the dot accelerate inside the same shot.
+Frame blending|motion:blend|Neighboring frames overlap at partial opacity.
+Cycle loop|motion:cycle|The motion repeats through the seam in the same direction.
+Ping-pong loop|motion:pingpong|The object reverses at each endpoint.
+Value graph|motion:valuegraph|The curve traces the changing position value.
+Spacing|motion:spacing|Equal frame times create uneven gaps between positions.
+Trim Paths|shape:trim|The visible length changes along the same vector outline.
+Repeater|shape:repeat|Copies inherit a consistent offset, scale, or rotation.
+Offset Paths|shape:offset|A contour expands without scaling the label inside it.
+Round Corners|shape:round|The corner radii change while the panel holds its size.
+Merge Paths|shape:merge|Overlapping shapes form one silhouette.
+Wiggle Paths|shape:wiggle|The vertices move while the rough outline stays recognizable.
+Pucker and Bloat|shape:pucker|The contour pulls inward and outward around its center.
+Zig Zag|shape:zig|A line gains alternating peaks and troughs.
+Twist|shape:twist|Points nearer the center rotate more than outer points.
+Motion path|motion:arc|A visible curve marks the route of the moving layer.
+Alpha matte|shape:alpha|Moving artwork only appears through the shape of another layer.
+Luma matte|shape:luma|Bright regions reveal more of the moving artwork.
+Inverted matte|shape:inverse|The cutout hides the foreground and exposes the back layer.
+Traveling matte|shape:travel|The mask moves across a fixed layer.
+Write-on|shape:write|A stroke appears to draw itself along the path.
+Light sweep|shape:sweep|A narrow band of light travels across the object.
+Gradient ramp|shape:gradient|A gradual color transition moves through the background.
+3D camera tracking|comp:camera|The label stays registered to the moving footage.
+Ground plane|comp:ground|The graphics share one perspective ground surface.
+Echo effect|motion:echo|Earlier frames of the moving object remain visible for a beat.
+Posterize Time|motion:posterize|Low-rate movement steps against a continuous clock.
+Time displacement|motion:displace|Two parts of the same image show different source times.
+Path morph|shape:morph|The outline changes from a circle to a new shape.
+Mask path animation|shape:mask|The mask changes shape while the image underneath stays fixed.
+Hero shot|product:hero|The main product settles into its primary composition.
+Exploded view|product:explode|The cap, inner component, label, and body separate in assembly order.
+Cutaway render|product:cutaway|A section of the shell opens to expose the interior.
+X-ray reveal|product:xray|The shell stays present while internal parts become visible.
+Macro material shot|product:macro|A narrow detail fills the frame and shows texture.
+Liquid simulation|product:liquid|The stream gathers into a moving pool.
+Colorway swap|product:color|The same silhouette changes material color in place.
+Rim light|light:rim|A thin light separates the product edge from the background.
+Cutout animation|look:cutout|Flat shapes pivot at visible paper joints.
+Animated collage|look:collage|Type, texture, and cutout images assemble across the frame.
+2.5D parallax|look:parallax|The plant moves faster than the product and distant backdrop.
+Stop motion|look:stop|Small stepped repositioning creates the movement.
+Clay animation|look:clay|The form squashes and stretches with a modeled surface.
+Pixilation|look:pixel|The live-action figure is represented by discrete photographed poses.
+Paper texture|look:paper|The fibers stay attached to the moving paper layers.
+Rotoscoped animation|look:roto|The outlined figure follows the reference poses.
+Cel-style animation|look:cel|A flat, drawn character moves over a held background.
+Isometric illustration|look:iso|The products travel along an angled grid with parallel edges.
+Whiteboard animation|look:white|The drawing appears stroke by stroke on a clean board.
+Smear frame|transition:smear|A stretched in-between briefly bridges the fast move.
+Impact frame|transition:impact|A single high-contrast frame marks contact.
+Speed lines|transition:lines|Trailing strokes support the direction of travel.
+Line boil|look:boil|The outline changes while the artwork position holds.
+Animation on twos|motion:twos|Each drawing is held for two frames on the timeline.
+Motion trail|motion:trail|Fading silhouettes trace the recent path.
+Foreground wipe|transition:wipe|The shot changes while a passing object covers the view.
+Whip-pan transition|transition:whip|Matched fast lateral motion carries the cut.
+Graphic match cut|transition:match|The shape stays in place while the subject changes.
+Flash transition|transition:flash|A brief flash bridges the cut.
+Light-leak transition|transition:leak|An exposure-colored veil rolls across the cut.
+Morph cut|transition:morph|The motion interpolates between nearly matching poses.
+Whip zoom|transition:zoom|The image scales abruptly into the result.
+Luma fade|transition:luma|The transition crosses brightness levels in order.
+Negative fill|light:negative|The dark flag deepens the shadow on one side.
+Bounce fill|light:bounce|The white reflector lifts the dark side.
+Flagging|light:flag|The flag blocks light from a particular surface.
+Diffusion|light:diffuse|The shadow edge becomes softer.
+Softbox reflection|light:softbox|A rectangular highlight moves across the gloss.
+White sweep|light:sweep|The backdrop becomes seamless through the floor curve.
+Surface roughness|light:rough|A tight reflection spreads out as roughness rises.
+Coat roughness|light:coat|The highlight softens while the base color stays fixed.
+Subsurface scattering|light:sss|The thin backlit edge glows through the material.
+Transmission|light:transmit|The pattern behind the material bends through it.
+Shadow catcher|light:catcher|A separate shadow is composited onto the image plate.
+Contact shadow|light:contact|A small dark region anchors the base to the surface.
+HDRI lighting|light:hdri|The environment rotates and its highlight changes position.
+Focus falloff|light:focus|The lens holds a sharp plane while near and far detail soften.
+Specular highlight|light:specular|The direct reflection travels across the curved surface.
+Gradient reflection|light:gradient|A soft reflection falls off across the product.
+Planar tracking|comp:track|The tracked corners follow the moving surface together.
+Corner pin|comp:pin|The insert corners conform to the changing perspective.
+Screen replacement|comp:replace|Real screen pixels are replaced inside the existing bezel.
+Holdout matte|comp:holdout|The moving thumb stays above the screen insert.
+Occlusion|comp:occlusion|The object passes behind an obstacle and emerges intact.
+Lens distortion matching|comp:lens|The artwork bends with the filmed surface near the edge.
+Edge feather|comp:feather|The hard cutout edge softens into the plate.
+Spill suppression|comp:spill|The green reflection disappears without changing the subject.
+Garbage matte|comp:garbage|A loose mask clears objects outside the key area.
+Grain matching|comp:grain|The insert gains the same texture as the surrounding footage.
+Premultiplied alpha|comp:premult|Correct interpretation removes the bright fringe.
+Shot matching|comp:match|Different source tints converge while composition stays fixed.
+Waveform monitor|comp:waveform|The trace follows image brightness by horizontal position.
+Vectorscope|comp:scope|Changes in hue move the trace around the circle.
+Style frame|process:style|One representative frame develops into the finished look.
+Mood board|process:mood|Color, texture, type, and light references build the direction.
+Storyboard|process:story|Rough panels establish the successive shots.
+Design boards|process:design|Designed frames show how the look holds over several shots.
+Animatic|process:animatic|The playhead times rough panels against a temporary track.
+Motion test|process:test|One move is tested before the rest of production.
+Blocking|process:block|Silhouettes and camera marks establish staging.
+Look development|process:look|The same subject tests out alternate materials and lighting.
+Scratch voiceover|process:scratch|The temporary narration waveform marks timing against the picture.
+Rough cut|process:rough|Footage clips are assembled to test the edit's structure.
+Hook variant|delivery:hook|Two alternate openings feed the same body and close.
+Cutdown|delivery:cut|The shorter timeline keeps the central proof and close.
+Modular creative|delivery:module|Opening and proof modules swap independently.
+End card swap|delivery:end|Only the last card is replaced in the second version.
+Reframe|delivery:frame|The new crop follows the subject in a vertical version.
+Manual reframe|delivery:manual|The crop position changes at hand-set keyframes.
+Textless master|delivery:textless|The picture stays the same when the title layer disappears.
+Localization version|delivery:locale|The final line changes language in the same layout.
+Burned-in captions|delivery:burn|The caption is rendered into the picture itself.
+Sidecar captions|delivery:sidecar|Separate caption data is switched on in the player.
+Audio stems|delivery:stems|Dialogue, music, and effects remain separately controllable.
+M&E track|delivery:me|Music and effects stay while the dialogue stem is removed.
+Riser|audio:riser|Listen for the sound climbing toward the reveal.
+Whoosh|audio:whoosh|The sound passes with the object moving across the frame.
+Impact hit|audio:impact|A short transient lands at contact.
+Stinger|audio:stinger|A brief group of notes punctuates the edit.
+Sonic logo|audio:logo|The same small motif plays with the final brand mark.
+Pre-lap sound effect|audio:prelap|The second scene's sound begins before the cut.
+Subject identity drift|defect:identity|Compare a changing silhouette to a stable one.
+Logo drift|defect:logo|Notice one logo move relative to the bottle.
+Warped lettering|defect:letters|Compare damaged letter spacing and shapes with stable artwork.
+Temporal flicker|defect:flicker|The left panel changes exposure while the lighting should hold.
+Texture swimming|defect:swim|The left texture slides separately from its object.
+Texture shimmer|defect:shimmer|Fine lines spark in one pass and stay stable in the other.
+Geometry drift|defect:geometry|The shoulder and cap change shape on the left.
+Object popping|defect:pop|One object vanishes between frames.
+Identity swap after occlusion|defect:swap|The product changes identity behind the obstruction.
+Sliding contact shadow|defect:shadow|The drifting shadow detaches from the object on the left.
+UI morphing|defect:ui|The controls mutate before the intended click.
+Unmotivated camera drift|defect:camera|One camera wanders while the other holds the scene.
+Background breathing|defect:background|The static background grid bends on the left.
+Foot sliding|defect:foot|Watch the planted foot slip along the floor.
+Edge chatter|defect:chatter|One cutout edge jumps from frame to frame.
+Edge halo|defect:halo|The unwanted bright ring moves with one composite.
+Ghosting|defect:ghost|One moving subject leaves an unintended duplicate.
+Rolling shutter wobble|defect:rolling|Straight vertical lines bend during the motion.
+Stabilization warp|defect:warp|The background stretches while the tracked region stays fixed.
+Background continuity|defect:continuity|The fixed set details should stay recognizable through the cut.
+Reference image|direction:reference|One source frame supplies the product's visual identity.
+First-frame conditioning|direction:first|A supplied opening pose anchors the generated run.
+End-frame conditioning|direction:last|The motion arrives at the supplied final pose.
+Locked-off shot|direction:locked|Only the product moves while the framing holds.
+Subject-only motion|direction:subject|The subject moves against an unchanged background.
+Video plate|direction:plate|A composed insert is added over the base footage.

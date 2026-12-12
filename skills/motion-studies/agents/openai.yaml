@@ -1,0 +1,7 @@
+interface:
+  display_name: "Frame Tricks"
+  short_description: "Explore motion techniques and preview timed edits"
+  icon_small: "./assets/mark.svg"
+  icon_large: "./assets/mark.svg"
+  brand_color: "#F55324"
+  default_prompt: "Use $motion-studies to turn my editing idea into a short, playable selection and an actionable prompt."

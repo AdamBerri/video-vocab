@@ -1,0 +1,973 @@
+{
+  "method": {
+    "first": {
+      "type": "noul",
+      "instructions": "Does the first proposed demo directly demonstrate the core motion the editor requests? A matching noun alone is insufficient. Reward correspondence in the visible mechanism and the outcome. A different example subject is fine where the action transfers. If a query is unrelated to motion design, reward an empty result."
+    },
+    "any": {
+      "type": "noul",
+      "instructions": "Would an editor find at least one directly applicable and visually appropriate technique among these results for the described motion? Ignore the order. If the request is unrelated to creative motion, an empty list is appropriate."
+    }
+  },
+  "threshold": 0.75,
+  "summary": {
+    "cases": 60,
+    "positive": 60,
+    "top1": 41,
+    "top3": 50,
+    "empty": 0,
+    "missed": [
+      "letters that rotate on the side of a tube",
+      "replay the outline of our title several times as it moves",
+      "make colorful stripes come out of a triangle",
+      "keep the framing but make the picture wider at its center",
+      "can the word crumble into airborne grit",
+      "use a bright disk disappearing behind another as our opening",
+      "the rows of the headline should arrive separately",
+      "a checkmark grows where the user just clicked",
+      "how about a few moving dots getting smaller and becoming an icon",
+      "show a timepiece where grains run out"
+    ]
+  },
+  "rows": [
+    {
+      "query": "change the whole room behind a fixed-size person as we push in",
+      "expected": [
+        "dolly-zoom"
+      ],
+      "found": [
+        "dolly-zoom"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.94,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "make an entrance with a camera racing down a tunnel",
+      "expected": [
+        "fly-through",
+        "warp-speed",
+        "recursive-door"
+      ],
+      "found": [
+        "zoom-cut",
+        "warp-speed",
+        "fly-through"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.49,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "I want the foreground to go soft so I can read the object in the background",
+      "expected": [
+        "rack-focus"
+      ],
+      "found": [
+        "rack-focus",
+        "foreground-wipe",
+        "snow-globe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "letters that rotate on the side of a tube",
+      "expected": [
+        "type-cylinder"
+      ],
+      "found": [
+        "ribbon-knot",
+        "anamorphic",
+        "per-character-animation"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.38,
+      "anyOfThree": 0.62
+    },
+    {
+      "query": "replay the outline of our title several times as it moves",
+      "expected": [
+        "outline-echo"
+      ],
+      "found": [
+        "freeze-poster",
+        "stepped-time",
+        "grouped-motion"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.13,
+      "anyOfThree": 0.65
+    },
+    {
+      "query": "these rectangles should start at slightly different times",
+      "expected": [
+        "stagger",
+        "grouped-motion"
+      ],
+      "found": [
+        "anticipation",
+        "stagger",
+        "grouped-motion"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.08,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "make the signature write itself",
+      "expected": [
+        "write-on"
+      ],
+      "found": [
+        "write-on"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "tease a gleam on the top edge of a dark object",
+      "expected": [
+        "light-sweep"
+      ],
+      "found": [
+        "light-sweep",
+        "spotlight",
+        "foreground-wipe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.7,
+      "anyOfThree": 0.86
+    },
+    {
+      "query": "make colorful stripes come out of a triangle",
+      "expected": [
+        "prism"
+      ],
+      "found": [
+        "soap-film",
+        "glass-ribs",
+        "woven-loop"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.22,
+      "anyOfThree": 0.59
+    },
+    {
+      "query": "keep the framing but make the picture wider at its center",
+      "expected": [
+        "fisheye"
+      ],
+      "found": [
+        "impact-frame",
+        "parallax",
+        "film-advance"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.09,
+      "anyOfThree": 0.36
+    },
+    {
+      "query": "make it seem like I'm riding through stars really quickly",
+      "expected": [
+        "warp-speed"
+      ],
+      "found": [
+        "warp-speed",
+        "shape-relay"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.95,
+      "anyOfThree": 0.97
+    },
+    {
+      "query": "can the word crumble into airborne grit",
+      "expected": [
+        "particle-breakup"
+      ],
+      "found": [],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.06,
+      "anyOfThree": 0.23
+    },
+    {
+      "query": "spin the whole cube inside a second cube",
+      "expected": [
+        "nested-cubes"
+      ],
+      "found": [
+        "nested-cubes"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "I want a circular loading animation that feels like blades spinning",
+      "expected": [
+        "pinwheel",
+        "iris-pull"
+      ],
+      "found": [
+        "pinwheel",
+        "iris-pull",
+        "revolution"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "use a bright disk disappearing behind another as our opening",
+      "expected": [
+        "eclipse"
+      ],
+      "found": [
+        "iris-pull",
+        "ribbon-knot",
+        "bokeh"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.37,
+      "anyOfThree": 0.67
+    },
+    {
+      "query": "make a team photo appear on flipping squares",
+      "expected": [
+        "tile-flip"
+      ],
+      "found": [
+        "tile-flip",
+        "multiplayer",
+        "shutters"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.76,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "the rows of the headline should arrive separately",
+      "expected": [
+        "per-line-reveal"
+      ],
+      "found": [
+        "grid-fan",
+        "code-to-execution",
+        "search-filter"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.48,
+      "anyOfThree": 0.54
+    },
+    {
+      "query": "line up a graphic window with the next shot so I don't notice the transition",
+      "expected": [
+        "graphic-match-cut",
+        "shape-bridge",
+        "zoom-cut"
+      ],
+      "found": [
+        "per-line-reveal",
+        "zoom-cut",
+        "clipping-mask"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.4,
+      "anyOfThree": 0.76
+    },
+    {
+      "query": "combine two streams of messages on screen",
+      "expected": [
+        "message-merge"
+      ],
+      "found": [
+        "message-merge",
+        "woven-noise"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.8,
+      "anyOfThree": 0.82
+    },
+    {
+      "query": "push the camera through a letter in our headline",
+      "expected": [
+        "type-portal"
+      ],
+      "found": [
+        "type-portal",
+        "per-character-animation",
+        "zoom-cut"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.91,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "a checkmark grows where the user just clicked",
+      "expected": [
+        "button-morph",
+        "upload-confirm"
+      ],
+      "found": [
+        "flow-map"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.04,
+      "anyOfThree": 0.12
+    },
+    {
+      "query": "speed up the object at the halfway point and ease down afterward",
+      "expected": [
+        "speed-ramp"
+      ],
+      "found": [
+        "speed-ramp",
+        "elastic",
+        "speed-gauge"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.95,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "make the product tilt as if the viewer is looking down from the corner",
+      "expected": [
+        "perspective-warp"
+      ],
+      "found": [
+        "perspective-warp",
+        "domino-run",
+        "mirror-floor"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.69,
+      "anyOfThree": 0.87
+    },
+    {
+      "query": "have the foreground object leave several copies of itself in the air",
+      "expected": [
+        "motion-trail"
+      ],
+      "found": [
+        "motion-trail",
+        "foreground-wipe",
+        "jump-sequence"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.43,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "how do we make a clean lens reflection slide across a device",
+      "expected": [
+        "phone-turn",
+        "light-sweep"
+      ],
+      "found": [
+        "lens-flare",
+        "phone-turn",
+        "exploded-view"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.6,
+      "anyOfThree": 0.81
+    },
+    {
+      "query": "stretch the artwork into strips at the front of a glass block",
+      "expected": [
+        "glass-ribs"
+      ],
+      "found": [
+        "glass-ribs",
+        "cell-mosaic",
+        "hourglass"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.77,
+      "anyOfThree": 0.8
+    },
+    {
+      "query": "close up of iridescent colors flowing on a round bubble",
+      "expected": [
+        "soap-film"
+      ],
+      "found": [
+        "soap-film",
+        "woven-noise",
+        "radial-color-wipe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "a perfectly polished silver form that wobbles in place",
+      "expected": [
+        "liquid-metal"
+      ],
+      "found": [
+        "liquid-metal",
+        "light-sweep",
+        "mirror-floor"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.55,
+      "anyOfThree": 0.72
+    },
+    {
+      "query": "show the symbol assembling from scattered pieces",
+      "expected": [
+        "tile-logo",
+        "grid-lockup"
+      ],
+      "found": [
+        "tile-logo",
+        "spark-construction",
+        "pixel-scatter"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "have the paint fill a brand icon from bottom to top",
+      "expected": [
+        "outline-fill"
+      ],
+      "found": [
+        "outline-fill",
+        "tile-logo",
+        "dot-to-word"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.32,
+      "anyOfThree": 0.57
+    },
+    {
+      "query": "how about a few moving dots getting smaller and becoming an icon",
+      "expected": [
+        "orbit-lock"
+      ],
+      "found": [
+        "spark-construction",
+        "negative-space",
+        "constellation"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.51,
+      "anyOfThree": 0.64
+    },
+    {
+      "query": "the product should float above an open package",
+      "expected": [
+        "package-lift"
+      ],
+      "found": [
+        "package-lift",
+        "mirror-floor",
+        "laptop-open"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.68,
+      "anyOfThree": 0.73
+    },
+    {
+      "query": "a drink spinning against a plain background",
+      "expected": [
+        "can-spin"
+      ],
+      "found": [
+        "can-spin"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.75,
+      "anyOfThree": 0.76
+    },
+    {
+      "query": "reveal a screen by lifting its lid",
+      "expected": [
+        "laptop-open"
+      ],
+      "found": [
+        "package-lift",
+        "laptop-open",
+        "crane-rise"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.51,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "how do I make the volume control feel like it clicks",
+      "expected": [
+        "dial-turn"
+      ],
+      "found": [
+        "dial-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.82
+    },
+    {
+      "query": "move a single active job across our board into done",
+      "expected": [
+        "kanban-drop"
+      ],
+      "found": [
+        "kanban-drop"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.69,
+      "anyOfThree": 0.77
+    },
+    {
+      "query": "show a user tapping a hotkey to find export",
+      "expected": [
+        "command-palette"
+      ],
+      "found": [
+        "command-palette"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.59,
+      "anyOfThree": 0.68
+    },
+    {
+      "query": "go from an upload progress meter to a success state",
+      "expected": [
+        "upload-confirm"
+      ],
+      "found": [
+        "upload-confirm",
+        "button-morph"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.51,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "get rid of a bunch of emails and end on an empty list",
+      "expected": [
+        "inbox-zero"
+      ],
+      "found": [
+        "inbox-zero"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.78,
+      "anyOfThree": 0.72
+    },
+    {
+      "query": "line up old and new designs with a draggable split down the middle",
+      "expected": [
+        "version-scrub"
+      ],
+      "found": [
+        "version-scrub",
+        "speed-ramp",
+        "flip-clock"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "I want a graphic of activity moving across lots of colored boxes",
+      "expected": [
+        "heatmap"
+      ],
+      "found": [
+        "heatmap",
+        "freeze-poster"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "show different sized streams coming from one data source",
+      "expected": [
+        "flow-map"
+      ],
+      "found": [
+        "flow-map"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.84,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "a racing dial for the performance section",
+      "expected": [
+        "speed-gauge"
+      ],
+      "found": [
+        "speed-gauge",
+        "dial-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.88,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "three bar chart entries racing to get to the top",
+      "expected": [
+        "bar-race"
+      ],
+      "found": [
+        "bar-race",
+        "stacked-bars",
+        "donut-build"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.8,
+      "anyOfThree": 0.86
+    },
+    {
+      "query": "animate a plane's trip on a fixed city background",
+      "expected": [
+        "route-trace"
+      ],
+      "found": [
+        "route-trace",
+        "rack-focus",
+        "isometric-rise"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.85,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "a line graph with a price badge stuck to the last point",
+      "expected": [
+        "line-chase"
+      ],
+      "found": [
+        "line-chase",
+        "odometer",
+        "pendulum-plot"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.58,
+      "anyOfThree": 0.78
+    },
+    {
+      "query": "draw a flower without lifting the line",
+      "expected": [
+        "rosette-trace"
+      ],
+      "found": [
+        "rosette-trace",
+        "per-line-reveal",
+        "outline-fill"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.67,
+      "anyOfThree": 0.74
+    },
+    {
+      "query": "give my UI an ambient background of undulating threads",
+      "expected": [
+        "woven-noise",
+        "silk-wave"
+      ],
+      "found": [
+        "snow-globe",
+        "woven-noise",
+        "message-merge"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.13,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "a camera shutter opening to show a landscape",
+      "expected": [
+        "iris-pull",
+        "logo-shutter"
+      ],
+      "found": [
+        "logo-shutter",
+        "iris-pull",
+        "shutters"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.29,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "camera motion makes a column of panels read as a title",
+      "expected": [
+        "anamorphic"
+      ],
+      "found": [
+        "anamorphic",
+        "glass-ribs",
+        "logo-shutter"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.49,
+      "anyOfThree": 0.62
+    },
+    {
+      "query": "rotate two sets of stripes and get a pattern of larger waves",
+      "expected": [
+        "moire"
+      ],
+      "found": [
+        "moire"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.76,
+      "anyOfThree": 0.87
+    },
+    {
+      "query": "sweep the camera past two gears engaging",
+      "expected": [
+        "gear-mesh"
+      ],
+      "found": [
+        "whip-pan-transition",
+        "foreground-wipe",
+        "gear-mesh"
+      ],
+      "rank": 3,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.72,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "an off center wheel makes a slider travel sideways",
+      "expected": [
+        "crank-slider"
+      ],
+      "found": [
+        "crank-slider",
+        "cam-follower"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.28,
+      "anyOfThree": 0.7
+    },
+    {
+      "query": "lift one weight by lowering another",
+      "expected": [
+        "pulley"
+      ],
+      "found": [
+        "clay-press",
+        "pulley",
+        "scissor-lift"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.02,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "use a group of objects to demonstrate a chain reaction",
+      "expected": [
+        "domino-run",
+        "cradle",
+        "spring-chain"
+      ],
+      "found": [
+        "domino-run"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.96,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "show a timepiece where grains run out",
+      "expected": [
+        "hourglass"
+      ],
+      "found": [
+        "domino-run"
+      ],
+      "rank": 0,
+      "passed": false,
+      "model": "jev-1.14.0",
+      "first": 0.1,
+      "anyOfThree": 0.17
+    },
+    {
+      "query": "drop a sphere into a tank and let it settle on top of the water",
+      "expected": [
+        "buoyancy"
+      ],
+      "found": [
+        "jet-arc",
+        "buoyancy",
+        "ripple"
+      ],
+      "rank": 2,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.08,
+      "anyOfThree": 0.73
+    },
+    {
+      "query": "what if our footage jumps forward like the next picture in a projector",
+      "expected": [
+        "film-advance",
+        "jump-sequence"
+      ],
+      "found": [
+        "jump-sequence",
+        "anticipation",
+        "text-knock-out"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "turn the peak of a jump into a still with a big headline",
+      "expected": [
+        "freeze-poster"
+      ],
+      "found": [
+        "freeze-poster",
+        "number-proof",
+        "per-line-reveal"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "trade a small still product shot for a sudden tight detail",
+      "expected": [
+        "smash-cut",
+        "zoom-in"
+      ],
+      "found": [
+        "zoom-in",
+        "impact-frame",
+        "smash-cut"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.95
+    }
+  ]
+}

@@ -1,0 +1,2971 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-09",
+  "discovery": "Context.dev Web Search supplied publisher pages and relevant passages for editorial review.",
+  "selection": "Retain source-supported original examples that pass all Jev thresholds or have a documented editorial override.",
+  "rubric": {
+    "model": "jev-latest",
+    "questions": {
+      "specificity": {
+        "type": "noul",
+        "instructions": "Does the vocabulary entry describe a distinct visible, audible, editorial or narrative choice that adds precision when directing an animation, software demo, product video, or social ad? Common names for distinct choices count. Bare business terminology, vague style labels and generic production nouns do not count."
+      },
+      "executable": {
+        "type": "noul",
+        "instructions": "Does the sample prompt tell an editor or animator what to show, change, hold, synchronize, or order in the video, with enough concrete information to act on it? Treat example claims as fictional directions. Do not judge performance or source provenance."
+      },
+      "fidelity": {
+        "type": "noul",
+        "instructions": "Does the sample prompt actually illustrate the stated definition of the vocabulary entry? Read the definition and prompt literally. Judge their correspondence, not whether the term has been independently verified."
+      }
+    },
+    "thresholds": {
+      "specificity": 0.64,
+      "executable": 0.75,
+      "fidelity": 0.73
+    }
+  },
+  "terms": [
+    {
+      "section": "Hooks and ad structure",
+      "term": "Visual hook",
+      "definition": "An opening action or image that communicates why to keep watching at a glance.",
+      "prompt_example": "Open on the pile of tangled cables spilling out of the drawer, then cut to the organizer in use.",
+      "source": {
+        "publisher_page": "TikTok Ads Best Practices and Ad Examples - Demand Curve",
+        "url": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.91,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Question hook",
+      "definition": "An opening question that frames the specific problem the following shots answer.",
+      "prompt_example": "Put “Why is this export blurry?” over the flawed result, then resolve it with a settings demo.",
+      "source": {
+        "publisher_page": "TikTok Hooks: 16 Real Openers From Brand Ad Shoots | NYDM",
+        "url": "https://notyourdadsmedia.com/blog/tiktok-hooks",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.77,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Surprise hook",
+      "definition": "An opening beat built around an unexpected image, action, or result.",
+      "prompt_example": "Start with the packed carry-on snapping shut over an absurdly tall stack of clothes, then show the packing sequence.",
+      "source": {
+        "publisher_page": "TikTok Creative Codes: 6 Principles for Creating Effective Ads",
+        "url": "https://ads.tiktok.com/business/en/creative-codes",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.76,
+          "fidelity": 0.9
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Hook–body–close",
+      "definition": "An ad structure that opens with a reason to watch, demonstrates the message, then tells viewers what to do.",
+      "prompt_example": "Open on a cluttered dashboard, show the one-click cleanup, then hold the trial CTA for the final two seconds.",
+      "source": {
+        "publisher_page": "TikTok Creative Codes: 6 Principles for Creating Effective Ads",
+        "url": "https://ads.tiktok.com/business/en/creative-codes",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.93,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Early branding",
+      "definition": "Brand identification placed near the start inside the scene or message.",
+      "prompt_example": "Show the brand name on the bottle in the first product shot and carry it into the end card.",
+      "source": {
+        "publisher_page": "About the ABCDs of effective video ads",
+        "url": "https://support.google.com/google-ads/answer/14783551?hl=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.87,
+          "fidelity": 0.77
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Verbal CTA",
+      "definition": "A spoken instruction paired with the requested viewer action.",
+      "prompt_example": "Have the narrator say “See the template” as the same instruction appears on the end card.",
+      "source": {
+        "publisher_page": "About the ABCDs of effective video ads",
+        "url": "https://support.google.com/google-ads/answer/14783551?hl=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.87,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Offer-first opening",
+      "definition": "An opening that identifies the offer before the rest of the story unfolds.",
+      "prompt_example": "Start with the approved trial offer over the product in use, then demonstrate what the trial includes.",
+      "source": {
+        "publisher_page": "Creative guidance on YouTube - Google Ads Help",
+        "url": "https://support.google.com/google-ads/answer/18061165?hl=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.75,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Text overlay",
+      "definition": "Copy composited over footage to add information or steer attention.",
+      "prompt_example": "Place “Fits a 15-inch laptop” beside the bag as the laptop slides inside.",
+      "source": {
+        "publisher_page": "Creative Best Practices for TikTok Ads | TikTok For Business Blog",
+        "url": "https://ads.tiktok.com/business/en/blog/creative-best-practices-top-performing-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.93,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Sticker overlay",
+      "definition": "A badge or graphic accent layered over footage to call out a moment.",
+      "prompt_example": "Pop a “Step 2” sticker next to the latch as the demonstrator clicks it shut.",
+      "source": {
+        "publisher_page": "Creative best practices for performance ads",
+        "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.94,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Creative safe zone",
+      "definition": "The region where critical content stays clear of platform interface overlays.",
+      "prompt_example": "Check the destination’s vertical preview and move the logo, price, and captions clear of the interface.",
+      "source": {
+        "publisher_page": "Creative best practices for performance ads",
+        "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.82,
+          "executable": 0.82,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Bumper ad",
+      "definition": "A short YouTube ad format built to deliver one idea in six seconds or less.",
+      "prompt_example": "Open on the sprayer applying one pass from 0–3 s, show the approved benefit at 3–5 s, and hold the brand from 5–6 s.",
+      "source": {
+        "publisher_page": "Create and edit bumper ads - Google Ads Editor Help",
+        "url": "https://support.google.com/google-ads/editor/answer/7234630?hl=en",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.91,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Sound-led hook",
+      "definition": "An opening where a recognizable sound establishes the moment immediately.",
+      "prompt_example": "Open on the sharp click of the magnetic mount locking, then show the phone holding steady.",
+      "source": {
+        "publisher_page": "TikTok Ads Best Practices and Ad Examples - Demand Curve",
+        "url": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.91,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Cut to the beat",
+      "definition": "An edit that times visible changes to prominent accents in the music.",
+      "prompt_example": "Change the product color on each of the next four kick hits and let the last color hold.",
+      "source": {
+        "publisher_page": "Use beat detection in Premiere on iPhone",
+        "url": "https://helpx.adobe.com/premiere/mobile/audio-editing/use-beat-detection-for-music-synced-edits.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.9,
+          "fidelity": 0.83
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Creator-style ad",
+      "definition": "A paid video presented through handheld, direct-to-camera, or otherwise creator-native storytelling.",
+      "prompt_example": "Record the first two seconds handheld at arm’s length in a real kitchen. At the first mention of the latch, cut to a handheld close-up of it closing.",
+      "source": {
+        "publisher_page": "Creative best practices for performance ads",
+        "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.81,
+          "executable": 0.86,
+          "fidelity": 0.72
+        }
+      },
+      "included": true,
+      "editorial_reason": "The example demonstrates the cited DIY aesthetic with handheld framing and an in-session close-up."
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Integrated branding",
+      "definition": "Brand cues placed within the story through the product, package, or spoken name.",
+      "prompt_example": "Hold the logo on the mailer for 12 frames as the creator opens it. Sync the spoken brand name with the product lifting out.",
+      "source": {
+        "publisher_page": "About the ABCDs of effective video ads",
+        "url": "https://support.google.com/google-ads/answer/14783551?hl=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.78,
+          "executable": 0.97,
+          "fidelity": 0.84
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Product-in-use shot",
+      "definition": "A shot where the product is visibly performing the task the ad describes.",
+      "prompt_example": "Show the clip gripping the moving cable in one uninterrupted close shot.",
+      "source": {
+        "publisher_page": "About the ABCDs of effective video ads",
+        "url": "https://support.google.com/google-ads/answer/14783551?hl=en",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.89,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Ad close",
+      "definition": "The final beat that resolves the product message and gives the next step.",
+      "prompt_example": "Return to the finished desk, show the kit name, and put “See what’s included” beside the product.",
+      "source": {
+        "publisher_page": "TikTok Creative Codes: 6 Principles for Creating Effective Ads",
+        "url": "https://ads.tiktok.com/business/en/creative-codes",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.85,
+          "fidelity": 0.76
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "End card",
+      "definition": "A designed final composition for the brand, message, and requested action.",
+      "prompt_example": "Hold the packshot, brand name, and “View colors” on a clean background for the final two seconds.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.91,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Testimonial",
+      "definition": "A first-person account of an actual use or experience.",
+      "prompt_example": "Lead with the customer’s approved quote about finding files, then show their real search workflow.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.79,
+          "executable": 0.81,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Before-and-after",
+      "definition": "A comparison of a starting condition and its resulting state.",
+      "prompt_example": "Frame the same countertop from the same height before and after the cleanup.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.78,
+          "fidelity": 0.97
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Unboxing",
+      "definition": "A sequence that follows opening the package and discovering its contents.",
+      "prompt_example": "Start on the sealed box and cut through the pull tab, insert lift, and first full view of the kit.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.82,
+          "executable": 0.75,
+          "fidelity": 0.83
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "In-context use",
+      "definition": "A demonstration staged in the setting where the audience will actually use the product.",
+      "prompt_example": "Show the travel mug fitting the cup holder and opening one-handed while the car is parked.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.82,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "How-to ad",
+      "definition": "A short instructional ad where the product helps complete a visible task.",
+      "prompt_example": "Show how to hang the hook in three numbered steps, with the final shot showing it holding a bag.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.9,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Comparison ad",
+      "definition": "A creative that presents alternatives under the same relevant conditions.",
+      "prompt_example": "Use a synced split screen showing how long each workflow takes on the same example export.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.84,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Problem–solution",
+      "definition": "A sequence that shows the friction, introduces the change, then demonstrates the outcome.",
+      "prompt_example": "Show the failed manual sort, the product’s single sorting action, and the ordered list in three consecutive shots.",
+      "source": {
+        "publisher_page": "10 TikTok Product Video Ideas Ecommerce Brands Can Test",
+        "url": "https://www.nexscope.ai/blog/tiktok-product-video-ideas-ecommerce-brands-can-test",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.9,
+          "fidelity": 0.78
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Product demo",
+      "definition": "An explanation built around seeing the product perform rather than hearing a feature list.",
+      "prompt_example": "Show a bottle go in cold, display the temperature reading, then repeat with the insulated sleeve.",
+      "source": {
+        "publisher_page": "Types of Product Videos That Sell and Boost Conversions",
+        "url": "https://fractosolutions.com/blog/types-of-product-videos-that-sell/",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.79,
+          "executable": 0.81,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Product close-up",
+      "definition": "A tight view that lets the audience inspect a feature or material.",
+      "prompt_example": "Fill the frame with the clasp as it snaps shut and hold long enough to see the seam.",
+      "source": {
+        "publisher_page": "\"Product Photography & Video for Ecommerce Growth ...",
+        "url": "https://resources.rework.com/libraries/ecommerce-growth/product-photography-video",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.94,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "360° product view",
+      "definition": "A full rotation that shows a product from all sides.",
+      "prompt_example": "Turn the sneaker once at constant speed, keeping the camera and lighting fixed.",
+      "source": {
+        "publisher_page": "Types of Product Videos That Sell and Boost Conversions",
+        "url": "https://fractosolutions.com/blog/types-of-product-videos-that-sell/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.82,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Lifestyle product video",
+      "definition": "A product story framed around a recognizable setting or routine.",
+      "prompt_example": "Open on the creator pulling the bag from under a train seat, then cut to them removing a laptop from the side pocket at their office desk.",
+      "source": {
+        "publisher_page": "Types of Product Videos That Sell and Boost Conversions",
+        "url": "https://fractosolutions.com/blog/types-of-product-videos-that-sell/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.87,
+          "fidelity": 0.9
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Split-screen proof",
+      "definition": "Concurrent views that make an aligned comparison or demonstration easier to verify.",
+      "prompt_example": "Line up the hands in both halves and start both timers on the same frame.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.87,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Social proof overlay",
+      "definition": "An approved real review or result shown as a graphic over the relevant footage.",
+      "prompt_example": "At the saved-result shot, display the approved customer quote and approved attribution above the interface for two seconds.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.92,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Talking-head demo",
+      "definition": "A presenter explains the use case to camera while the edit cuts to product evidence.",
+      "prompt_example": "Give the presenter one sentence, then cut to both hands assembling the stand while their audio continues.",
+      "source": {
+        "publisher_page": "10 TikTok Product Video Ideas Ecommerce Brands Can Test",
+        "url": "https://www.nexscope.ai/blog/tiktok-product-video-ideas-ecommerce-brands-can-test",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.92,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Screen-recording proof",
+      "definition": "A captured workflow used as the evidence for a software claim.",
+      "prompt_example": "Record the same record from import through validation in one take and leave the status label legible.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.72,
+          "executable": 0.75,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Product reveal",
+      "definition": "A sequence that withholds the full product until a deliberate disclosure beat.",
+      "prompt_example": "Start tight on the edge of the package and pull back on the music accent to reveal the complete kit.",
+      "source": {
+        "publisher_page": "7 Different Styles of UGC Ads (+ Examples & When to Use Each)",
+        "url": "https://promer.ai/blog/different-styles-of-ugc-ads",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.89,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Product walkthrough",
+      "definition": "A sequenced tour through a specific user task in the interface.",
+      "prompt_example": "Open sample record #36, select Export, choose CSV, then hold on the saved file appearing in the download list for two seconds.",
+      "source": {
+        "publisher_page": "SaaS Product Demo Videos: 7 Great Examples and How to Make Yours",
+        "url": "https://www.moonb.io/blog/saas-product-demo-video",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.76,
+          "executable": 0.93,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Cursor-follow zoom",
+      "definition": "A crop or camera move that follows the pointer to make a UI action legible.",
+      "prompt_example": "Ease into the cursor’s destination as it moves to Export and hold the framing until the menu opens.",
+      "source": {
+        "publisher_page": "How to Make a SaaS Demo Video That Actually Converts (Without Hiring an ...",
+        "url": "https://cursorclip.com/blog/how-to-make-a-saas-demo-video/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.88,
+          "fidelity": 0.85
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Click highlight",
+      "definition": "A timed visual marker that identifies the exact control being clicked.",
+      "prompt_example": "Show a short ring centered on Apply at mouse-down and clear it before the result state.",
+      "source": {
+        "publisher_page": "Add Cursor Effects | Camtasia Editor Tutorial",
+        "url": "https://www.techsmith.com/learn/tutorials/camtasia/cursor-effects/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.92,
+          "fidelity": 0.81
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Result-first demo",
+      "definition": "A structure that previews the finished result before explaining how it was made.",
+      "prompt_example": "Open on the completed dashboard, then rewind editorially to the first import step.",
+      "source": {
+        "publisher_page": "How to Make a SaaS Demo Video That Actually Converts (Without Hiring an ...",
+        "url": "https://cursorclip.com/blog/how-to-make-a-saas-demo-video/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.91,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Feature callout",
+      "definition": "A label anchored near the exact control or area it explains.",
+      "prompt_example": "Attach “Schedule” to the menu item with a short leader line and remove it on selection.",
+      "source": {
+        "publisher_page": "Add Arrows, Shapes, & Callouts | Camtasia Editor Tutorial",
+        "url": "https://www.techsmith.com/learn/tutorials/camtasia/annotations/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.87,
+          "fidelity": 0.79
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Punch-in",
+      "definition": "A quick editorial move to a tighter crop for a detail or reaction.",
+      "prompt_example": "Cut directly from the full interface to a 150% crop centered on the newly populated total, then hold this crop for 12 frames.",
+      "source": {
+        "publisher_page": "Punch-In (Digital Zoom) in Editing: What It Is - SkilledCut",
+        "url": "https://skilledcut.com/glossary/punch-in/",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.97,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Container transform",
+      "definition": "A visible element expands or reshapes into the next surface while continuity is preserved.",
+      "prompt_example": "Expand the selected invoice row outward into the detail panel, keeping its title aligned through the move.",
+      "source": {
+        "publisher_page": "Building Beautiful Transitions with Material Motion for Android",
+        "url": "https://m3.material.io/blog/android-material-motion",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.88,
+          "fidelity": 0.86
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Shared-axis transition",
+      "definition": "Two views move along a consistent axis to communicate their relationship.",
+      "prompt_example": "Push the old setup step left and bring the next step in from the right on the same horizontal axis.",
+      "source": {
+        "publisher_page": "Building Beautiful Transitions with Material Motion for Android",
+        "url": "https://m3.material.io/blog/android-material-motion",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.91,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Fade-through",
+      "definition": "The outgoing view disappears before the incoming view fades in through the shared background.",
+      "prompt_example": "Fade the reports tab to the base background, then fade in Settings in place.",
+      "source": {
+        "publisher_page": "Building Beautiful Transitions with Material Motion for Android",
+        "url": "https://m3.material.io/blog/android-material-motion",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.92,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Directional continuity",
+      "definition": "Related elements move consistently through a primary axis during a transition.",
+      "prompt_example": "Move the chart, heading, and toolbar together along the same horizontal axis during the tab change.",
+      "source": {
+        "publisher_page": "Transitions – Material Design 3",
+        "url": "https://m3.material.io/styles/motion/transitions/applying-transitions",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.87,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Grouped motion",
+      "definition": "Related interface elements move together to read as a single unit.",
+      "prompt_example": "Slide the thumbnail, title, and metadata together as the card reorders.",
+      "source": {
+        "publisher_page": "Transitions – Material Design 3",
+        "url": "https://m3.material.io/styles/motion/transitions/applying-transitions",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.85,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Scale transition",
+      "definition": "A view grows or shrinks during a state change, sometimes combined with a fade.",
+      "prompt_example": "Scale the confirmation panel from 96% to its final size while the background stays fixed.",
+      "source": {
+        "publisher_page": "Transitions – Material Design 3",
+        "url": "https://m3.material.io/styles/motion/transitions",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.84,
+          "fidelity": 0.8
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "UI state change",
+      "definition": "Visible before-and-after states demonstrate the result of an interface action.",
+      "prompt_example": "Hold on “Queued,” click once, and keep “Sent” visible long enough to read.",
+      "source": {
+        "publisher_page": "How to Make a SaaS Demo Video That Actually Converts (Without Hiring an ...",
+        "url": "https://cursorclip.com/blog/how-to-make-a-saas-demo-video/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.92,
+          "fidelity": 0.9
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Shared element",
+      "definition": "A recognizable object persists visually while its surrounding screen changes.",
+      "prompt_example": "Carry the same profile photo from the list row to the detail header while the surrounding UI transitions.",
+      "source": {
+        "publisher_page": "Building Beautiful Transitions with Material Motion for Android",
+        "url": "https://m3.material.io/blog/android-material-motion",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.87,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Screen capture",
+      "definition": "A recording of the real interface and actions shown in the demo.",
+      "prompt_example": "At native resolution, record from the click on Export through the download notification. Keep the cursor, Export button, and notification visible.",
+      "source": {
+        "publisher_page": "SaaS Product Demo Videos: 7 Great Examples and How to Make Yours",
+        "url": "https://www.moonb.io/blog/saas-product-demo-video",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.82,
+          "executable": 0.94,
+          "fidelity": 0.75
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Kinetic typography",
+      "definition": "Text whose motion conveys the rhythm, hierarchy, or meaning of the message.",
+      "prompt_example": "Land “faster” on the drum hit, compress its tracking during the impact, and let the rest of the sentence settle.",
+      "source": {
+        "publisher_page": "Tutorial: Kinetic Typography in After Effects | Part 1",
+        "url": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-1",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.9,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Per-character animation",
+      "definition": "Individual glyphs receive different timing or transforms within one text layer.",
+      "prompt_example": "Raise the brand letters by 16 px in sequence at two-frame offsets, then settle them on the same baseline.",
+      "source": {
+        "publisher_page": "Animating text in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.93,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Text animator",
+      "definition": "A tool for applying transforms to selected characters, words, or lines within one text layer.",
+      "prompt_example": "Apply an opacity animator across the subtitle one word at a time and keep the line breaks fixed.",
+      "source": {
+        "publisher_page": "Creating and editing text layers in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.75,
+          "executable": 0.79,
+          "fidelity": 0.82
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Range selector",
+      "definition": "A control that limits a text effect to a moving or fixed subset of the text.",
+      "prompt_example": "Animate the range start to move the highlight through the line in reading order.",
+      "source": {
+        "publisher_page": "Animating text in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.78,
+          "fidelity": 0.84
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Tracking animation",
+      "definition": "A change in spacing across a run of letters over time.",
+      "prompt_example": "Bring the headline from wide tracking to its normal spacing over twelve frames as the title lands.",
+      "source": {
+        "publisher_page": "How to Animate a Logo: A Practical 6-Step Guide",
+        "url": "https://www.renderforest.com/blog/how-to-animate-logo",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.9,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Text on a path",
+      "definition": "Text follows the geometry of a line or curve rather than a straight baseline.",
+      "prompt_example": "Send the label around the rim of the bottle cap, keeping the glyphs upright where they enter.",
+      "source": {
+        "publisher_page": "Creating and editing text layers in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/add-text/create-and-edit-text-layers/creating-editing-text-layers.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.75,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Per-line reveal",
+      "definition": "Whole lines enter sequentially as units.",
+      "prompt_example": "Reveal the headline, then the evidence line 220 ms later, keeping both left-aligned.",
+      "source": {
+        "publisher_page": "Animating text in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.93,
+          "fidelity": 0.83
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Type hierarchy",
+      "definition": "Differences in size, weight, position, or timing establish reading order.",
+      "prompt_example": "Hold the benefit at the largest size and bring in the smaller product name after the viewer can read it.",
+      "source": {
+        "publisher_page": "10 Tiny Typography Decisions That Make Motion Graphics Feel Designed",
+        "url": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.77,
+          "executable": 0.82,
+          "fidelity": 0.78
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Optical alignment",
+      "definition": "Visual edges or centers are aligned by how the shapes appear.",
+      "prompt_example": "Shift the round icon slightly until its edge reads flush with the headline, then animate the aligned objects together.",
+      "source": null,
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.84,
+          "fidelity": 0.91
+        }
+      },
+      "included": false,
+      "exclusion_reason": "Source wording could not be confirmed in the material reviewed."
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Intentional line break",
+      "definition": "A line break preserves a meaningful phrase and supports reading rhythm.",
+      "prompt_example": "Keep “in one click” together on the second line and reveal that line as a unit.",
+      "source": {
+        "publisher_page": "10 Tiny Typography Decisions That Make Motion Graphics Feel Designed",
+        "url": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.81,
+          "executable": 0.81,
+          "fidelity": 0.84
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Comment reply overlay",
+      "definition": "A viewer comment appears on screen as the setup for the creator’s reply.",
+      "prompt_example": "Open on the approved sizing question as a comment graphic, then cut to the tape measure demonstration.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.9,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Logo reveal",
+      "definition": "A visible sequence assembles or uncovers a logo and resolves to the final mark.",
+      "prompt_example": "Draw the icon stroke, reveal the wordmark behind it, then hold the supplied final logo exactly.",
+      "source": {
+        "publisher_page": "How to Animate a Logo: A Practical 6-Step Guide",
+        "url": "https://www.renderforest.com/blog/how-to-animate-logo",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.76,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Animated wordmark",
+      "definition": "The brand’s lettering itself moves, assembles, or changes during a brand beat.",
+      "prompt_example": "From opposite sides, animate the two existing wordmark segments toward their approved positions over 14 frames, then hold the exact supplied wordmark.",
+      "source": {
+        "publisher_page": "How to Animate a Logo: A Practical 6-Step Guide",
+        "url": "https://www.renderforest.com/blog/how-to-animate-logo",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.67,
+          "fidelity": 0.92
+        }
+      },
+      "included": true,
+      "editorial_reason": "The example identifies the source elements, endpoints, duration, and approved final state."
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Logo lockup",
+      "definition": "The fixed final arrangement of a brand symbol and accompanying type.",
+      "prompt_example": "Resolve the animation to the approved icon-left lockup and hold it without further motion.",
+      "source": {
+        "publisher_page": "10 Tiny Typography Decisions That Make Motion Graphics Feel Designed",
+        "url": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.83,
+          "fidelity": 0.85
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Text knock-out",
+      "definition": "A graphic treatment where footage is visible through letter-shaped openings.",
+      "prompt_example": "Run the fabric footage inside the headline using its glyphs as a matte and leave the rest of the frame opaque.",
+      "source": {
+        "publisher_page": "Track Mattes and Traveling Mattes | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.91,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Anticipation",
+      "definition": "A preparatory movement makes the action that follows easier to read.",
+      "prompt_example": "Pull the package tab backward by a few pixels before the tear accelerates forward.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.85,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Squash and stretch",
+      "definition": "A shape compresses and elongates to communicate force or flexibility while roughly preserving apparent volume.",
+      "prompt_example": "Flatten the droplet on contact and stretch it upward during the rebound, keeping it about the same size overall.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.95,
+          "executable": 0.92,
+          "fidelity": 0.98
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Follow-through",
+      "definition": "A trailing part keeps moving after the primary mass stops.",
+      "prompt_example": "Stop the shopping bag on the table and let its handles swing to rest afterward.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.77,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Overlapping action",
+      "definition": "Connected parts start or finish related motions at different times.",
+      "prompt_example": "Lift the lid first and let the ribbon lag before it follows the direction of the lid.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.93,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Secondary action",
+      "definition": "A supporting action reinforces the main action without taking attention from it.",
+      "prompt_example": "Have the mascot tap its foot once while it points at the featured control.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.85,
+          "fidelity": 0.86
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Arc of motion",
+      "definition": "A curved trajectory that gives a move an organic or rotational path.",
+      "prompt_example": "Move the floating bottle from bottom left through an apex at upper center and down to bottom right over 18 frames.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.87,
+          "executable": 0.8,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Pose-to-pose animation",
+      "definition": "Key poses define the communication beats before the movement between them is built.",
+      "prompt_example": "Lock the mascot’s point, glance, and finish poses before filling in the transitions.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.78,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Straight-ahead animation",
+      "definition": "Motion is animated frame by frame from the start toward the end.",
+      "prompt_example": "Draw each consecutive ink frame in sequence, expanding the perimeter a few pixels on each new frame until the stain reaches the mask edge.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.79,
+          "executable": 0.67,
+          "fidelity": 0.84
+        }
+      },
+      "included": true,
+      "editorial_reason": "Sequentially drawing the ink’s perimeter frame by frame is the workflow the entry defines."
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Exaggeration",
+      "definition": "A deliberate push in timing or pose makes a meaningful action read clearly.",
+      "prompt_example": "Widen the mascot’s recoil and hold the strongest pose for three frames after the price reveal.",
+      "source": {
+        "publisher_page": "Understanding the 12 principles of animation",
+        "url": "https://www.adobe.com/creativecloud/animation/discover/principles-of-animation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.95,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Speed graph",
+      "definition": "A view of how fast an animated property changes over time.",
+      "prompt_example": "Shape the speed graph so the tile moves fastest through the center and slows gently before alignment.",
+      "source": {
+        "publisher_page": "Apply and control speed changes in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.8,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Temporal interpolation",
+      "definition": "The rate of property change between keyframes.",
+      "prompt_example": "Keep the text’s endpoints fixed and adjust temporal interpolation for a fast launch and a gradual arrival.",
+      "source": {
+        "publisher_page": "Apply and control speed changes in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.85,
+          "executable": 0.77,
+          "fidelity": 0.79
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Spatial interpolation",
+      "definition": "The shape of a property’s path between spatial keyframes.",
+      "prompt_example": "Set a shallow curve between the badge’s start and end position so it travels above the price. Keep the same two endpoints and duration.",
+      "source": {
+        "publisher_page": "Assorted animation tools in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.85,
+          "fidelity": 0.86
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Linear interpolation",
+      "definition": "An even rate of change between keyframes when the interval uses linear timing.",
+      "prompt_example": "Rotate the bottle at a constant rate for one full turn over two seconds.",
+      "source": {
+        "publisher_page": "Apply and control speed changes in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.79,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Hold keyframe",
+      "definition": "A keyframe that keeps its value until the next change instead of interpolating.",
+      "prompt_example": "Keep each color chip still for six frames, then switch directly to the next color.",
+      "source": {
+        "publisher_page": "Keyframe interpolation in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.94,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Anchor point",
+      "definition": "The pivot around which a layer rotates or scales.",
+      "prompt_example": "Move the flap’s anchor to the fold before rotating it open.",
+      "source": {
+        "publisher_page": "Assorted animation tools in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.83,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Auto-orient to path",
+      "definition": "Rotation follows the direction of movement along a path.",
+      "prompt_example": "Make the paper plane’s nose point along the curved flight path throughout the sequence.",
+      "source": {
+        "publisher_page": "Animate an object to follow along a path",
+        "url": "https://helpx.adobe.com/ph_fil/after-effects/how-to/animate-along-path.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.84,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Stagger",
+      "definition": "Repeated elements receive the same action at intentionally different start times.",
+      "prompt_example": "Bring in the three benefit cards 80 ms apart while each uses the same rise and fade.",
+      "source": {
+        "publisher_page": "Tutorial: Kinetic Typography in After Effects | Part 3",
+        "url": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-3",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.93,
+          "fidelity": 0.97
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Time remapping",
+      "definition": "A mapping from output time to source time that changes the pace inside a clip.",
+      "prompt_example": "Hold the turning product for a moment at front view and then accelerate into the side view.",
+      "source": {
+        "publisher_page": "Time-stretching and time-remapping | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.84,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Time stretch",
+      "definition": "A uniform change to a layer’s playback duration.",
+      "prompt_example": "Fit the four-second turn into a two-second window by playing the complete move at double speed.",
+      "source": {
+        "publisher_page": "Time-stretching and time-remapping | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.92,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Speed ramp",
+      "definition": "A progressive change in playback speed within a moving shot.",
+      "prompt_example": "Slow into the spray when it peaks, then ramp back up as the bottle exits frame.",
+      "source": {
+        "publisher_page": "Time-stretching and time-remapping | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.9,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Frame blending",
+      "definition": "Blends neighboring frames or synthesizes intermediate frames to smooth motion in retimed footage.",
+      "prompt_example": "Play the bottle turn at 50% speed and enable frame blending across just the slowed segment. Inspect the resulting label for ghosting.",
+      "source": {
+        "publisher_page": "Time-stretching and time-remapping | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.89,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Trim Paths",
+      "definition": "Moves the visible start and end along a vector path to animate its length.",
+      "prompt_example": "Animate the closed logo outline’s Trim Paths End from 0% to 100% clockwise over 18 frames with Start at 0%.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.94,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Repeater",
+      "definition": "Creates copies of a vector shape using an incremental transform for each copy.",
+      "prompt_example": "Repeat the badge outline six times, spacing each copy 18 px from the previous one.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.74,
+          "executable": 0.75,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Offset Paths",
+      "definition": "Shifts a vector outline inward or outward relative to the original path.",
+      "prompt_example": "Animate the rounded price badge’s path offset from 0 to +8 px without changing the size of the price text.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.91,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Round Corners",
+      "definition": "Renders sharper vector corners as rounded joins using a controllable radius.",
+      "prompt_example": "Animate the product card’s corner radius from 0 to 18 px over the same 12 frames as its expansion.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.92,
+          "fidelity": 0.8
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Merge Paths",
+      "definition": "Combines or subtracts vector outlines to form one result.",
+      "prompt_example": "Subtract a 12 px circle from each side of the rectangular coupon to cut matching semicircular notches.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.62,
+          "executable": 0.37,
+          "fidelity": 0.76
+        }
+      },
+      "included": true,
+      "editorial_reason": "The coupon brief identifies the two operands, subtraction, and the size and location of both notches."
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Wiggle Paths",
+      "definition": "Adds varying irregularity to a vector outline.",
+      "prompt_example": "Apply a restrained wobble to the illustrated burst while keeping the product label still.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.85,
+          "executable": 0.77,
+          "fidelity": 0.83
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Pucker and Bloat",
+      "definition": "Pushes curve segments and vertices in opposite directions to reshape a vector outline.",
+      "prompt_example": "Animate the circular vector’s Pucker and Bloat amount from 0 to a visible bloat over four frames, then return it to 0 over six.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.89,
+          "fidelity": 0.75
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Zig Zag",
+      "definition": "Turns a path into repeated waves or pointed bends.",
+      "prompt_example": "Increase the underline’s Zig Zag size from 0 to 4 px with six pointed bends under the title over 10 frames.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.88,
+          "fidelity": 0.9
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Twist",
+      "definition": "Rotates parts of a vector path relative to its center to create a twisted outline.",
+      "prompt_example": "Twist the outgoing circular accent clockwise by 25 degrees over eight frames, with the center twisting more strongly than the edge.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.86,
+          "fidelity": 0.79
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Motion path",
+      "definition": "The visible trajectory an animated layer follows through space.",
+      "prompt_example": "Guide the paper coupon through a shallow S-curve before it docks in the CTA area.",
+      "source": {
+        "publisher_page": "Assorted animation tools in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.78,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Alpha matte",
+      "definition": "Uses another layer’s transparency to control where a layer appears.",
+      "prompt_example": "Use the icon’s moving alpha as a matte for the texture so it is visible inside the icon silhouette and transparent everywhere outside.",
+      "source": {
+        "publisher_page": "Track Mattes and Traveling Mattes | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.89,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Luma matte",
+      "definition": "Uses another layer’s brightness to control transparency.",
+      "prompt_example": "Reveal the product where the matte is bright and keep the darkest areas transparent.",
+      "source": {
+        "publisher_page": "Track Mattes and Traveling Mattes | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.81,
+          "executable": 0.79,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Inverted matte",
+      "definition": "Reverses which parts a matte reveals or hides.",
+      "prompt_example": "Use the circle’s inverted alpha to reveal the color layer everywhere outside the circle and show the footage through the circular opening.",
+      "source": {
+        "publisher_page": "Track Mattes and Traveling Mattes | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.9,
+          "fidelity": 0.85
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Traveling matte",
+      "definition": "A matte moves or changes relative to the image it reveals.",
+      "prompt_example": "Slide the rectangular matte across the frame while the footage underneath stays still.",
+      "source": {
+        "publisher_page": "Track Mattes and Traveling Mattes | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.87,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Write-on",
+      "definition": "An animated stroke creates the appearance of drawing or writing in real time.",
+      "prompt_example": "Write the check mark across the receipt in one accelerating pen stroke.",
+      "source": {
+        "publisher_page": "Paint and path operations, Shape attributes for shape layers | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.76,
+          "fidelity": 0.86
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Light sweep",
+      "definition": "A moving band of light simulates a traveling specular highlight.",
+      "prompt_example": "Sweep a narrow highlight across the rim of the rendered bottle, then let it exit completely.",
+      "source": {
+        "publisher_page": "Generate effects in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.91,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Gradient ramp",
+      "definition": "A color transition along a straight or radial path used to shade or stage a graphic.",
+      "prompt_example": "Animate the gradient center upward behind the hero product while the packshot stays fixed.",
+      "source": {
+        "publisher_page": "Generate effects in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.86,
+          "fidelity": 0.74
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "3D camera tracking",
+      "definition": "Reconstructs the filmed camera’s movement so virtual elements can stay in the scene.",
+      "prompt_example": "Solve the live camera move and attach a stationary label to the tracked wall plane. Hold the label in world space for the whole shot.",
+      "source": {
+        "publisher_page": "Tracking 3D Camera Movement in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/3d-camera-tracker-effect/tracking-3d-camera-movement.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.7,
+          "executable": 0.88,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Ground plane",
+      "definition": "A reference plane for placing virtual graphics consistently on a real surface.",
+      "prompt_example": "Set the tracked plane to the countertop and rest the floating product label’s base on it.",
+      "source": {
+        "publisher_page": "Tracking 3D Camera Movement in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/3d-camera-tracker-effect/tracking-3d-camera-movement.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.78,
+          "executable": 0.85,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Echo effect",
+      "definition": "Composites frames from different moments to produce visible trails or repeats.",
+      "prompt_example": "Leave three fading copies behind the fast-moving shoe silhouette, each offset by two frames.",
+      "source": {
+        "publisher_page": "Using time effects in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.95,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Posterize Time",
+      "definition": "Samples movement at a lower frame rate so it appears stepped.",
+      "prompt_example": "Run the mascot’s gesture at 12 sampled frames per second while keeping the final text hold steady.",
+      "source": {
+        "publisher_page": "Using time effects in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.87,
+          "fidelity": 0.78
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Time displacement",
+      "definition": "Uses a map to show different source times in different parts of the image.",
+      "prompt_example": "Map bright areas to later source frames and dark areas to earlier frames, so the left and right sides of the moving background display different source times.",
+      "source": {
+        "publisher_page": "Using time effects in After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.82,
+          "executable": 0.86,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Green-screen teardown",
+      "definition": "A presenter is keyed over the screenshots or examples they explain.",
+      "prompt_example": "Place the presenter in the lower left over the product listing and let them point to the material spec before cutting to the physical sample.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.89,
+          "fidelity": 0.79
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Price anchor",
+      "definition": "An earlier reference price makes the later price reveal interpretable.",
+      "prompt_example": "Show a substantiated alternative price first, clear it, then introduce the approved product price next to the same comparison criteria.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.58,
+          "executable": 0.75,
+          "fidelity": 0.91
+        }
+      },
+      "included": false
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Objection handling",
+      "definition": "A creative beat raises a specific practical concern and answers it with evidence.",
+      "prompt_example": "Show “Will it fit a deep drawer?” in the opening and answer it with a ruler and the closed drawer in one shot.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.78,
+          "executable": 0.91,
+          "fidelity": 0.82
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Podcast-style ad",
+      "definition": "A staged or recorded conversation uses recognizable podcast framing and delivery.",
+      "prompt_example": "Frame both speakers with their microphones visible and cut to the listener’s reaction just after the product detail lands.",
+      "source": {
+        "publisher_page": "TikTok Ad Examples That Actually Work: Formats & Hooks (2026)",
+        "url": "https://influee.co/blog/tiktok-ad-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.86,
+          "fidelity": 0.84
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Green Screen Duet",
+      "definition": "A TikTok Duet uses another video as the background behind the responding creator.",
+      "prompt_example": "Keep the source clip visible behind the creator, pause on the moment they reference, and resume after the response.",
+      "source": {
+        "publisher_page": "Introducing Green Screen Duet",
+        "url": "https://newsroom.tiktok.com/en-us/green-screen-duet",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.84,
+          "executable": 0.89,
+          "fidelity": 0.74
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "Transformation sequence",
+      "definition": "A sequence shows both the changed state and the action that produced it.",
+      "prompt_example": "Start on the overflowing cable tray, show three sorting actions in order, then return to the same framing for the empty tray.",
+      "source": {
+        "publisher_page": "20 UGC Ad Examples (2026) and Why Each One Works",
+        "url": "https://reugc.com/blog/ugc-ad-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.75,
+          "executable": 0.74,
+          "fidelity": 0.74
+        }
+      },
+      "included": false
+    },
+    {
+      "section": "Proof and product storytelling",
+      "term": "In-medias-res hook",
+      "definition": "An opening arrives in the middle of a visible action before the setup is explained.",
+      "prompt_example": "Start halfway through the suitcase latch closing and use the next shot to show why the case looked impossible to close.",
+      "source": {
+        "publisher_page": "TikTok Ads Best Practices and Ad Examples - Demand Curve",
+        "url": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.89,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Symbol assembly",
+      "definition": "Separate graphic pieces move into the final approved brand symbol.",
+      "prompt_example": "Slide the three supplied icon parts together over twelve frames and hold the exact assembled symbol on the final beat.",
+      "source": {
+        "publisher_page": "How to Animate a Logo: A Practical 6-Step Guide",
+        "url": "https://www.renderforest.com/blog/how-to-animate-logo",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.91,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Copy dwell time",
+      "definition": "The interval for which copy remains legible and available to read.",
+      "prompt_example": "After the last word settles, keep the complete two-line benefit still for two seconds before the next cut.",
+      "source": {
+        "publisher_page": "10 Tiny Typography Decisions That Make Motion Graphics Feel Designed",
+        "url": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.96,
+          "fidelity": 0.93
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Contrast by weight",
+      "definition": "A change in font weight gives one part of a line more emphasis.",
+      "prompt_example": "Keep the body in regular weight and transition just the number to bold when the chart reaches its value.",
+      "source": {
+        "publisher_page": "10 Tiny Typography Decisions That Make Motion Graphics Feel Designed",
+        "url": "https://schoolofmotion.com/blog/tiny-typography-decisions-motion-graphics",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.86,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Typography, overlays, and branding",
+      "term": "Type measure",
+      "definition": "The length of a line of text within its text area.",
+      "prompt_example": "Set the paragraph to two short lines within the left half of the vertical frame, clear of product imagery.",
+      "source": null,
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.51,
+          "executable": 0.7,
+          "fidelity": 0.35
+        }
+      },
+      "included": false,
+      "exclusion_reason": "Source wording could not be confirmed in the material reviewed."
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Cursor scaling",
+      "definition": "The pointer is resized so it stays visible at the output scale.",
+      "prompt_example": "Scale the cursor to 125% during the mobile crop and return it to its original size when the full screen returns.",
+      "source": {
+        "publisher_page": "Camtasia Features",
+        "url": "https://www.techsmith.com/camtasia/features/",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.83,
+          "executable": 0.82,
+          "fidelity": 0.69
+        }
+      },
+      "included": true,
+      "editorial_reason": "Changing pointer size is directly supported by the publisher and the prompt specifies a concrete scale and interval."
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Cursor hiding",
+      "definition": "The pointer is removed during a period when it would distract from the result.",
+      "prompt_example": "Hide the pointer during the final chart hold after it clicks Apply.",
+      "source": {
+        "publisher_page": "Introduction to Cursor Editing | Camtasia Editor Tutorial",
+        "url": "https://www.techsmith.com/learn/tutorials/camtasia/cursor-editing-basics/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.82,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Cursor smoothing",
+      "definition": "Jitter or hard changes in the recorded pointer trajectory are reduced.",
+      "prompt_example": "Smooth the arc from the file list to Export while keeping the click on its original frame and coordinates.",
+      "source": {
+        "publisher_page": "Add Cursor Effects | Camtasia Editor Tutorial",
+        "url": "https://www.techsmith.com/learn/tutorials/camtasia/cursor-effects/",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.78,
+          "executable": 0.71,
+          "fidelity": 0.61
+        }
+      },
+      "included": true,
+      "editorial_reason": "The edit removes pointer jitter while preserving the click frame and target."
+    },
+    {
+      "section": "Software demos and UI motion",
+      "term": "Cursor path editing",
+      "definition": "A pointer trajectory is adjusted while preserving the actions it demonstrates.",
+      "prompt_example": "Remove the pointer’s detour into the sidebar between the two clicks and keep both click endpoints.",
+      "source": {
+        "publisher_page": "Introduction to Cursor Editing | Camtasia Editor Tutorial",
+        "url": "https://www.techsmith.com/learn/tutorials/camtasia/cursor-editing-basics/",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.82,
+          "executable": 0.91,
+          "fidelity": 0.92
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Path morph",
+      "definition": "A vector outline changes between two designed shapes through intermediate states.",
+      "prompt_example": "Morph the outlined tag into a cart icon over 300 ms, aligning corresponding path points to keep edges from crossing.",
+      "source": {
+        "publisher_page": "Managing and animating shape paths and masks | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.87,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Shape animation and compositing",
+      "term": "Mask path animation",
+      "definition": "The contour of a transparency mask changes over time.",
+      "prompt_example": "Start the mask as a narrow slit and animate its four corners outward to reveal the full packshot.",
+      "source": {
+        "publisher_page": "Managing and animating shape paths and masks | After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.94,
+          "executable": 0.91,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Cycle loop",
+      "definition": "An authored segment repeats in the same direction after it ends.",
+      "prompt_example": "Repeat the product’s full-turn animation continuously, with the final sampled frame one step before the initial angle.",
+      "source": {
+        "publisher_page": "Expression examples - After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.87,
+          "fidelity": 0.79
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Ping-pong loop",
+      "definition": "A segment alternates forward and backward playback between the same endpoints.",
+      "prompt_example": "Move the small pointer up 10 px and back along the same path each cycle for a gentle bob.",
+      "source": {
+        "publisher_page": "Expression examples - After Effects",
+        "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.81,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Value graph",
+      "definition": "A plot of the changing property value over time that can show holds, overshoot, or reversals.",
+      "prompt_example": "Shape the scale value graph through 80%, 104%, and 100% at frames 0, 10, and 16.",
+      "source": {
+        "publisher_page": "Animation Bootcamp",
+        "url": "https://schoolofmotion.com/courses/animation-bootcamp",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.8,
+          "executable": 0.81,
+          "fidelity": 0.83
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Animation and timing",
+      "term": "Spacing",
+      "definition": "The distance traveled between successive frames, which affects perceived speed.",
+      "prompt_example": "Space the mascot’s positions farther apart during launch and closer together as it approaches the product.",
+      "source": {
+        "publisher_page": "Animation Bootcamp",
+        "url": "https://schoolofmotion.com/courses/animation-bootcamp",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.84,
+          "fidelity": 0.86
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Hero shot",
+      "definition": "The primary composition gives the product the strongest visual emphasis.",
+      "prompt_example": "Frame the entire drill from a front three-quarter angle, light its profile, and settle the move on a clear view of the grip and brand.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.86,
+          "executable": 0.85,
+          "fidelity": 0.88
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Exploded view",
+      "definition": "Components separate in space while preserving their assembly relationships.",
+      "prompt_example": "Lift the lid, filter, and housing along a shared vertical axis, pause with their order legible, then reassemble them in reverse.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.92,
+          "fidelity": 0.89
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Cutaway render",
+      "definition": "A portion of the outer housing is removed in the image to show internal components.",
+      "prompt_example": "Remove the right half of the shell at the 3-second mark and keep the fan visible inside the left half.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.91,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "X-ray reveal",
+      "definition": "The outer object remains visible as a transparent or translucent surface while internal components appear.",
+      "prompt_example": "Fade the lid to 25% opacity and light up the sensor inside while preserving the silhouette.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.89,
+          "executable": 0.93,
+          "fidelity": 0.87
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Macro material shot",
+      "definition": "A very tight shot gives screen space to material texture or construction detail.",
+      "prompt_example": "Track across the leather stitching with shallow depth of field and place focus on the needle holes.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.91,
+          "executable": 0.86,
+          "fidelity": 0.95
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Liquid simulation",
+      "definition": "Computer-generated fluid motion shows pouring, splashing, or surface behavior.",
+      "prompt_example": "Simulate the serum pouring onto a clean swatch and keep the thick stream continuous until the drop pools.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.79,
+          "executable": 0.82,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Colorway swap",
+      "definition": "The product changes finish or color while the shot preserves shape and framing.",
+      "prompt_example": "Hold the view and lighting fixed as the bottle changes from amber to slate to ivory on three beats.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.97,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Product animation and packshots",
+      "term": "Rim light",
+      "definition": "A light behind or to the side outlines the product’s edge.",
+      "prompt_example": "Place a soft light behind the black bottle so a thin rim separates it from the dark backdrop.",
+      "source": {
+        "publisher_page": "3D Product Animation Examples: 15 Scenarios",
+        "url": "https://www.xmamedia.ai/blog/3d-product-animation-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "review",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.93,
+          "executable": 0.66,
+          "fidelity": 0.97
+        }
+      },
+      "included": true,
+      "editorial_reason": "A back or side source visibly outlines the dark product, and the prompt gives a starting position and observable outcome."
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "4-beat direct-response ad",
+      "definition": "A short sequence progresses through hook, problem, solution, and requested action.",
+      "prompt_example": "Open on the error message, establish the recurring delay, show the one-click fix, then hold the trial CTA over the successful result.",
+      "source": {
+        "publisher_page": "25 TikTok Ad Examples: Hooks, Formats & Test Plans (2026)",
+        "url": "https://admanage.ai/blog/tiktok-ads-examples",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.93,
+          "fidelity": 0.96
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Product card cue",
+      "definition": "The edit verbally or visually points toward a placement’s native product card.",
+      "prompt_example": "Say the product name as it appears in the demo, then direct viewers to the native product card during the last shot.",
+      "source": {
+        "publisher_page": "25 TikTok Ad Examples: Hooks, Formats & Test Plans (2026)",
+        "url": "https://admanage.ai/blog/tiktok-ads-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.9,
+          "executable": 0.77,
+          "fidelity": 0.91
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Rapid-fire product picks",
+      "definition": "A paced lineup shows several items with one clear benefit per item.",
+      "prompt_example": "Show three clips for one second each. Give each clip one overlay naming the specific task the item helps with.",
+      "source": {
+        "publisher_page": "25 TikTok Ad Examples: Hooks, Formats & Test Plans (2026)",
+        "url": "https://admanage.ai/blog/tiktok-ads-examples",
+        "match": "term"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.88,
+          "executable": 0.83,
+          "fidelity": 0.73
+        }
+      },
+      "included": true
+    },
+    {
+      "section": "Hooks and ad structure",
+      "term": "Headline hook",
+      "definition": "An on-screen headline establishes the benefit or open question before the rest of the edit.",
+      "prompt_example": "Start on the in-use product with “Pack for two days in one pouch” centered above it for the opening second.",
+      "source": {
+        "publisher_page": "TikTok Ads Best Practices and Ad Examples - Demand Curve",
+        "url": "https://www.demandcurve.com/playbooks/tiktok-ads-best-practices",
+        "match": "related wording"
+      },
+      "jev": {
+        "decision": "pass",
+        "model": "jev-1.14.0",
+        "scores": {
+          "specificity": 0.92,
+          "executable": 0.91,
+          "fidelity": 0.94
+        }
+      },
+      "included": true
+    }
+  ]
+}

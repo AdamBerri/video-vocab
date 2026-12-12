@@ -1,0 +1,59 @@
+<main id="resources" class="wrap resource-page">
+  <section class="setup">
+    <div>
+      <div class="cat">Video Vocab for agents</div>
+      <h1>Show me what <br>you <span>mean.</span></h1>
+      <p class="intro">Ask for an edit in your own words. Your agent can show two versions, wait for your pick, then write the direction for your shot.</p>
+      <a class="btn primary" href="/video-vocab-skill.zip" download><span data-icon="download"></span>Download skill</a>
+      <a class="source" href="https://github.com/AdamBerri/video-vocab/tree/main/skills/video-vocab">View source ↗</a>
+      <div class="setup-tabs" role="group" aria-label="Choose your agent">
+        <button data-client="codex" aria-pressed="true">Codex</button>
+        <button data-client="claude" aria-pressed="false">Claude Code</button>
+        <a href="#mcp">MCP setup ↓</a>
+      </div>
+      <p>Unzip the download. Put the entire <code>video-vocab</code> folder at this path inside your project.</p>
+      <div class="snippet"><code id="install-path">.agents/skills/video-vocab/</code><button data-copy="install-path" aria-label="Copy skill path"><span data-icon="copy"></span></button></div>
+      <p>Start a new chat in that project and try the selected example.</p>
+      <div class="snippet"><code id="agent-note"></code><button data-copy="agent-note" aria-label="Copy example request"><span data-icon="copy"></span></button></div>
+    </div>
+    <article class="conversation">
+      <div class="demo-top"><strong>Try the chat card</strong><span>Interactive example</span></div>
+      <label for="sample">Your edit</label>
+      <select id="sample">__CHAT_OPTIONS__</select>
+      <div class="reply"><span data-icon="terminal"></span><strong>Video Vocab</strong></div>
+      <p id="ask"></p>
+      <video id="clip" muted playsinline loop aria-label="A and B comparison"></video>
+      <div class="clip-tools"><button type="button" id="toggle-clip">Play</button><span id="clip-cue"></span></div>
+      <a id="listen" hidden target="_blank" rel="noopener">Listen to A, then B ↗</a>
+      <div id="answers" role="group" aria-label="Choose a treatment"></div>
+      <div id="response" hidden>
+        <div class="reply"><strong id="answer-name"></strong><button data-copy="answer-prompt" aria-label="Copy example prompt"><span data-icon="copy"></span> Copy prompt</button></div>
+        <p id="answer-prompt"></p>
+      </div>
+    </article>
+  </section>
+  <section class="resource-block" id="routing">
+    <div class="cat">How matching works</div>
+    <h2>Choose a comparison in chat.</h2>
+    <div class="route-grid">
+      <div><h3>Offline</h3><p>The skill includes 112 comparison links and 11 inline previews. With Node 22 or newer, run a command from the installed skill folder to get a specific prompt.</p><div class="snippet"><code id="offline-command">node scripts/direct.mjs --pick flat-pan-parallax B</code><button data-copy="offline-command" aria-label="Copy offline command"><span data-icon="copy"></span></button></div></div>
+      <div><h3>Live with Jev</h3><p>Set <code>TYPESAFE_API_KEY</code> in your local environment. Live matching sends your note and comparison criteria to TypeSafe and uses your account. When the match is uncertain, the agent asks a follow-up.</p><div class="snippet"><code id="live-command">node scripts/direct.mjs --live "Make the photo look warmer"</code><button data-copy="live-command" aria-label="Copy live command"><span data-icon="copy"></span></button></div></div>
+    </div>
+    <p class="fine">The <a href="/">web demo</a> matches text locally against example notes and technique names. It makes no live model calls.</p>
+  </section>
+  <section class="resource-block" id="mcp">
+    <div class="cat">MCP Apps</div>
+    <h2>Put the A/B card in your chat.</h2>
+    <p>In a host that supports MCP Apps, the inline card sends your A or B choice back to the agent. Use Node 22 or newer and Git to build the server.</p>
+    <div class="snippet"><pre id="mcp-code">git clone https://github.com/AdamBerri/video-vocab.git
+cd video-vocab
+npm ci --prefix mcp
+npm --prefix mcp run build
+node -p "require('node:path').resolve('mcp/server.mjs')"</pre><button data-copy="mcp-code" aria-label="Copy MCP setup"><span data-icon="copy"></span></button></div>
+    <p>For stdio, set the command to <code>node</code> and use the absolute path printed above as its only argument. For HTTP, run the command below in the repository and connect your host to <code>http://127.0.0.1:3001/mcp</code>.</p>
+    <div class="snippet"><code id="mcp-http">npm --prefix mcp start -- --http</code><button data-copy="mcp-http" aria-label="Copy HTTP command"><span data-icon="copy"></span></button></div>
+    <p>Test the tool <code>show_video_comparison</code> with this offline input.</p>
+    <div class="snippet"><code id="mcp-input">{"comparison_id":"title-motion"}</code><button data-copy="mcp-input" aria-label="Copy MCP test input"><span data-icon="copy"></span></button></div>
+    <a class="source" href="https://github.com/AdamBerri/video-vocab#interactive-mcp-card">Read the full setup on GitHub ↗</a>
+  </section>
+</main>

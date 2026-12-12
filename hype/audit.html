@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review the footage · Frame Tricks</title>
+<style>
+:root{color-scheme:dark;--orange:#ff6845;--muted:#b6b6bd;--line:#303035;font-family:system-ui,sans-serif;background:#101011;color:#fff}
+*{box-sizing:border-box}body{margin:0 auto;max-width:1550px;padding:0 4vw 44px}
+header,.row,.footer,.filters,.caption{display:flex;align-items:center;gap:14px}header{padding:22px 0;border-bottom:1px solid var(--line);margin-bottom:24px}header b{font-size:21px;letter-spacing:-1px}header a{margin-left:auto}
+a,button,select{color:inherit;font:inherit;font-size:14px}a{color:#ffad93;text-decoration:none}
+button,select{cursor:pointer;border:1px solid #3b3b41;border-radius:8px;background:#1d1d20;padding:9px 13px}
+button:hover,a:hover{color:#fff;border-color:#ee8d76}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,3.1vw,48px);letter-spacing:-.055em;line-height:1.05}h2{font-size:20px;letter-spacing:-.03em}
+.sub,.badge,time,small{font:500 11px/1.45 ui-monospace,monospace;color:var(--muted);letter-spacing:.045em}.badge{color:#ff967c;text-transform:uppercase}.mark{font-weight:900;color:var(--orange);letter-spacing:-.13em;font-size:22px}
+main{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(300px,1fr);gap:4vw}
+.caption{justify-content:space-between;margin:10px 0 13px}.caption a{white-space:nowrap}
+video{display:block;width:100%;background:#070708;aspect-ratio:16/9;border-radius:13px}
+#tracks{display:flex;height:78px;gap:3px;margin:14px 0 6px}
+#tracks button{position:relative;min-width:2px;flex:1;padding:0;overflow:hidden;display:flex;align-items:end;background:#222225;border-radius:4px;border:1px solid transparent}
+#tracks span{width:100%;background:#74747c}#tracks button.active{border-color:#ff9173}#tracks .active span{background:var(--orange)}#tracks button:hover{border-color:white}
+#tracks .known:before{content:'';position:absolute;width:5px;height:5px;left:calc(50% - 2px);top:5px;background:white;border-radius:100%}
+#tracks .manual{background:repeating-linear-gradient(-45deg,#343438,#343438 4px,#1a1a1c 4px,#1a1a1c 8px)}
+.row{justify-content:space-between}.footer{justify-content:space-between;margin-top:18px}.footer time{font-size:13px;color:#fff}
+#next{background:var(--orange);color:#161619;border:0;font-weight:650}#note{line-height:1.48;color:#d7d7df;margin:17px 0 10px;max-width:76ch;font-size:15px}
+#films{max-height:49vh;overflow:auto;border-block:1px solid var(--line);margin-top:13px}
+#films button{width:100%;background:none;border:0;border-bottom:1px solid #252529;border-radius:0;text-align:left;display:flex;justify-content:space-between;align-items:center;padding:13px 8px;gap:10px}
+#films button.active{background:#2e1d19;color:#ff997d}#films small{display:block;letter-spacing:0;margin-top:4px}
+#films button:hover{background:#242427}#films time{color:inherit;font-size:13px}.filters{flex-wrap:wrap;justify-content:space-between;margin:15px 0}
+#lessons button{display:block;text-align:left;margin:5px 0;border:0;background:#1a1a1e;width:100%}
+#lessons time{color:#ff987c;margin-right:10px}#lessons{margin-top:10px}
+details{color:#c3c3ca;font-size:13px;line-height:1.5;margin-top:18px}summary{cursor:pointer;color:white}details p{margin-top:8px}
+#info{margin:18px 0 6px}.filters select{max-width:100%}.legend{font-size:12px;color:var(--muted)}.sub{text-transform:uppercase}
+@media(max-width:850px){main{grid-template-columns:minmax(0,1fr);gap:28px}header{gap:8px;flex-wrap:wrap}header b{font-size:18px}header .sub{display:none}#tracks{height:55px}#films{max-height:40vh}.caption span{font-size:13px}.footer{gap:5px}.footer button,.footer time{padding:8px 6px;font-size:12px}.row{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<header><span class="mark">▌▌▶</span><b>Frame Tricks</b><span class="sub">Coverage review</span><a href="https://github.com/AdamBerri/video-vocab/blob/main/hype/COVERAGE.md" target="_blank" rel="noopener">Read the method ↗</a></header>
+<main>
+<section>
+<div class="badge" id="counter"></div><h1 id="name"></h1>
+<div class="caption"><span id="product"></span><a id="external" href="#" target="_blank" rel="noopener">Full film ↗</a></div>
+<video controls muted playsinline preload="auto" aria-label="Source film"></video>
+<div class="footer"><button id="back">← Earlier</button><time id="time"></time><button id="next">Later →</button></div>
+<div id="tracks" aria-label="Choose a time window"></div>
+<div class="row"><span class="legend">● Published cue &nbsp; / &nbsp; Stripes indicate manual review</span><select id="metric" aria-label="Gemini window score">
+<option value="standout">Standout motion</option><option value="handoff">Scene handoff</option><option value="hybrid">Object fusion</option><option value="camera">Camera</option><option value="type">Typography</option><option value="rhythm">Rhythm</option></select></div>
+<div class="badge" id="info"></div><p id="note"></p>
+</section>
+<aside>
+<div class="row"><h2>Films to inspect</h2><span class="badge">Gemini Decision 1</span></div>
+<div class="filters"><select id="group" aria-label="Film list"><option value="gaps">7 flagged films</option><option value="all">All 110 films</option><option value="hybrid">Sort by possible fusion gap</option><option value="manual">Manual windows</option></select><small id="column">Possible miss ↓</small></div>
+<div id="films"></div>
+<h2 style="margin-top:20px">Already covered</h2><div id="lessons"></div>
+<details><summary>How to read the scores</summary><p>Film scores estimate whether a distinct effect was missed. Seven films scored at least 0.65. The bars show a different question for each window. Taller bars indicate stronger evidence of the selected motion, whether or not it has been covered. Select a bar to loop it. White dots mark windows containing a published inspection point.</p><p>Six frames per second, 914 overlapping windows. Gemini scored 906. Eight blocked windows were checked visually. Scores are model judgments. No score certifies complete coverage.</p></details>
+</aside>
+</main>
+<script>
+const films=@@FILMS@@;
+const $=id=>document.getElementById(id), v=document.querySelector('video'), clock=t=>Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0');
+let current,idx,left,right;
+function play(){v.play().catch(()=>{});}
+function jump(i,custom){
+ idx=Math.max(0,Math.min(i,current.windows.length-1));
+ const w=current.windows[idx]; left=custom?.start??w.start;right=custom?.end??w.end;
+ $('time').textContent=clock(left)+' – '+clock(right);
+ if(v.readyState){v.currentTime=left;play()}
+ draw();
+}
+function draw(){
+ const metric=$('metric').value;
+ const w=current.windows[idx];
+ $('tracks').replaceChildren();
+ current.windows.forEach((x,i)=>{
+ const b=document.createElement('button'), span=document.createElement('span');
+ span.style.height=(x[metric]||0)*100+'%';b.append(span);
+ if(current.cues.some(c=>c.inspect>=x.start&&c.inspect<x.end))b.classList.add('known');
+ if(i===idx)b.classList.add('active');if(x.status)b.classList.add('manual');
+ b.title=clock(x.start)+' · '+(x[metric]?.toFixed(2)??'Manual');b.setAttribute('aria-label',b.title);
+ b.onclick=()=>jump(i);$('tracks').append(b)
+ });
+ $('info').textContent='Window '+(idx+1)+' / '+current.windows.length+' · '+$('metric').selectedOptions[0].textContent+' '+(w[metric]?.toFixed(2)??'unscored');
+}
+function loadFilm(f){
+ current=f;
+ $('name').textContent=f.company;$('product').textContent=f.product;$('external').href=f.release;
+ $('counter').textContent='Possible miss '+f.miss.toFixed(2)+'  /  Fusion gap '+f.fusionGap.toFixed(2);
+ $('note').textContent=f.note||'Choose a bar to review a different part of the launch. Compare that sequence with the published cues.';
+ $('lessons').replaceChildren();
+ for(const c of f.cues){
+  const b=document.createElement('button'),t=document.createElement('time');
+  t.textContent=clock(c.inspect);b.append(t,c.title);
+  b.onclick=()=>jump(f.windows.findIndex(w=>w.start<=c.inspect&&c.inspect<w.end),c);$('lessons').append(b);
+ }
+ const start=$('group').value==='manual'?f.windows.findIndex(w=>w.status):f.windows.findIndex(w=>w.start<=f.lead&&f.lead<w.end);
+ v.pause();v.src=f.video;v.load();jump(start);
+ for(const b of $('films').children)b.classList.toggle('active',b.dataset.ref===f.id)
+}
+function list(){
+ const mode=$('group').value,key=mode==='hybrid'?'fusionGap':'miss';
+ const filtered=films.filter(f=>mode==='gaps'?f.miss>=.65:mode==='manual'?f.windows.some(w=>w.status):true).sort((a,b)=>b[key]-a[key]);
+ $('column').textContent=key==='miss'?'Possible miss ↓':'Fusion gap ↓';$('films').replaceChildren();
+ for(const f of filtered){
+  const b=document.createElement('button'),txt=document.createElement('span'),d=document.createElement('small'),n=document.createElement('time');
+  b.dataset.ref=f.id;d.textContent=f.product;txt.append(f.company,d);n.textContent=f[key].toFixed(2);b.append(txt,n);
+  b.onclick=()=>loadFilm(f);$('films').append(b)
+ }
+ $('films').scrollTop=0;loadFilm(filtered[0])
+}
+v.onloadedmetadata=()=>{v.currentTime=left;if(!matchMedia('(prefers-reduced-motion:reduce)').matches)play()};
+function loop(){if(!v.paused&&!v.seeking&&v.currentTime>=right)v.currentTime=left;requestAnimationFrame(loop)}
+v.onended=()=>{v.currentTime=left;play()};
+$('group').onchange=list;$('metric').onchange=draw;$('back').onclick=()=>jump(idx-1);$('next').onclick=()=>jump(idx+1);
+list();loop();
+</script></body></html>

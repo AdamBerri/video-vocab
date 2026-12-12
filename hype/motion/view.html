@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Frame Tricks · Motion library</title>
+<meta name="description" content="Try @@COUNT@@ interactive animation techniques. Change their timing, inspect each beat and copy a direction for your own shot.">
+<link rel="canonical" href="https://frametricks.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://frametricks.com/">
+<meta property="og:title" content="Frame Tricks · @@COUNT@@ interactive animations">
+<meta property="og:description" content="See the trick. Copy the prompt. Explore camera moves, transitions and motion design one animation at a time.">
+<meta property="og:image" content="https://frametricks.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Frame Tricks and an animated copper ring folded into pleats">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="@@ICON@@">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="#pleated-halo" aria-label="Frame Tricks home"><svg width="37" height="32" viewBox="0 0 40 34" aria-hidden="true"><path fill="#ff5929" d="M2 2H36V9H2ZM2 9H11V32H2ZM11 14H24V21H11Z"/><path fill="#ffb188" d="M31 14Q32 22 40 23Q32 24 31 32Q30 24 22 23Q30 22 31 14Z"/></svg>Frame Tricks</a>
+  <nav aria-label="Collections"><button id="all" aria-pressed="true"><i data-icon="library"></i>Explore</button><button id="saved" aria-label="Saved animations" aria-pressed="false"><i data-icon="save"></i><span>Saved</span><small id="count">0</small></button></nav>
+  <button id="browse" title="Browse and search"><i data-icon="search"></i><span>Browse</span></button>
+  <button id="more" class="square" aria-label="More options" aria-expanded="false"><i data-icon="more"></i></button>
+  <div id="links">
+    <button id="make-gif" title="Export this animation as a GIF"><i data-icon="download"></i><span>Export GIF</span></button>
+    <button id="help" title="Keyboard shortcuts" aria-label="Keyboard shortcuts"><i data-icon="keyboard"></i><span>Shortcuts</span></button>
+    <button id="open-skill" class="border"><i data-icon="terminal"></i>Get the skill</button>
+  </div>
+  <a id="github" class="black" href="https://github.com/AdamBerri/video-vocab" target="_blank" rel="noopener noreferrer" title="Open the repository to star it on GitHub"><i data-icon="github"></i>Star on GitHub</a>
+</header>
+<div id="veil" hidden></div>
+<aside id="drawer" aria-label="Animation library">
+  <div class="library-title"><b id="collection">Animations</b><small id="matches" role="status"></small><button id="previews" aria-label="Animate previews" title="Pause previews" aria-pressed="true"><i data-icon="pause"></i><span>Previews</span></button><button id="fresh" aria-pressed="false" title="Show only new animations">New <span>@@NEW@@</span></button><button class="square" id="close-list" aria-label="Close library"><i data-icon="close"></i></button></div>
+  <label class="search"><i data-icon="search"></i><input type="search" autocomplete="off" id="search" aria-label="Search animations or paste a selection" placeholder="Find a move or paste a link"><kbd>/</kbd></label>
+  <div class="filters"><div class="filter"><select id="category" aria-label="Filter by category"><option value="">Category</option></select><i data-icon="chevron"></i></div>
+  <div class="filter"><select id="goals" aria-label="Explore by goal"><option value="">By goal</option></select><i data-icon="chevron"></i></div></div>
+  <div id="setbar" hidden><b id="set-name"></b><button id="clear-set" aria-label="Leave this selection"><i data-icon="close"></i></button></div>
+  <div id="favorites" hidden>
+    <button id="play-saved" title="Play saved animations"><i data-icon="play"></i>Play saved</button>
+    <button id="share-saved" title="Copy link to saved animations"><i data-icon="link"></i>Copy link</button>
+    <button id="copy-list"><i data-icon="terminal"></i>For agent</button>
+    <span id="limit-note" hidden>These actions use the first 12 matches.</span>
+  </div>
+  <div id="entries" aria-label="Animations"></div>
+</aside>
+<main>
+  <section class="studio" aria-label="Motion study">
+    <div class="heading">
+      <div class="name"><div class="meta"><span id="group"></span><span id="position"></span></div><h1 id="title" aria-live="polite"></h1></div>
+      <div class="tools">
+        <button id="save" class="square" title="Save animation" aria-label="Save animation" aria-pressed="false"><i data-icon="save"></i><span>Save</span></button>
+        <button id="share" class="square" aria-label="Copy link with settings" title="Copy link with settings"><i data-icon="link"></i></button>
+        <span class="divider"></span>
+        <button id="previous" class="square" aria-label="Previous animation" title="Previous animation"><i data-icon="back"></i></button>
+        <button id="next" class="square" aria-label="Next animation" title="Next animation"><i data-icon="next"></i></button>
+      </div>
+    </div>
+    <p id="description"></p>
+    <div id="path-bar" hidden>
+      <button id="path-jump" aria-label="See the current selection"><i data-icon="library"></i><span></span></button>
+      <div id="path-steps" aria-hidden="true"></div>
+      <button id="path-clear" aria-label="Leave this selection"><i data-icon="close"></i></button>
+    </div>
+    <div id="player">
+      <div class="focus-head"><div><b id="focus-name"></b><span id="focus-count"></span></div><button class="square" id="exit" aria-label="Exit expanded view"><i data-icon="close"></i></button></div>
+      <div class="visual"><canvas id="stage" role="img" aria-describedby="description"></canvas>
+        <button id="surface" aria-label="Pause animation"></button>
+        <span id="badge" hidden>Original</span>
+        <span id="cue-label" hidden></span>
+        <button id="reel-stop" hidden title="Stop reel and keep this animation"><i data-icon="stop"></i><span></span></button>
+        <div id="exporting" hidden role="status"><span>Saving GIF</span><output id="percent"></output><div></div></div>
+      </div>
+      <p id="focus-note"></p>
+      <div class="focus-nav"><button id="focus-prev" aria-label="Previous study"><i data-icon="back"></i>Previous</button><button id="focus-next" aria-label="Next study">Next<i data-icon="next"></i></button></div>
+      <div class="transport">
+        <button id="play" title="Play or pause" aria-label="Pause"><i data-icon="pause"></i></button>
+        <button id="restart" title="Restart" aria-label="Restart"><i data-icon="restart"></i></button>
+        <div class="clock"><output id="time">0.00</output><span> / </span><span id="length"></span></div>
+        <div class="timeline"><div class="ticks"></div><div class="pin"></div><input type="range" id="seek" min="0" max="1" step="0.0001" value="0" aria-label="Scrub animation"></div>
+        <button id="reel" title="Watch the 12 highlights in sequence" aria-pressed="false"><i data-icon="play"></i><span>Play reel</span></button>
+        <button id="step-left" aria-label="Previous frame" title="Previous frame"><i data-icon="prior"></i></button>
+        <button id="step-right" aria-label="Next frame" title="Next frame"><i data-icon="after"></i></button>
+        <label class="speed"><select id="rate" aria-label="Playback speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><i data-icon="chevron"></i></label>
+        <button id="expand" title="Expand" aria-label="Expand animation" aria-pressed="false"><i data-icon="maximize"></i></button>
+      </div>
+    </div>
+    <section id="picks" aria-label="Quick picks">
+      <div class="picks-heading">
+        <button id="mini-previews" aria-label="Animate previews" aria-pressed="true"><i data-icon="pause"></i><span>Pause previews</span></button>
+        <button id="shuffle" title="Show six more previews" aria-label="Show six more previews"><i data-icon="shuffle"></i>More</button>
+        <button id="pick-all"><span>All @@COUNT@@</span><i data-icon="next"></i></button>
+      </div>
+      <div id="strip"></div>
+    </section>
+    <div class="tabs" role="tablist" aria-label="Study animation">
+      <button role="tab" id="tune-tab" aria-controls="tune"><i data-icon="sliders"></i>Adjust</button>
+      <button role="tab" id="beats-tab" aria-controls="beats"><i data-icon="steps"></i>Breakdown</button>
+      <button role="tab" id="prompt-tab" aria-controls="script"><i data-icon="terminal"></i>Prompt</button>
+      <button role="tab" id="source-tab" aria-controls="source"><i data-icon="bookmark"></i>References</button>
+    </div>
+    <section role="tabpanel" aria-labelledby="tune-tab" id="tune">
+      <label><span><b id="knob"></b><output id="level"></output></span><input type="range" min="0" max="100" id="intensity"></label>
+      <label><span><b>Duration</b><output id="duration"></output></span><input type="range" min="1" max="7" step=".1" id="seconds"></label>
+      <div class="variants"><button id="compare" aria-pressed="false"><i data-icon="compare"></i><span>Compare</span></button><button id="restore" aria-label="Reset settings" title="Reset settings"><i data-icon="restart"></i>Reset</button></div>
+    </section>
+    <section role="tabpanel" aria-labelledby="beats-tab" id="beats" hidden></section>
+    <section role="tabpanel" aria-labelledby="prompt-tab" id="script" hidden>
+      <textarea id="prompt" rows="3" aria-label="Animation prompt" readonly></textarea>
+      <div class="actions"><button id="edit"><i data-icon="edit"></i><span>Edit</span></button><button id="reset" hidden>Reset</button><button id="copy-intent" title="Copy settings and prompt for your agent"><i data-icon="terminal"></i>For agent</button><button class="black" id="copy"><i data-icon="copy"></i>Copy prompt</button></div>
+    </section>
+    <section role="tabpanel" aria-labelledby="source-tab" id="source" hidden><b>Sources</b><div id="examples"></div>
+      <div class="near-head"><b>Try a different approach</b><button id="near-open">Play selection<i data-icon="next"></i></button></div>
+      <div id="near"></div></section>
+  </section>
+</main>
+<dialog id="skill" aria-labelledby="skill-title">
+  <button class="close square" aria-label="Close"><i data-icon="close"></i></button>
+  <div class="meta">Frame Tricks &nbsp; / &nbsp; @@COUNT@@ studies</div><h2 id="skill-title">Use with your agent</h2>
+  <p>Find a move in plain English. Get a playable shortlist, a GIF or an editing prompt with frame numbers.</p>
+  <div id="hosts" aria-label="Choose your agent">
+   <button aria-pressed="true" data-target="codex">Codex</button>
+   <button aria-pressed="false" data-target="claude-code">Claude Code</button>
+  </div>
+  <div class="install"><code id="install"></code><button id="install-copy" class="square" aria-label="Copy install command" title="Copy install command"><i data-icon="copy"></i></button></div>
+  <p class="fine">Run in your project with Node 22+, or unzip the download into <code id="skill-dir">.agents/skills/</code></p>
+  <a class="border" id="zip" download="motion-studies.zip" href="@@ZIP@@"><i data-icon="download"></i>Download skill</a>
+  <div class="skill-try">
+    <div class="meta">Current selection</div>
+    <p id="agent-example"></p>
+    <button class="black" id="agent"><i data-icon="copy"></i>Copy request</button>
+  </div>
+</dialog>
+<dialog id="shortcuts" aria-labelledby="key-title"><button class="close square" aria-label="Close"><i data-icon="close"></i></button><h2 id="key-title">Keyboard shortcuts</h2>
+<dl><dt>Search</dt><dd>/</dd><dt>Start or stop reel</dt><dd>R</dd><dt>Play or pause</dt><dd>Space</dd><dt>Browse</dt><dd>← →</dd><dt>Step one frame</dt><dd>,  .</dd><dt>Save</dt><dd>S</dd><dt>Expand</dt><dd>F</dd><dt>Close</dt><dd>Esc</dd></dl></dialog>
+<div id="toast" role="status"></div>
+<noscript>Enable JavaScript to interact with the motion studies.</noscript>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

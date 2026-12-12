@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video Vocab · Comparison gallery</title><style>:root{color-scheme:light;--ink:#152f34;--mute:#4d6465;--paper:#f6f2e9;--rule:#c1c9bf;--teal:#006b63;--tint:#e1eee6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "Avenir Next","Segoe UI",sans-serif}main{max-width:1240px;margin:0 auto;padding:28px clamp(18px,4.5vw,64px) 48px}.brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:750;letter-spacing:.02em}.mark{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;background:var(--ink);color:var(--paper);border-radius:6px;font-size:12px}.mast{border-bottom:1px solid var(--rule);padding:30px 0 24px}.mast h1{font:500 clamp(36px,5.7vw,72px)/1.04 Georgia,serif;letter-spacing:-.055em;margin:0 0 11px}.mast p{margin:0;color:var(--mute)}.layout{display:grid;grid-template-columns:196px minmax(0,1fr);gap:32px;padding-top:24px}nav{display:grid;align-content:start;gap:3px}nav a{color:var(--mute);text-decoration:none;padding:8px 12px;border-radius:5px;font-size:14px}nav a[aria-current="page"]{background:var(--ink);color:#fff}nav a:hover:not([aria-current]){background:#e7e7db}.stage{min-width:0}.preview{display:block;width:100%;height:auto;max-width:800px}.question{font-size:clamp(17px,2vw,22px);font-weight:600;margin:12px 0}.picks{display:flex;gap:8px;flex-wrap:wrap}button{cursor:pointer;font:inherit}button.pick{background:transparent;color:var(--ink);border:1px solid #899e98;border-radius:6px;padding:7px 12px;font-size:14px}button.pick[aria-pressed="true"]{color:#fff;background:var(--teal);border-color:var(--teal)}button:focus-visible, a:focus-visible{outline:3px solid #cd663f;outline-offset:2px}.answer{background:var(--tint);padding:14px 18px;border-radius:7px;margin-top:16px}.answer p{margin:4px 0}.answer small{font-weight:700;color:var(--teal)}details{margin-top:16px;font-size:14px}summary{cursor:pointer;color:var(--teal);font-weight:650}.ex{font-size:14px;color:var(--mute);margin:16px 0 0}.ex a{color:var(--teal)}video{display:block;width:min(100%,400px);margin-top:8px;background:var(--ink);border-radius:6px}
+@media(max-width:760px){main{padding-top:18px}.mast{padding:22px 0 18px}.layout{display:block;padding-top:13px}nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:10px;margin-bottom:8px}nav a{flex:none;padding:6px 9px}.question{margin-top:12px}.picks{gap:6px}}</style></head>
+<body><main><div class="brand"><span class="mark" aria-hidden="true">▶</span> Video Vocab</div><header class="mast"><h1>Which edit did you mean?</h1><p>Compare the same scene two ways. Pick a version to see the editing prompt.</p></header>
+<div class="layout"><nav aria-label="Comparisons"><a href="#title-motion">Title motion</a><a href="#closer">Camera distance</a><a href="#look-around">Camera direction</a><a href="#split-edit">Sound across a cut</a><a href="#visual-transition">Picture transitions</a><a href="#cover-cut">Cutting for pace</a><a href="#moment">Timing</a><a href="#caption-reveal">Text reveals</a><a href="#music-level">Audio levels</a><a href="#flat-pan-parallax">Layered product motion</a><a href="#hidden-cut">Hiding a cut with movement</a></nav><div class="stage">
+<section id="title-motion" aria-label="Title motion">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/title-motion.gif" alt="Make the title pop. A: Land gently. B: Go past, then settle. Watch where the baseline lands.">
+
+<p class="question">Should it slide neatly into place, or shoot past its mark and settle back?</p><div class="picks"><button type="button" class="pick" data-choice="ease-out" aria-pressed="false">A · Land gently</button><button type="button" class="pick" data-choice="overshoot" aria-pressed="false">B · Go past, then settle</button></div>
+<div aria-live="polite"><div data-answer="ease-out" class="answer" hidden><small>Ease-out · Example prompt</small><p>Move the title up 64 px over 0.5 s with ease-out. Finish on its baseline.</p></div><div data-answer="overshoot" class="answer" hidden><small>Overshoot · Example prompt</small><p>Move the title up 64 px, pass its baseline by 10 px, then settle back within 0.5 s.</p></div></div>
+<p class="ex">Compare MDN’s interactive easing curves and its ball that goes past the boundary and returns. <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function/cubic-bezier#bouncing_effect">Publisher example</a></p></section>
+<section id="closer" aria-label="Camera distance">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/closer.gif" alt="Bring me closer to the subject. A: Enlarge the view. B: Travel forward. Compare the foreground rings with the mountain.">
+
+<p class="question">Should the whole view enlarge together, or should it feel like the camera is moving through the space?</p><div class="picks"><button type="button" class="pick" data-choice="zoom-in" aria-pressed="false">A · Enlarge the view</button><button type="button" class="pick" data-choice="dolly-in" aria-pressed="false">B · Travel forward</button></div>
+<div aria-live="polite"><div data-answer="zoom-in" class="answer" hidden><small>Zoom in · Example prompt</small><p>Over 1.2 s zoom from a medium view to a tighter view, keeping the subject centered. For flat footage, animate scale from 100% to 135% if resolution permits.</p></div><div data-answer="dolly-in" class="answer" hidden><small>Dolly in · Example prompt</small><p>Move the camera toward the subject over 1.2 s. Let the near objects expand faster than the background. Use camera-ready footage, a 3D scene, or depth layers.</p></div></div>
+<p class="ex">StudioBinder shows a push-in from The Godfather and a zoom from Full Metal Jacket. <a href="https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/">Publisher example</a></p></section>
+<section id="look-around" aria-label="Camera direction">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/look-around.gif" alt="Reveal more of the surroundings. A: Look sideways. B: Look upward. The tripod stays in one place.">
+
+<p class="question">Should we look across the landscape, or look up from the shore to the sky?</p><div class="picks"><button type="button" class="pick" data-choice="pan" aria-pressed="false">A · Look sideways</button><button type="button" class="pick" data-choice="tilt" aria-pressed="false">B · Look upward</button></div>
+<div aria-live="polite"><div data-answer="pan" class="answer" hidden><small>Pan · Example prompt</small><p>Pan right from the left shore to the sun over 1.5 s, keeping the horizon level.</p></div><div data-answer="tilt" class="answer" hidden><small>Tilt · Example prompt</small><p>Tilt up from the shore toward the sky over 1.5 s, keeping the camera position fixed.</p></div></div>
+<p class="ex">StudioBinder’s tilt section breaks down the dinosaur reveal in Jurassic Park. <a href="https://www.studiobinder.com/blog/different-types-of-camera-movements-in-film/">Publisher example</a></p></section>
+<section id="split-edit" aria-label="Sound across a cut">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/split-edit.gif" alt="Make these scenes flow together. A: Hear the next place early. B: Let the old sound linger. Compare when PICTURE and SOUND switch.">
+<details><summary>Listen to A, then B</summary><video preload="none" controls src="skills/video-vocab/assets/split-edit.mp4" aria-label="Sound across a cut audio comparison">Listen to <a href="skills/video-vocab/assets/split-edit.mp4">the audio demonstration</a>.</video></details>
+<p class="question">Should we hear the beach before we see it, or keep hearing the station after the beach appears?</p><div class="picks"><button type="button" class="pick" data-choice="j-cut" aria-pressed="false">A · Hear the next place early</button><button type="button" class="pick" data-choice="l-cut" aria-pressed="false">B · Let the old sound linger</button></div>
+<div aria-live="polite"><div data-answer="j-cut" class="answer" hidden><small>J-cut · Example prompt</small><p>Bring the beach ambience in 0.4 s before the picture cuts from the station to the shore.</p></div><div data-answer="l-cut" class="answer" hidden><small>L-cut · Example prompt</small><p>Cut the picture to the shore and carry the station sound for another 0.4 s.</p></div></div>
+<p class="ex">DINFOS walks through offsetting the sound and picture edit points in Premiere. <a href="https://pavilion.dinfos.edu/How-To/Article/2286253/how-to-edit-video-with-the-j-cut-and-l-cut/">Publisher example</a></p></section>
+<section id="visual-transition" aria-label="Picture transitions">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/visual-transition.gif" alt="Soften the switch between these scenes. A: Blend the pictures. B: Pass through black. Watch the midpoint of the change.">
+
+<p class="question">Should the two pictures overlap, or should the screen briefly go dark between them?</p><div class="picks"><button type="button" class="pick" data-choice="cross-dissolve" aria-pressed="false">A · Blend the pictures</button><button type="button" class="pick" data-choice="dip-to-black" aria-pressed="false">B · Pass through black</button></div>
+<div aria-live="polite"><div data-answer="cross-dissolve" class="answer" hidden><small>Cross dissolve · Example prompt</small><p>Blend the outgoing station picture into the incoming shore picture over 0.6 s. Center the mix on the cut.</p></div><div data-answer="dip-to-black" class="answer" hidden><small>Dip to black · Example prompt</small><p>Fade the station to black over 0.3 s, then bring the shore up from black over 0.3 s.</p></div></div>
+<p class="ex">Adobe describes what the viewer sees at the midpoint of each dissolve. <a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/effects-and-transitions-library/list-of-video-dissolve-transitions.html">Publisher example</a></p></section>
+<section id="cover-cut" aria-label="Cutting for pace">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/cover-cut.gif" alt="Tighten this bit where nothing happens. A: Skip ahead in the same view. B: Show a nearby detail. Follow the moving train through the cut.">
+
+<p class="question">Should we see the moment skip ahead, or look at a detail while the time is removed?</p><div class="picks"><button type="button" class="pick" data-choice="jump-cut" aria-pressed="false">A · Skip ahead in the same view</button><button type="button" class="pick" data-choice="cutaway" aria-pressed="false">B · Show a nearby detail</button></div>
+<div aria-live="polite"><div data-answer="jump-cut" class="answer" hidden><small>Jump cut · Example prompt</small><p>Remove the wait in the middle of the take. Join the remaining shots in the same framing so the train jumps forward.</p></div><div data-answer="cutaway" class="answer" hidden><small>Cutaway · Example prompt</small><p>Cover the shortened pause with 0.8 s of the station clock, then return to the train farther down the platform. Keep the underlying sound continuous.</p></div></div>
+<p class="ex">Adobe’s guide shows how cutaways redirect attention and how a jump cut compresses time. <a href="https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html">Publisher example</a></p></section>
+<section id="moment" aria-label="Timing">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/moment.gif" alt="Let this moment hang. A: Keep moving, slowly. B: Hold one instant. Watch the ball as it crosses the center mark.">
+
+<p class="question">Should the action keep moving slowly, or should one exact frame stay on screen?</p><div class="picks"><button type="button" class="pick" data-choice="slow-motion" aria-pressed="false">A · Keep moving, slowly</button><button type="button" class="pick" data-choice="freeze-frame" aria-pressed="false">B · Hold one instant</button></div>
+<div aria-live="polite"><div data-answer="slow-motion" class="answer" hidden><small>Slow motion · Example prompt</small><p>Play the selected section at 25% speed through the center mark, then resume normal speed. Choose frame interpolation for the available footage.</p></div><div data-answer="freeze-frame" class="answer" hidden><small>Freeze frame · Example prompt</small><p>Hold the frame where the ball reaches the center mark for 0.7 s, then resume the action from that point.</p></div></div>
+<p class="ex">Adobe’s frame-hold exercise freezes part of a clip before movement resumes. <a href="https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/freeze-a-frame-for-a-portion-of-a-clip-using-time-remapping.html">Publisher example</a></p></section>
+<section id="caption-reveal" aria-label="Text reveals">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/caption-reveal.gif" alt="Make the words appear as we go. A: Letter by letter. B: One whole word at a time. Both captions finish with the same line.">
+
+<p class="question">Should individual letters type on, or should each whole word arrive together?</p><div class="picks"><button type="button" class="pick" data-choice="typewriter" aria-pressed="false">A · Letter by letter</button><button type="button" class="pick" data-choice="word-reveal" aria-pressed="false">B · One whole word at a time</button></div>
+<div aria-live="polite"><div data-answer="typewriter" class="answer" hidden><small>Typewriter reveal · Example prompt</small><p>Reveal “Take it slow” one character at a time across 1.2 s. Anchor the full text block so the letters stay in place.</p></div><div data-answer="word-reveal" class="answer" hidden><small>Word-by-word reveal · Example prompt</small><p>Reveal “Take”, then “it”, then “slow” on successive beats. Keep earlier words visible and reserve space for the whole line.</p></div></div>
+<p class="ex">Adobe’s range selector can address characters or whole words. Look for “Units and Based On.” <a href="https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html">Publisher example</a></p></section>
+<section id="music-level" aria-label="Audio levels">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/music-level.gif" alt="Get the music out of the way here. A: Dip and come back. B: Fade to silence. Follow the music level across the cue.">
+<details><summary>Listen to A, then B</summary><video preload="none" controls src="skills/video-vocab/assets/music-level.mp4" aria-label="Audio levels audio comparison">Listen to <a href="skills/video-vocab/assets/music-level.mp4">the audio demonstration</a>.</video></details>
+<p class="question">Should the music return after the foreground cue, or disappear for the rest of the scene?</p><div class="picks"><button type="button" class="pick" data-choice="ducking" aria-pressed="false">A · Dip and come back</button><button type="button" class="pick" data-choice="fade-out" aria-pressed="false">B · Fade to silence</button></div>
+<div aria-live="polite"><div data-answer="ducking" class="answer" hidden><small>Audio ducking · Example prompt</small><p>Under the line of dialogue, lower the music by 12 dB as a starting point. Recover over 0.25 s once the line ends. Listen at the intended playback volume.</p></div><div data-answer="fade-out" class="answer" hidden><small>Audio fade-out · Example prompt</small><p>Fade the music to silence across 0.7 s at the cue and leave it silent for the rest of this scene.</p></div></div>
+<p class="ex">Adobe shows how to place and adjust the keyframes that lower music under a foreground track. <a href="https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html">Publisher example</a></p></section>
+<section id="flat-pan-parallax" aria-label="Layered product motion">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/flat-pan-parallax.gif" alt="Give this product still some movement. A: Move the whole still together. B: Move the layers at different speeds. Watch the plant slide past the bottle and the disk behind it.">
+<p class="question">Should the whole still slide together, or should the foreground move faster so it feels layered?</p><div class="picks"><button type="button" class="pick" data-choice="flat-pan" aria-pressed="false">A · Move the whole still together</button><button type="button" class="pick" data-choice="parallax" aria-pressed="false">B · Move the layers at different speeds</button></div>
+<div aria-live="polite"><div data-answer="flat-pan" class="answer" hidden><small>Flat pan · Example prompt</small><p>Slide the full product still left 52 px over one second. Keep the plant, bottle, and background locked together.</p></div><div data-answer="parallax" class="answer" hidden><small>2.5D parallax · Example prompt</small><p>Separate the plant, bottle, and backdrop. Over one second, move them left by 104 px, 52 px, and 15 px respectively.</p></div></div>
+<p class="ex">Motif Motion shows how moving flat artwork at different speeds can suggest depth. <a href="https://motifmotion.com/animation-styles-guide">Publisher example</a></p></section>
+<section id="hidden-cut" aria-label="Hiding a cut with movement">
+<img class="preview" width="800" height="312" src="skills/video-vocab/assets/hidden-cut.gif" alt="Make this cut disappear in the motion. A: Let an object cover the cut. B: Carry the cut through motion blur. Watch what fills the frame when the setup becomes the result.">
+<p class="question">Should an object cross the lens to hide the cut, or should a fast blur carry us into the next shot?</p><div class="picks"><button type="button" class="pick" data-choice="foreground-wipe" aria-pressed="false">A · Let an object cover the cut</button><button type="button" class="pick" data-choice="whip-pan" aria-pressed="false">B · Carry the cut through motion blur</button></div>
+<div aria-live="polite"><div data-answer="foreground-wipe" class="answer" hidden><small>Foreground wipe · Example prompt</small><p>Let a dark package pass right to left close to the lens. Cut from setup to result while it covers the entire view.</p></div><div data-answer="whip-pan" class="answer" hidden><small>Whip-pan transition · Example prompt</small><p>Whip right out of the setup and match the rightward pan into the result. Cut where lateral motion blur is strongest.</p></div></div>
+<p class="ex">How To Film School explains how a foreground object can fill the frame and conceal the edit. <a href="https://howtofilmschool.com/dictionary/foreground-wipe/">Publisher example</a></p></section>
+</div></div></main>
+<script>
+const groups = [...document.querySelectorAll('section')];
+const links = [...document.querySelectorAll('nav a')];
+function activate() {
+  const group = groups.find(g => '#' + g.id === location.hash) || groups[0];
+  for (const item of groups) {
+    item.hidden = item !== group;
+    if (item.hidden) item.querySelector('video')?.pause();
+  }
+  for (const link of links) {
+    if (link.hash === '#' + group.id) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+}
+for (const link of links) link.addEventListener('click', event => {
+  event.preventDefault();
+  history.pushState(null, '', link.hash);
+  activate();
+});
+window.addEventListener('popstate',activate);
+window.addEventListener('hashchange',activate);
+for (const group of groups) group.addEventListener('click', event => {
+  const selected = event.target.closest('button[data-choice]');
+  if (!selected) return;
+  for (const button of group.querySelectorAll('button')) button.setAttribute('aria-pressed',String(button === selected));
+  for (const answer of group.querySelectorAll('[data-answer]')) answer.hidden = answer.dataset.answer !== selected.dataset.choice;
+});
+activate();
+</script></body></html>

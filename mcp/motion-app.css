@@ -1,0 +1,106 @@
+/* The host owns navigation. Only the selected studies need to be in this view. */
+body.embedded {
+  background: #fff;
+  color: #18181a;
+  min-height: 0;
+  height: auto;
+  margin: 0;
+  --rail: 0px;
+  --head: 0px;
+  padding: 0;
+}
+.embedded header,
+.embedded #drawer,
+.embedded #veil,
+.embedded #reel:disabled,
+.embedded #save,
+.embedded #share,
+.embedded .divider,
+.embedded #copy-intent,
+.embedded #source-tab,
+.embedded.loading main,
+.embedded:not(.loading) #app-state,
+.embedded.focus #choice,
+.embedded.focus #motion-picks {
+  display: none !important;
+}
+.embedded main {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 12px;
+  overflow: hidden;
+}
+.embedded .studio {
+  width: 100%;
+  max-width: none;
+}
+.embedded h1 {
+  font-size: clamp(25px, 4vw, 38px);
+}
+.embedded #description {
+  margin: 8px 0 14px;
+  font-size: 15px;
+}
+.embedded:not(.focus) .visual {
+  height: clamp(202px, 49vw, 340px);
+}
+.embedded .tabs {
+  grid-template-columns: repeat(3, 1fr);
+}
+.embedded #copy {
+  margin-left: auto;
+}
+#app-state,
+#choice-status {
+  color: #58585f;
+  font-size: 14px;
+  padding: 4px 0;
+  overflow-wrap: anywhere;
+}
+#choice {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  order: 3;
+  margin-top: 14px;
+}
+#motion-picks {
+  width: 100%;
+  margin: 0;
+  height: auto;
+  max-width: 100%;
+  display: flex;
+  gap: 6px;
+  justify-content: flex-start;
+  overflow: auto;
+  padding: 3px 0 14px;
+}
+#motion-picks button {
+  border-radius: 9px;
+  height: auto;
+  background: #f1f1f3;
+  min-height: 34px;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  padding: 0 10px;
+  font-size: 13px;
+}
+#motion-picks button[aria-pressed='true'] {
+  background: #ffefe6;
+  color: #9e3410;
+  border-color: #ffa788;
+}
+#motion-picks button:after {
+  display: none !important;
+}
+.embedded .transport {
+  min-width: 0;
+}
+@media (max-width: 380px) {
+  .embedded .tabs button {
+    padding: 0 4px;
+    font-size: 13px;
+  }
+}

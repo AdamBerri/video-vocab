@@ -1,0 +1,199 @@
+{
+  "questions": {
+    "hype": {
+      "type": "noul",
+      "instructions": "Is this specifically useful as a featured creative choice in a high-energy product launch or tech hype video? Require a clear kinetic hook, a rhythmic punctuation, a strong product reveal, a bold type move, a forceful camera move or an edit transition that builds momentum. Exclude generic production vocabulary, ads strategy, troubleshooting, deliverables, basic tone controls and static decoration."
+    },
+    "demo": {
+      "type": "noul",
+      "instructions": "Could a viewer see or hear this technique clearly in ONE three-second launch shot or edit, without having to see it compared with a second variant?"
+    }
+  },
+  "thresholds": {
+    "hype": 0.8,
+    "demo": 0.76
+  },
+  "results": [
+    {
+      "id": "speed-ramp",
+      "name": "Speed ramp",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.79,
+        "demo": 0.87
+      },
+      "eligible": false,
+      "request": "843baa2c4d839a41d84bd66311b9442b324f357c4a28f71917b09c3c10d6648a",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 54,
+        "watch": "The reflections turn into streaks at peak speed."
+      }
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "Kinetic typography",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.58,
+        "demo": 0.81
+      },
+      "eligible": false,
+      "request": "2f8bdc82b6af534223005a001ee5128f8c81b24923316d20c56734c4bd11e01f",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 72,
+        "watch": "SILENCE moves in from the right as the last hit lands."
+      }
+    },
+    {
+      "id": "graphic-match-cut",
+      "name": "Graphic match cut",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.76,
+        "demo": 0.85
+      },
+      "eligible": false,
+      "request": "9a7aa27e0ae4383fcb00c0ab0a73b478af2350d84409844994857239a41ab38d",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 61,
+        "watch": "Step back one frame to compare the two outlines."
+      }
+    },
+    {
+      "id": "whip-zoom",
+      "name": "Whip zoom",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.8,
+        "demo": 0.86
+      },
+      "eligible": true,
+      "request": "0f7d40a2b999ca5b771c7dd22980f50ef7f9e8c4c9652d9f25bdc3a932aadded",
+      "decision": "accepted"
+    },
+    {
+      "id": "whip-pan-transition",
+      "name": "Whip-pan transition",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.91,
+        "demo": 0.69
+      },
+      "eligible": false,
+      "request": "2dde9847a92c17c16a8b099a00e2dbd4ce794b2bba8ae47670da631922753546",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 66,
+        "watch": "The title and the player travel in the same direction."
+      }
+    },
+    {
+      "id": "animated-wordmark",
+      "name": "Animated wordmark",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.82,
+        "demo": 0.89
+      },
+      "eligible": true,
+      "request": "f6395036e0874836b655e9aac141fc1b632ec52647839178d6672695f96ae5fc",
+      "decision": "accepted"
+    },
+    {
+      "id": "impact-frame",
+      "name": "Impact frame",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.76,
+        "demo": 0.88
+      },
+      "eligible": false,
+      "request": "08830d023b7e2ea774665f525cb9d57380f9b3f4fcbae20987602805563aaa7e",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 56,
+        "watch": "The inverse silhouette lasts exactly one frame."
+      }
+    },
+    {
+      "id": "text-knock-out",
+      "name": "Text knock-out",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.74,
+        "demo": 0.89
+      },
+      "eligible": false,
+      "request": "b9d9e10f41fe59ce7dcb50df160521a0bbb725fa8dda6fc5336428120a1894e8",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 73,
+        "watch": "Only the image inside the letters moves."
+      }
+    },
+    {
+      "id": "cut-to-the-beat",
+      "name": "Cut to the beat",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.86,
+        "demo": 0.75
+      },
+      "eligible": false,
+      "request": "78050ce7045bc5e77967f00596ecbd6f818aef134a540f2966a382d69643de7c",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 90,
+        "watch": "Each cut lands 30 frames after the last one."
+      }
+    },
+    {
+      "id": "exploded-view",
+      "name": "Exploded view",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.67,
+        "demo": 0.76
+      },
+      "eligible": false,
+      "request": "ad0b383a1251d1ca66d3c80a78230fb346d220608d36fb7ce7d680e509534547",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 99,
+        "watch": "Follow the orange play button back to its slot on the faceplate."
+      }
+    },
+    {
+      "id": "light-sweep",
+      "name": "Light sweep",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.56,
+        "demo": 0.81
+      },
+      "eligible": false,
+      "request": "34a8288610cc9e23874aad341d9b86ae4f83b11bd58587fd476099a1cb4a662b",
+      "decision": "editorial",
+      "editorialEvidence": {
+        "frame": 84,
+        "watch": "The moving reflection picks out the dial texture."
+      }
+    },
+    {
+      "id": "riser",
+      "name": "Riser",
+      "model": "jev-1.14.0",
+      "scores": {
+        "hype": 0.83,
+        "demo": 0.86
+      },
+      "eligible": true,
+      "request": "0474b281e82440f5d4905bd0b5032964e98117a635715d390fe70141c8181e75",
+      "decision": "accepted"
+    }
+  ],
+  "selection": "Jev evaluated descriptions and proposed shots before rendering. Scores are model probabilities, not a rating of the finished videos. Editorial review after rendering determined inclusion."
+}

@@ -1,0 +1,1558 @@
+{
+  "method": {
+    "first": {
+      "type": "noul",
+      "instructions": "Does the first proposed demo directly demonstrate the core motion the editor requests? A matching noun alone is insufficient. Reward correspondence in the visible mechanism and the outcome. A different example subject is fine where the action transfers. If a query is unrelated to motion design, reward an empty result."
+    },
+    "any": {
+      "type": "noul",
+      "instructions": "Would an editor find at least one directly applicable and visually appropriate technique among these results for the described motion? Ignore the order. If the request is unrelated to creative motion, an empty list is appropriate."
+    }
+  },
+  "threshold": 0.75,
+  "summary": {
+    "cases": 105,
+    "positive": 100,
+    "top1": 100,
+    "top3": 100,
+    "empty": 5,
+    "missed": []
+  },
+  "rows": [
+    {
+      "query": "keep the speaker sharp while the room stretches",
+      "expected": [
+        "dolly-zoom"
+      ],
+      "found": [
+        "dolly-zoom"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.94,
+      "anyOfThree": 0.97
+    },
+    {
+      "query": "move focus from the foreground to the person behind",
+      "expected": [
+        "rack-focus"
+      ],
+      "found": [
+        "rack-focus"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.9,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "make a still picture feel like the camera slides past the trees",
+      "expected": [
+        "parallax"
+      ],
+      "found": [
+        "parallax"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.82,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "make the whole frame feel handheld on impact",
+      "expected": [
+        "camera-shake"
+      ],
+      "found": [
+        "camera-shake",
+        "impact-frame"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.91,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "speed the middle up then let the landing breathe",
+      "expected": [
+        "speed-ramp"
+      ],
+      "found": [
+        "speed-ramp"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.7,
+      "anyOfThree": 0.87
+    },
+    {
+      "query": "give me a single bright frame on the downbeat",
+      "expected": [
+        "impact-frame"
+      ],
+      "found": [
+        "impact-frame"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.56,
+      "anyOfThree": 0.79
+    },
+    {
+      "query": "Slam into the title really fast",
+      "expected": [
+        "zoom-in",
+        "kinetic-typography"
+      ],
+      "found": [
+        "zoom-in",
+        "kinetic-typography"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.69,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "the text should land word by word to a drum beat",
+      "expected": [
+        "kinetic-typography"
+      ],
+      "found": [
+        "kinetic-typography",
+        "type-cylinder",
+        "per-line-reveal"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.72,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "bring the headline in one letter after another",
+      "expected": [
+        "per-character-animation"
+      ],
+      "found": [
+        "per-character-animation",
+        "per-line-reveal",
+        "tracking"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.84,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "write the headline as if someone typed it",
+      "expected": [
+        "typewriter-reveal"
+      ],
+      "found": [
+        "typewriter-reveal",
+        "write-on"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "make the letters pull apart horizontally",
+      "expected": [
+        "tracking"
+      ],
+      "found": [
+        "tracking",
+        "exploded-view",
+        "logo-shutter"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.9,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "wrap words around a spinning cylinder",
+      "expected": [
+        "type-cylinder"
+      ],
+      "found": [
+        "type-cylinder",
+        "can-spin"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "Go through the hole in a letter to the next scene",
+      "expected": [
+        "type-portal"
+      ],
+      "found": [
+        "type-portal",
+        "zoom-cut",
+        "film-burn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.67,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "let a video play inside bold text",
+      "expected": [
+        "text-knock-out"
+      ],
+      "found": [
+        "text-knock-out",
+        "magnetic-type",
+        "type-portal"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "make the price tick over like a mechanical counter",
+      "expected": [
+        "odometer"
+      ],
+      "found": [
+        "odometer",
+        "flip-clock"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.58,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "the whole word should turn into dust",
+      "expected": [
+        "particle-breakup"
+      ],
+      "found": [
+        "particle-breakup",
+        "magnetic-type",
+        "speech-to-transcript"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.64,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "swirl little sparks around a dark center",
+      "expected": [
+        "particle-vortex"
+      ],
+      "found": [
+        "particle-vortex"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.91,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "the letters should build from specks",
+      "expected": [
+        "magnetic-type"
+      ],
+      "found": [
+        "magnetic-type"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.88,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "small lights connected like a star map",
+      "expected": [
+        "constellation"
+      ],
+      "found": [
+        "constellation",
+        "route-trace"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.63,
+      "anyOfThree": 0.8
+    },
+    {
+      "query": "turn my music into a pulsing circular waveform",
+      "expected": [
+        "spectrum"
+      ],
+      "found": [
+        "spectrum",
+        "speech-to-transcript"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.71,
+      "anyOfThree": 0.9
+    },
+    {
+      "query": "make the logo come apart in little square pixels",
+      "expected": [
+        "pixel-scatter",
+        "tile-logo"
+      ],
+      "found": [
+        "pixel-scatter",
+        "tile-logo"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "Split the red and blue edges of a photo",
+      "expected": [
+        "channel-split"
+      ],
+      "found": [
+        "channel-split"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.85,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "I want to see a smear when I pan into the next clip",
+      "expected": [
+        "whip-pan-transition"
+      ],
+      "found": [
+        "whip-pan-transition",
+        "motion-trail"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.7,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "use the same circle to transition between two shots",
+      "expected": [
+        "graphic-match-cut"
+      ],
+      "found": [
+        "graphic-match-cut",
+        "split-compare"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.82,
+      "anyOfThree": 0.9
+    },
+    {
+      "query": "hide a cut behind something passing the camera",
+      "expected": [
+        "foreground-wipe"
+      ],
+      "found": [
+        "foreground-wipe",
+        "zoom-cut"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.97
+    },
+    {
+      "query": "reveal the new picture like turning a page",
+      "expected": [
+        "page-curl"
+      ],
+      "found": [
+        "page-curl",
+        "tile-flip",
+        "push-transition"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.85,
+      "anyOfThree": 0.97
+    },
+    {
+      "query": "a straight glint should move across the product",
+      "expected": [
+        "light-sweep"
+      ],
+      "found": [
+        "light-sweep",
+        "swatch-switch",
+        "phone-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "I want the lights to flicker on like a bar sign",
+      "expected": [
+        "neon"
+      ],
+      "found": [
+        "neon"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "give the surface dancing reflections like at a swimming pool",
+      "expected": [
+        "caustics"
+      ],
+      "found": [
+        "caustics"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.75,
+      "anyOfThree": 0.82
+    },
+    {
+      "query": "move one small preview up into a detailed view",
+      "expected": [
+        "shared-element"
+      ],
+      "found": [
+        "shared-element",
+        "pull-back",
+        "exploded-view"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "make a pointer enlarge what passes underneath it",
+      "expected": [
+        "cursor-magnifier"
+      ],
+      "found": [
+        "cursor-magnifier"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.9
+    },
+    {
+      "query": "the submit control should become a tick",
+      "expected": [
+        "button-morph"
+      ],
+      "found": [
+        "button-morph",
+        "dial-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.77,
+      "anyOfThree": 0.87
+    },
+    {
+      "query": "move a deck of cards out into rows",
+      "expected": [
+        "grid-fan"
+      ],
+      "found": [
+        "grid-fan",
+        "card-stack"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "turn audio into captions while it plays",
+      "expected": [
+        "speech-to-transcript"
+      ],
+      "found": [
+        "speech-to-transcript",
+        "dial-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.81,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "my 3D parts should separate so we can see inside",
+      "expected": [
+        "exploded-view",
+        "lens-stack"
+      ],
+      "found": [
+        "exploded-view",
+        "lens-stack",
+        "nested-cubes"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "I want a model of the DNA twisting",
+      "expected": [
+        "double-helix"
+      ],
+      "found": [
+        "double-helix"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.84,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "make each icon start a little later than the previous one",
+      "expected": [
+        "stagger"
+      ],
+      "found": [
+        "stagger"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.63,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "have it go past the end point and spring back",
+      "expected": [
+        "elastic"
+      ],
+      "found": [
+        "elastic"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.88,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "pull back before a leap",
+      "expected": [
+        "anticipation"
+      ],
+      "found": [
+        "anticipation",
+        "pull-back"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.9
+    },
+    {
+      "query": "give my still an old newspaper dot texture",
+      "expected": [
+        "halftone"
+      ],
+      "found": [
+        "halftone"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.24,
+      "anyOfThree": 0.75
+    },
+    {
+      "query": "show a copper donut with fins rolling inside out",
+      "expected": [
+        "pleated-halo"
+      ],
+      "found": [
+        "pleated-halo"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.63,
+      "anyOfThree": 0.73
+    },
+    {
+      "query": "I want a flag made of silky purple fabric in wind",
+      "expected": [
+        "silk-wave"
+      ],
+      "found": [
+        "silk-wave"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.81
+    },
+    {
+      "query": "distort a word through reeded glass",
+      "expected": [
+        "glass-ribs"
+      ],
+      "found": [
+        "glass-ribs",
+        "fisheye",
+        "light-caustic"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "fold a shiny printed sheet in half",
+      "expected": [
+        "foil-fold"
+      ],
+      "found": [
+        "foil-fold",
+        "accordion",
+        "halftone"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.44,
+      "anyOfThree": 0.69
+    },
+    {
+      "query": "thin oil slick rainbow on a bubble",
+      "expected": [
+        "soap-film"
+      ],
+      "found": [
+        "soap-film"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.85,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "let blue paint curl through water",
+      "expected": [
+        "ink-plume"
+      ],
+      "found": [
+        "ink-plume",
+        "page-curl",
+        "ripple"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.89,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "bend reflections on a blob of mercury",
+      "expected": [
+        "liquid-metal"
+      ],
+      "found": [
+        "liquid-metal"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "flatten a ball with a heavy weight",
+      "expected": [
+        "clay-press"
+      ],
+      "found": [
+        "clay-press",
+        "tether-ball",
+        "bounce"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.81,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "rip the poster to see the next title",
+      "expected": [
+        "paper-rip"
+      ],
+      "found": [
+        "paper-rip",
+        "freeze-poster"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.93,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "a finger drawing in fine warm grains",
+      "expected": [
+        "sand-trace"
+      ],
+      "found": [
+        "sand-trace",
+        "hourglass"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "construct our brand mark using guidelines",
+      "expected": [
+        "grid-lockup"
+      ],
+      "found": [
+        "grid-lockup",
+        "dot-to-word",
+        "tile-logo"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.81
+    },
+    {
+      "query": "draw a monogram from a single strip",
+      "expected": [
+        "loop-monogram"
+      ],
+      "found": [
+        "loop-monogram",
+        "mobius",
+        "slice-relay"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.6,
+      "anyOfThree": 0.71
+    },
+    {
+      "query": "a seal hits the page and stays in ink",
+      "expected": [
+        "stamp-mark"
+      ],
+      "found": [
+        "stamp-mark",
+        "halftone",
+        "page-curl"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "animate the dot in the company name",
+      "expected": [
+        "dot-to-word"
+      ],
+      "found": [
+        "dot-to-word"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.81,
+      "anyOfThree": 0.86
+    },
+    {
+      "query": "let the icon appear in the gap between two pieces",
+      "expected": [
+        "negative-space"
+      ],
+      "found": [
+        "negative-space",
+        "spark-construction",
+        "stagger"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.75,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "the outline should draw before the logo gets filled in",
+      "expected": [
+        "outline-fill"
+      ],
+      "found": [
+        "outline-fill"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.82,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "make this chart feel faster",
+      "expected": [
+        "line-chase",
+        "bar-race",
+        "speed-gauge"
+      ],
+      "found": [
+        "line-chase",
+        "bar-race",
+        "donut-build"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "two ranked bars swapping who is ahead",
+      "expected": [
+        "bar-race"
+      ],
+      "found": [
+        "bar-race"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.87,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "make the dollar value follow the tip of the graph",
+      "expected": [
+        "line-chase"
+      ],
+      "found": [
+        "line-chase",
+        "follow-through",
+        "bar-race"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.9,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "pie chart that counts toward one hundred percent",
+      "expected": [
+        "donut-build"
+      ],
+      "found": [
+        "donut-build",
+        "number-proof"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.76,
+      "anyOfThree": 0.76
+    },
+    {
+      "query": "show a trip between pins on a map",
+      "expected": [
+        "route-trace"
+      ],
+      "found": [
+        "route-trace",
+        "annotation-pins",
+        "flow-map"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "data points should settle near a diagonal trend",
+      "expected": [
+        "scatter-fit"
+      ],
+      "found": [
+        "scatter-fit"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.72,
+      "anyOfThree": 0.78
+    },
+    {
+      "query": "show where traffic splits like a sankey",
+      "expected": [
+        "flow-map"
+      ],
+      "found": [
+        "flow-map"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.75,
+      "anyOfThree": 0.82
+    },
+    {
+      "query": "a needle moves on a dashboard",
+      "expected": [
+        "speed-gauge"
+      ],
+      "found": [
+        "speed-gauge"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "show hot spots passing through a grid",
+      "expected": [
+        "heatmap"
+      ],
+      "found": [
+        "heatmap"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.85
+    },
+    {
+      "query": "end on a giant percent with an underline",
+      "expected": [
+        "number-proof"
+      ],
+      "found": [
+        "number-proof"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.72,
+      "anyOfThree": 0.74
+    },
+    {
+      "query": "a talking AI made of glowing waves",
+      "expected": [
+        "harmonic-orb"
+      ],
+      "found": [
+        "harmonic-orb",
+        "caustics"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.72,
+      "anyOfThree": 0.79
+    },
+    {
+      "query": "use a moving pencil to trace a spirograph",
+      "expected": [
+        "rosette-trace"
+      ],
+      "found": [
+        "rosette-trace"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "colored polygons change as dots float around",
+      "expected": [
+        "cell-mosaic"
+      ],
+      "found": [
+        "cell-mosaic",
+        "swatch-switch",
+        "snow-globe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.94,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "a retro ride over neon wire mountains",
+      "expected": [
+        "dune-mesh"
+      ],
+      "found": [
+        "dune-mesh"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.86,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "have little twigs sprout from larger branches",
+      "expected": [
+        "branch-growth"
+      ],
+      "found": [
+        "branch-growth",
+        "flow-map"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.87
+    },
+    {
+      "query": "the camera goes through rooms forever",
+      "expected": [
+        "recursive-door"
+      ],
+      "found": [
+        "recursive-door",
+        "dolly-zoom",
+        "zoom-cut"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.8,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "turn a device so the screen ends facing me",
+      "expected": [
+        "phone-turn",
+        "laptop-open"
+      ],
+      "found": [
+        "phone-turn",
+        "dial-turn",
+        "laptop-open"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.85,
+      "anyOfThree": 0.91
+    },
+    {
+      "query": "show keyboard keys being pressed in order",
+      "expected": [
+        "key-travel"
+      ],
+      "found": [
+        "key-travel",
+        "command-palette"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.69,
+      "anyOfThree": 0.75
+    },
+    {
+      "query": "spin a soda label around the packaging",
+      "expected": [
+        "can-spin"
+      ],
+      "found": [
+        "can-spin"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "open a computer on a table",
+      "expected": [
+        "laptop-open"
+      ],
+      "found": [
+        "laptop-open"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "click through the settings on a volume knob",
+      "expected": [
+        "dial-turn"
+      ],
+      "found": [
+        "dial-turn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "do a premium unboxing shot with the lid lifting",
+      "expected": [
+        "package-lift"
+      ],
+      "found": [
+        "package-lift"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "let me see the next color of the headphones",
+      "expected": [
+        "swatch-switch"
+      ],
+      "found": [
+        "swatch-switch",
+        "radial-color-wipe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.5,
+      "anyOfThree": 0.57
+    },
+    {
+      "query": "pull a camera lens apart to see the glass",
+      "expected": [
+        "lens-stack"
+      ],
+      "found": [
+        "lens-stack",
+        "bokeh",
+        "iris-pull"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.93,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "show a search field narrowing a list as I type",
+      "expected": [
+        "search-filter"
+      ],
+      "found": [
+        "search-filter",
+        "progressive-funnel"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.93,
+      "anyOfThree": 0.94
+    },
+    {
+      "query": "hit a keyboard shortcut to show a menu of actions",
+      "expected": [
+        "command-palette"
+      ],
+      "found": [
+        "command-palette"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.84,
+      "anyOfThree": 0.84
+    },
+    {
+      "query": "drag a task from one column to the next",
+      "expected": [
+        "kanban-drop"
+      ],
+      "found": [
+        "kanban-drop"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.71,
+      "anyOfThree": 0.78
+    },
+    {
+      "query": "make it obvious what lines changed in this file",
+      "expected": [
+        "diff-view"
+      ],
+      "found": [
+        "diff-view"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.74,
+      "anyOfThree": 0.59
+    },
+    {
+      "query": "fit an event into a free time slot",
+      "expected": [
+        "calendar-snap"
+      ],
+      "found": [
+        "calendar-snap"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.81
+    },
+    {
+      "query": "illustrate how two people edit at once",
+      "expected": [
+        "multiplayer"
+      ],
+      "found": [
+        "multiplayer"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.78,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "get a kaleidoscope effect from reflections",
+      "expected": [
+        "kaleidoscope"
+      ],
+      "found": [
+        "kaleidoscope"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "soft out of focus city lights",
+      "expected": [
+        "bokeh"
+      ],
+      "found": [
+        "bokeh"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.88,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "make bands of shadow move like window blinds",
+      "expected": [
+        "blind-shadow"
+      ],
+      "found": [
+        "blind-shadow",
+        "shutters"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.81,
+      "anyOfThree": 0.88
+    },
+    {
+      "query": "let vehicle lights streak at night",
+      "expected": [
+        "long-exposure"
+      ],
+      "found": [
+        "long-exposure",
+        "bokeh"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.93,
+      "anyOfThree": 0.98
+    },
+    {
+      "query": "have two toothed wheels drive each other",
+      "expected": [
+        "gear-mesh"
+      ],
+      "found": [
+        "gear-mesh",
+        "crank-slider"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.83,
+      "anyOfThree": 0.95
+    },
+    {
+      "query": "old mechanical numbers flipping down",
+      "expected": [
+        "flip-clock"
+      ],
+      "found": [
+        "flip-clock"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.94,
+      "anyOfThree": 0.96
+    },
+    {
+      "query": "show a concertina platform lifting something",
+      "expected": [
+        "scissor-lift"
+      ],
+      "found": [
+        "scissor-lift"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.82
+    },
+    {
+      "query": "sand falling through an hour glass",
+      "expected": [
+        "hourglass"
+      ],
+      "found": [
+        "hourglass"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.91,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "send ripples down a guitar string",
+      "expected": [
+        "pluck-string"
+      ],
+      "found": [
+        "pluck-string"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.91,
+      "anyOfThree": 0.92
+    },
+    {
+      "query": "a ball pushes the first tile and they all knock each other over",
+      "expected": [
+        "domino-run"
+      ],
+      "found": [
+        "domino-run"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.67,
+      "anyOfThree": 0.93
+    },
+    {
+      "query": "two colored balls bump and exchange velocities",
+      "expected": [
+        "elastic-hit"
+      ],
+      "found": [
+        "elastic-hit",
+        "radial-color-wipe"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.79,
+      "anyOfThree": 0.89
+    },
+    {
+      "query": "hide a scene change with a damaged film burn",
+      "expected": [
+        "film-burn"
+      ],
+      "found": [
+        "film-burn"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.5,
+      "anyOfThree": 0.5
+    },
+    {
+      "query": "keep movement going over a cut",
+      "expected": [
+        "match-action"
+      ],
+      "found": [
+        "match-action",
+        "foreground-wipe",
+        "graphic-match-cut"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.92,
+      "anyOfThree": 0.97
+    },
+    {
+      "query": "let a reel jump vertically to the next frame",
+      "expected": [
+        "film-advance"
+      ],
+      "found": [
+        "film-advance"
+      ],
+      "rank": 1,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.8,
+      "anyOfThree": 0.83
+    },
+    {
+      "query": "zzqxktv33 heliotrope",
+      "expected": [],
+      "found": [],
+      "rank": 0,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.11,
+      "anyOfThree": 0.1
+    },
+    {
+      "query": "how do I bake sourdough",
+      "expected": [],
+      "found": [],
+      "rank": 0,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.12,
+      "anyOfThree": 0.14
+    },
+    {
+      "query": "calculate the square root of 529",
+      "expected": [],
+      "found": [],
+      "rank": 0,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.17,
+      "anyOfThree": 0.42
+    },
+    {
+      "query": "when is the next eclipse in London",
+      "expected": [],
+      "found": [],
+      "rank": 0,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.29,
+      "anyOfThree": 0.2
+    },
+    {
+      "query": "schedule a dentist appointment",
+      "expected": [],
+      "found": [],
+      "rank": 0,
+      "passed": true,
+      "model": "jev-1.14.0",
+      "first": 0.13,
+      "anyOfThree": 0.18
+    }
+  ]
+}

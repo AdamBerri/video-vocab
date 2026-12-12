@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "pleated-halo",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "grid-lockup",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "harmonic-orb",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "bar-race",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "phone-turn",
+    "phases": 12,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "command-palette",
+    "phases": 11,
+    "controls": 3,
+    "unique": 3
+  },
+  {
+    "id": "kaleidoscope",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "gear-mesh",
+    "phases": 12,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "domino-run",
+    "phases": 11,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "match-action",
+    "phases": 11,
+    "controls": 3,
+    "unique": 3
+  },
+  {
+    "id": "silk-wave",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "spark-construction",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "rosette-trace",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "line-chase",
+    "phases": 10,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "key-travel",
+    "phases": 10,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "search-filter",
+    "phases": 9,
+    "controls": 6,
+    "unique": 3
+  },
+  {
+    "id": "moire",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "flip-clock",
+    "phases": 7,
+    "controls": 4,
+    "unique": 3
+  },
+  {
+    "id": "pluck-string",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "film-burn",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "glass-ribs",
+    "phases": 11,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "loop-monogram",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "sunflower",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "donut-build",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "can-spin",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "kanban-drop",
+    "phases": 9,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "bokeh",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "scissor-lift",
+    "phases": 10,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "elastic-hit",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "film-advance",
+    "phases": 11,
+    "controls": 1,
+    "unique": 3
+  },
+  {
+    "id": "foil-fold",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "stamp-mark",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "cell-mosaic",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "route-trace",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "laptop-open",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "diff-view",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "long-exposure",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "crank-slider",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "hourglass",
+    "phases": 11,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "slice-relay",
+    "phases": 12,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "soap-film",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "logo-shutter",
+    "phases": 12,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "magnet-lines",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "scatter-fit",
+    "phases": 9,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "dial-turn",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "calendar-snap",
+    "phases": 10,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "blind-shadow",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "belt-feed",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "orbit-slingshot",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "smash-cut",
+    "phases": 11,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "ink-plume",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "dot-to-word",
+    "phases": 11,
+    "controls": 4,
+    "unique": 3
+  },
+  {
+    "id": "dune-mesh",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "flow-map",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "package-lift",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "multiplayer",
+    "phases": 11,
+    "controls": 4,
+    "unique": 3
+  },
+  {
+    "id": "waterline",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "rack-pinion",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "spring-chain",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "freeze-poster",
+    "phases": 10,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "liquid-metal",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "orbit-lock",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "branch-growth",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "speed-gauge",
+    "phases": 10,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "swatch-switch",
+    "phases": 10,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "upload-confirm",
+    "phases": 10,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "mirror-floor",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "pulley",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "buoyancy",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "jump-sequence",
+    "phases": 6,
+    "controls": 3,
+    "unique": 3
+  },
+  {
+    "id": "clay-press",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "outline-fill",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "pendulum-plot",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "heatmap",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "watch-crown",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "timeline-trim",
+    "phases": 10,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "anamorphic",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "click-pen",
+    "phases": 9,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "tether-ball",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "shape-bridge",
+    "phases": 9,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "paper-rip",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "negative-space",
+    "phases": 9,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "recursive-door",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "stacked-bars",
+    "phases": 11,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "lens-stack",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "version-scrub",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "light-caustic",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "fold-bridge",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "cloth-pin",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "zoom-cut",
+    "phases": 7,
+    "controls": 4,
+    "unique": 3
+  },
+  {
+    "id": "sand-trace",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "tile-logo",
+    "phases": 9,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "woven-noise",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "number-proof",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "fabric-tag",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "inbox-zero",
+    "phases": 10,
+    "controls": 6,
+    "unique": 3
+  },
+  {
+    "id": "iris-pull",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "cam-follower",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "jet-arc",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "split-compare",
+    "phases": 11,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "particle-vortex",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "ribbon-knot",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "type-cylinder",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "dolly-zoom",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "cursor-magnifier",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "eclipse",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "gimbal",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "shutters",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "signal-tear",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "anticipation",
+    "phases": 11,
+    "controls": 3,
+    "unique": 3
+  },
+  {
+    "id": "magnetic-type",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "accordion",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "tracking",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "rack-focus",
+    "phases": 9,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "button-morph",
+    "phases": 12,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "prism",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "cradle",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "page-curl",
+    "phases": 11,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "ripple",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "pendulum-wave",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "starburst",
+    "phases": 11,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "metaballs",
+    "phases": 10,
+    "controls": 6,
+    "unique": 3
+  },
+  {
+    "id": "typewriter-reveal",
+    "phases": 8,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "fly-through",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "annotation-pins",
+    "phases": 9,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "light-leak",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "double-helix",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "tile-flip",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "halftone",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "impact-frame",
+    "phases": 10,
+    "controls": 6,
+    "unique": 3
+  },
+  {
+    "id": "current-field",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "bloom",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "outline-echo",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "crane-rise",
+    "phases": 9,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "grid-fan",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "neon",
+    "phases": 10,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "nested-cubes",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "ink-spill",
+    "phases": 8,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "channel-split",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "follow-through",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "snow-globe",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "supershape",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "fisheye",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "message-merge",
+    "phases": 9,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "long-shadow",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "isometric-rise",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "type-portal",
+    "phases": 9,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "time-slice",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "stepped-time",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "constellation",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "mobius",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "camera-shake",
+    "phases": 11,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "code-to-execution",
+    "phases": 9,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "light-path",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "fountain",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "contour-lines",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "speech-to-transcript",
+    "phases": 11,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "caustics",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "warp-speed",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "woven-loop",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "progressive-funnel",
+    "phases": 9,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "spotlight",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "point-cloud",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "shape-relay",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "radial-color-wipe",
+    "phases": 11,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "lens-flare",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "spectrum",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "pinwheel",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "shared-element",
+    "phases": 9,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "light-fan",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "stagger",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "kinetic-typography",
+    "phases": 8,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "revolution",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "motion-trail",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "whip-pan-transition",
+    "phases": 7,
+    "controls": 5,
+    "unique": 3
+  },
+  {
+    "id": "per-character-animation",
+    "phases": 10,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "particle-breakup",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "elastic",
+    "phases": 11,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "foreground-wipe",
+    "phases": 7,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "speed-ramp",
+    "phases": 11,
+    "controls": 10,
+    "unique": 3
+  },
+  {
+    "id": "odometer",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "exploded-view",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "clipping-mask",
+    "phases": 7,
+    "controls": 6,
+    "unique": 3
+  },
+  {
+    "id": "zoom-in",
+    "phases": 11,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "light-sweep",
+    "phases": 10,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "card-stack",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "write-on",
+    "phases": 11,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "graphic-match-cut",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "motion-path",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "pixel-scatter",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "dutch-angle",
+    "phases": 11,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "per-line-reveal",
+    "phases": 10,
+    "controls": 7,
+    "unique": 3
+  },
+  {
+    "id": "bounce",
+    "phases": 11,
+    "controls": 8,
+    "unique": 3
+  },
+  {
+    "id": "push-transition",
+    "phases": 7,
+    "controls": 4,
+    "unique": 3
+  },
+  {
+    "id": "pull-back",
+    "phases": 12,
+    "controls": 9,
+    "unique": 3
+  },
+  {
+    "id": "grouped-motion",
+    "phases": 12,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "perspective-warp",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "polarity-switch",
+    "phases": 7,
+    "controls": 11,
+    "unique": 3
+  },
+  {
+    "id": "parallax",
+    "phases": 10,
+    "controls": 12,
+    "unique": 3
+  },
+  {
+    "id": "text-knock-out",
+    "phases": 12,
+    "controls": 11,
+    "unique": 3
+  }
+]

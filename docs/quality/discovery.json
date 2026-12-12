@@ -1,0 +1,1008 @@
+{
+  "version": "2.1.0",
+  "rubric": {
+    "model": "gemini-decision-1",
+    "weights": {
+      "video": 0.7,
+      "checks": 0.3
+    },
+    "thresholds": {
+      "reviewDimensionBelow": 0.75,
+      "targetComposite": 90,
+      "requireAllActions": true
+    },
+    "questions": {
+      "purpose": "Does the product clearly help someone discover, isolate and learn an animation technique, rather than just watch a film? A clear path into a purpose-built demo counts. Judge the UI, not the production value of the film.",
+      "flow": "Can someone follow the intended task in this recording without guessing their location or losing the result? Judge the visible sequence, the next action and how clearly state changes are communicated.",
+      "readability": "Is the active content legible at this viewport with comfortably sized labels and controls, no clipped text, awkward wraps or obscured actions? Ignore recording compression.",
+      "craft": "Does the UI itself have a distinctive, polished visual identity, careful spacing, hierarchy and balanced proportions worthy of a professional motion design tool? Ignore the attractiveness of third party media.",
+      "response": "Do changes in the UI feel direct, stable and smooth, with timely visual feedback and no disorienting jumps or dead moments? Ignore the green tap indicators and capture framerate.",
+      "delight": "Would an editor likely enjoy exploring more techniques in this specific interface because the interactions and examples feel expressive, satisfying and playful?",
+      "control": "Is there a shopping cart checkout where the user enters a payment card number?"
+    }
+  },
+  "all": {
+    "videos": 24,
+    "checks": 164,
+    "model": 74.17,
+    "composite": 81.92,
+    "maxControl": 0.0651
+  },
+  "byDevice": {
+    "desktop": {
+      "videos": 12,
+      "checks": 82,
+      "model": 77.53,
+      "composite": 84.27,
+      "maxControl": 0.0532
+    },
+    "phone": {
+      "videos": 12,
+      "checks": 82,
+      "model": 70.8,
+      "composite": 79.56,
+      "maxControl": 0.0651
+    }
+  },
+  "rows": [
+    {
+      "id": "desktop-boardlink",
+      "goal": "Customize one animation, save a second and copy a link to both. Reopen the link with empty browser storage and check that both studies keep their own controls.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "portable link with both": true,
+        "two choices without saved data": true,
+        "recipient gets custom refraction": true,
+        "recipient gets second animation": true,
+        "custom value survives return": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-id=\"glass-ribs\"]",
+        "#save",
+        "#entries [data-pin=\"harmonic-orb\"]",
+        "#saved",
+        "#share-saved",
+        "#next",
+        "#previous"
+      ],
+      "sha256": "6c82d8d8ccd93b60926c95846477fd60194ff86ecb4a25450e7d2604c2655cf3",
+      "model": "gemini-decision-1",
+      "usage": 1628,
+      "scores": {
+        "delight": 0.7877,
+        "control": 0.051,
+        "flow": 0.5209,
+        "readability": 0.7504,
+        "purpose": 0.918,
+        "craft": 0.7288,
+        "response": 0.7554
+      },
+      "clipSha": "9ebe516dd9f1d50e448cf95fb81f068bfbef84233223be0821c835d1b85e3151",
+      "video": 74.35,
+      "actions": 100.0,
+      "total": 82.05
+    },
+    {
+      "id": "desktop-collectionshare",
+      "goal": "Save two different animations, copy the pair for an agent and then step between the two saved studies.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "both in order": true,
+        "agent command": true,
+        "second favorite": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-pin=\"glass-ribs\"]",
+        "#entries [data-id=\"pixel-scatter\"]",
+        "#save",
+        "#saved",
+        "#copy-list",
+        "#entries [data-id=\"glass-ribs\"]",
+        "#next"
+      ],
+      "sha256": "241920f1592bf547e7a3027fb7bf0f455a0eb1c585a992fd3178fdcde40c6ff9",
+      "model": "gemini-decision-1",
+      "usage": 1482,
+      "scores": {
+        "purpose": 0.9267,
+        "delight": 0.8449,
+        "flow": 0.8124,
+        "readability": 0.7345,
+        "craft": 0.7397,
+        "control": 0.0404,
+        "response": 0.8405
+      },
+      "clipSha": "3f3400ebed0b932796557f413c9a4a23b487ecdf6db6a2b1d861fcd36f98a423",
+      "video": 81.64,
+      "actions": 100.0,
+      "total": 87.15
+    },
+    {
+      "id": "desktop-discovery",
+      "goal": "Find an original animation on the home page, watch it in isolation and step through two more ideas.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "original demo on arrival": true,
+        "moving": true,
+        "distinct choices": true,
+        "back": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#next",
+        "#next",
+        "#previous"
+      ],
+      "sha256": "17d69bb291f96a75b181c0d622184e835613d1b36fbd73b946deab10c541b063",
+      "model": "gemini-decision-1",
+      "usage": 1147,
+      "scores": {
+        "control": 0.0455,
+        "flow": 0.6826,
+        "craft": 0.7428,
+        "response": 0.8639,
+        "purpose": 0.9205,
+        "readability": 0.8177,
+        "delight": 0.865
+      },
+      "clipSha": "e22c2f89551974c9bbac8d3286d4e889e73e4cdf85d78c26c93842b706fbbe97",
+      "video": 81.54,
+      "actions": 100.0,
+      "total": 87.08
+    },
+    {
+      "id": "desktop-gallery",
+      "goal": "Compare several previews immediately, select three by their artwork and expand the favorite to study one movement.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "moving preview": true,
+        "plays paper-rip": true,
+        "plays harmonic-orb": true,
+        "plays pixel-scatter": true,
+        "isolated": true,
+        "choice kept": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-id=\"paper-rip\"]",
+        "#entries [data-id=\"harmonic-orb\"]",
+        "#entries [data-id=\"pixel-scatter\"]",
+        "#expand",
+        "#exit"
+      ],
+      "sha256": "8fcd968b9d54b0fcf93b287193e9ad17c62b50795502554edb24e9c134073c5c",
+      "model": "gemini-decision-1",
+      "usage": 1347,
+      "scores": {
+        "delight": 0.8688,
+        "purpose": 0.8507,
+        "flow": 0.5429,
+        "readability": 0.7088,
+        "control": 0.0423,
+        "response": 0.7107,
+        "craft": 0.715
+      },
+      "clipSha": "90e388f14d5638a1ce3e74402c85cebc8a95805a11babc3ebf6478db2208a3dc",
+      "video": 73.28,
+      "actions": 100.0,
+      "total": 81.3
+    },
+    {
+      "id": "desktop-github",
+      "goal": "Locate the public GitHub star link, save an individual animation locally and copy its reusable prompt. Leave the repository link available without navigating away.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "star link on arrival": true,
+        "local save distinct": true,
+        "reusable prompt": true,
+        "star link visible while exploring": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-id=\"paper-rip\"]",
+        "#save",
+        "#prompt-tab",
+        "#copy"
+      ],
+      "sha256": "ffb27e599646a8e20a7d3febb75f39ce847d0c2139e116b8f9217a7b489a1bba",
+      "model": "gemini-decision-1",
+      "usage": 1288,
+      "scores": {
+        "control": 0.0325,
+        "craft": 0.7958,
+        "flow": 0.7036,
+        "readability": 0.8048,
+        "response": 0.8382,
+        "delight": 0.8315,
+        "purpose": 0.9485
+      },
+      "clipSha": "bf2e379c855c12fbd76951aa4ba696f93addb3fe45ee10ca2903c0c93c49fb1d",
+      "video": 82.04,
+      "actions": 100.0,
+      "total": 87.43
+    },
+    {
+      "id": "desktop-introduction",
+      "goal": "Let a first visit reveal four examples, then focus on one. Reopen the player and verify that the introduction does not repeat.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "automatic sampler visible": true,
+        "paper follows copper": true,
+        "glass follows paper": true,
+        "orb follows glass": true,
+        "ends on fourth": true,
+        "no history pollution": true,
+        "no repeat": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [],
+      "sha256": "643bff1c6e11a370701676883d81729a2e4babb5f1ec4218fa080370520198b8",
+      "model": "gemini-decision-1",
+      "usage": 1823,
+      "scores": {
+        "flow": 0.7159,
+        "readability": 0.8345,
+        "control": 0.0392,
+        "craft": 0.7269,
+        "purpose": 0.8924,
+        "response": 0.8215,
+        "delight": 0.8462
+      },
+      "clipSha": "b04e4774b60591642123064203ee78bb0a27086c532a1a10780569784873c8ce",
+      "video": 80.62,
+      "actions": 100.0,
+      "total": 86.44
+    },
+    {
+      "id": "desktop-lock",
+      "goal": "On first visit, keep Paper tear looping. Check that it stays selected for a full extra loop, then save it for later.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "automatic sampler visible": true,
+        "paper follows copper": true,
+        "locked": true,
+        "loops the chosen study": true,
+        "kept locked study": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#reel",
+        "#save"
+      ],
+      "sha256": "657d02e924d7a700c117d250b8cd00834fdec5f42f865832e027046d570ce79c",
+      "model": "gemini-decision-1",
+      "usage": 1488,
+      "scores": {
+        "response": 0.7749,
+        "delight": 0.875,
+        "flow": 0.7405,
+        "craft": 0.7659,
+        "readability": 0.8024,
+        "control": 0.0495,
+        "purpose": 0.9038
+      },
+      "clipSha": "8c782a0ac6922ea7fb61c3e9d0323963724a9fb12f3f9f77c927e2c61d6159ef",
+      "video": 81.04,
+      "actions": 100.0,
+      "total": 86.73
+    },
+    {
+      "id": "desktop-more",
+      "goal": "See the next group of previews, explore the whole library and use search to study Soap film.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "scrolled": true,
+        "all 200": true,
+        "chosen": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-id=\"soap-film\"]"
+      ],
+      "sha256": "62abb3e2c42bb9507552cc9fb96f0adac4961f80d0ef9210a3a5a3277a531ebe",
+      "model": "gemini-decision-1",
+      "usage": 1146,
+      "scores": {
+        "flow": 0.7809,
+        "purpose": 0.9151,
+        "delight": 0.8361,
+        "control": 0.0282,
+        "response": 0.8122,
+        "craft": 0.8199,
+        "readability": 0.8036
+      },
+      "clipSha": "af4c9a27e66f14fbe01a0618ee4dc1f19b88f60952b87fe30ff6474a10e53d48",
+      "video": 82.8,
+      "actions": 100.0,
+      "total": 87.96
+    },
+    {
+      "id": "desktop-myreel",
+      "goal": "Pick two previews without interrupting playback. Watch only the saved pair as a reel, pause the second example and return to the first.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "my reel": true,
+        "advanced inside saved": true,
+        "paused here": true,
+        "still in saved": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-pin=\"paper-rip\"]",
+        "#entries [data-pin=\"glass-ribs\"]",
+        "#saved",
+        "#play-saved",
+        "#play",
+        "#previous"
+      ],
+      "sha256": "cc7f22441ab0eae7fed625981f9c874b802e19e03b761a828d59b6a3487c5d7c",
+      "model": "gemini-decision-1",
+      "usage": 1555,
+      "scores": {
+        "delight": 0.8752,
+        "flow": 0.7206,
+        "response": 0.757,
+        "craft": 0.7635,
+        "readability": 0.8115,
+        "purpose": 0.9278,
+        "control": 0.0324
+      },
+      "clipSha": "0a015da3f3142063efeae2eb749e7b36c2c02307d91917dbf4a0567111b72a3c",
+      "video": 80.93,
+      "actions": 100.0,
+      "total": 86.65
+    },
+    {
+      "id": "desktop-pin",
+      "goal": "Keep two interesting previews while the original keeps playing. Return to Saved after reloading, remove one and open the other.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "unchanged player": true,
+        "saved locally": true,
+        "two saved": true,
+        "restored after reload": true,
+        "removed one": true,
+        "opened correct item": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#entries [data-pin=\"paper-rip\"]",
+        "#entries [data-pin=\"harmonic-orb\"]",
+        "#saved",
+        "#entries [data-pin=\"paper-rip\"]",
+        "#entries [data-id=\"harmonic-orb\"]"
+      ],
+      "sha256": "e13bcfff60bd59d89a91bde39d194c4fefa362c4a9cfe53fab47058bb850d7ae",
+      "model": "gemini-decision-1",
+      "usage": 1351,
+      "scores": {
+        "flow": 0.1701,
+        "purpose": 0.8884,
+        "delight": 0.8084,
+        "response": 0.4814,
+        "control": 0.0216,
+        "readability": 0.6836,
+        "craft": 0.6265
+      },
+      "clipSha": "de038cc1f4e95ea7db89af5025515077f78a26e5ae34531007bca0a3267733b8",
+      "video": 60.97,
+      "actions": 100.0,
+      "total": 72.68
+    },
+    {
+      "id": "desktop-previews",
+      "goal": "Pause only the gallery motion while the main player continues. Check the preference on a return visit, resume the previews, then pause everything.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "library previews active": true,
+        "quiet": true,
+        "stage independent": true,
+        "preference persisted": true,
+        "previews resumed": true,
+        "master pause stops both": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#previews",
+        "#previews",
+        "#play"
+      ],
+      "sha256": "454a026759c9d5af8aed89c44b64ccd5438f61b8445cfa4e9abffcabc76257f8",
+      "model": "gemini-decision-1",
+      "usage": 1355,
+      "scores": {
+        "craft": 0.7643,
+        "control": 0.0532,
+        "flow": 0.3065,
+        "response": 0.6644,
+        "readability": 0.7525,
+        "purpose": 0.8708,
+        "delight": 0.7976
+      },
+      "clipSha": "ea2b36647a3e02d11e11904b87aa368017cd3115d4b00f472cab1c3091b7e7a7",
+      "video": 69.27,
+      "actions": 100.0,
+      "total": 78.49
+    },
+    {
+      "id": "desktop-reel",
+      "goal": "Start the highlights reel. Let the first three play, isolate the fluted glass, save it and inspect the middle beat.",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": {
+        "reel on": true,
+        "second": true,
+        "isolated third": true,
+        "inspected": true,
+        "kept": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#reel-stop",
+        "#reel",
+        "#reel-stop",
+        "#save",
+        "#beats-tab",
+        "#beats button:nth-child(2)"
+      ],
+      "sha256": "c5ce005abe1527cb0ad998d183c0d89eedb694ff4cdea5037be3dd3dcd5a5111",
+      "model": "gemini-decision-1",
+      "usage": 1688,
+      "scores": {
+        "flow": 0.6691,
+        "response": 0.7955,
+        "delight": 0.8843,
+        "purpose": 0.9312,
+        "readability": 0.8493,
+        "control": 0.01,
+        "craft": 0.7832
+      },
+      "clipSha": "86486b9207a5a4eaad4c9ea6d76538d896a94e8937dc756612900457124ca41d",
+      "video": 81.88,
+      "actions": 100.0,
+      "total": 87.31
+    },
+    {
+      "id": "phone-boardlink",
+      "goal": "Customize one animation, save a second and copy a link to both. Reopen the link with empty browser storage and check that both studies keep their own controls.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "portable link with both": true,
+        "two choices without saved data": true,
+        "recipient gets custom refraction": true,
+        "recipient gets second animation": true,
+        "custom value survives return": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-id=\"glass-ribs\"]",
+        "#save",
+        "#strip [data-pin=\"harmonic-orb\"]",
+        "#saved",
+        "#share-saved",
+        "#next",
+        "#previous"
+      ],
+      "sha256": "7a2f869b9e092d3c8d6a14db77be252c19c0d86407e51e3bb3b605dc476083d1",
+      "model": "gemini-decision-1",
+      "usage": 1694,
+      "scores": {
+        "readability": 0.7382,
+        "delight": 0.8303,
+        "flow": 0.7417,
+        "control": 0.0355,
+        "purpose": 0.9168,
+        "response": 0.7027,
+        "craft": 0.737
+      },
+      "clipSha": "c19e0bcb4af55b8ede148133e5682491ba49641465e83330397b44950f0f0cfb",
+      "video": 77.78,
+      "actions": 100.0,
+      "total": 84.44
+    },
+    {
+      "id": "phone-collectionshare",
+      "goal": "Save two different animations, copy the pair for an agent and then step between the two saved studies.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "both in order": true,
+        "agent command": true,
+        "second favorite": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-pin=\"glass-ribs\"]",
+        "#strip [data-id=\"pixel-scatter\"]",
+        "#save",
+        "#saved",
+        "#copy-list",
+        "#entries [data-id=\"glass-ribs\"]",
+        "#next"
+      ],
+      "sha256": "d2cf259a79affa7ee987a62c41af42869b9b90e1614dbb4c10bd46646a55ca2c",
+      "model": "gemini-decision-1",
+      "usage": 1481,
+      "scores": {
+        "flow": 0.6419,
+        "response": 0.6713,
+        "readability": 0.6354,
+        "delight": 0.8556,
+        "craft": 0.628,
+        "purpose": 0.8886,
+        "control": 0.0475
+      },
+      "clipSha": "059a3b169cfdd1fc18f0c368b207aec06d38c289ff3a4e3b767b5035a95d82cd",
+      "video": 72.01,
+      "actions": 100.0,
+      "total": 80.41
+    },
+    {
+      "id": "phone-discovery",
+      "goal": "Find an original animation on the home page, watch it in isolation and step through two more ideas.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "original demo on arrival": true,
+        "moving": true,
+        "distinct choices": true,
+        "back": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#next",
+        "#next",
+        "#previous"
+      ],
+      "sha256": "b03c7025dccda21ea690b197eac25bd232e0947d875f91eb652d1ffdf4a00e5e",
+      "model": "gemini-decision-1",
+      "usage": 1146,
+      "scores": {
+        "delight": 0.8501,
+        "flow": 0.4356,
+        "readability": 0.766,
+        "purpose": 0.6236,
+        "control": 0.0526,
+        "response": 0.7074,
+        "craft": 0.5293
+      },
+      "clipSha": "f33b44d92a3b53ca37c7b94c41dadf4933399727792fc039d97266c98491fa57",
+      "video": 65.2,
+      "actions": 100.0,
+      "total": 75.64
+    },
+    {
+      "id": "phone-gallery",
+      "goal": "Compare several previews immediately, select three by their artwork and expand the favorite to study one movement.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "moving preview": true,
+        "plays paper-rip": true,
+        "plays harmonic-orb": true,
+        "plays pixel-scatter": true,
+        "isolated": true,
+        "choice kept": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-id=\"paper-rip\"]",
+        "#strip [data-id=\"harmonic-orb\"]",
+        "#strip [data-id=\"pixel-scatter\"]",
+        "#expand",
+        "#exit"
+      ],
+      "sha256": "c2e28d5ddaf909a996fb173c92e26b61b7b6a78cf7d4ebc1df5ed6c031977b15",
+      "model": "gemini-decision-1",
+      "usage": 1480,
+      "scores": {
+        "control": 0.0318,
+        "delight": 0.8386,
+        "readability": 0.5905,
+        "flow": 0.5328,
+        "craft": 0.5753,
+        "purpose": 0.6053,
+        "response": 0.6313
+      },
+      "clipSha": "843a8c62f600aaac847518ce9c7656a2feb257bd96af0759d70687be43956c69",
+      "video": 62.9,
+      "actions": 100.0,
+      "total": 74.03
+    },
+    {
+      "id": "phone-github",
+      "goal": "Locate the public GitHub star link, save an individual animation locally and copy its reusable prompt. Leave the repository link available without navigating away.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "star link on arrival": true,
+        "local save distinct": true,
+        "reusable prompt": true,
+        "star link visible while exploring": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-id=\"paper-rip\"]",
+        "#save",
+        "#prompt-tab",
+        "#copy"
+      ],
+      "sha256": "66d0276c9261ae19c44d6589d41ba601bec4206e7afc0de0d4730e8e95deb600",
+      "model": "gemini-decision-1",
+      "usage": 1354,
+      "scores": {
+        "craft": 0.6246,
+        "readability": 0.7824,
+        "flow": 0.8075,
+        "purpose": 0.9302,
+        "control": 0.0344,
+        "delight": 0.8707,
+        "response": 0.7705
+      },
+      "clipSha": "186284359bed2b2f9de539db6d624e8ac452990251d817402089c966c53722fd",
+      "video": 79.77,
+      "actions": 100.0,
+      "total": 85.84
+    },
+    {
+      "id": "phone-introduction",
+      "goal": "Let a first visit reveal four examples, then focus on one. Reopen the player and verify that the introduction does not repeat.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "automatic sampler visible": true,
+        "paper follows copper": true,
+        "glass follows paper": true,
+        "orb follows glass": true,
+        "ends on fourth": true,
+        "no history pollution": true,
+        "no repeat": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [],
+      "sha256": "aeff2af72f9738de3d47a77ccc86ce50fdc504be4adb763ddcf10f8f875d8a99",
+      "model": "gemini-decision-1",
+      "usage": 1822,
+      "scores": {
+        "response": 0.7213,
+        "delight": 0.8784,
+        "flow": 0.5627,
+        "readability": 0.6677,
+        "purpose": 0.5671,
+        "craft": 0.589,
+        "control": 0.0495
+      },
+      "clipSha": "161052455f2c5c9cfc3108c58e3968ebf67c38ebdb7c59b7ab64d60564118ff6",
+      "video": 66.44,
+      "actions": 100.0,
+      "total": 76.51
+    },
+    {
+      "id": "phone-lock",
+      "goal": "On first visit, keep Paper tear looping. Check that it stays selected for a full extra loop, then save it for later.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "automatic sampler visible": true,
+        "paper follows copper": true,
+        "locked": true,
+        "loops the chosen study": true,
+        "kept locked study": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#reel",
+        "#save"
+      ],
+      "sha256": "7463828dd3ec9af2a48372597e4faca2a0dee2e108d968e5d3315f7dfcc08e9f",
+      "model": "gemini-decision-1",
+      "usage": 1487,
+      "scores": {
+        "readability": 0.6822,
+        "response": 0.725,
+        "craft": 0.6278,
+        "delight": 0.8334,
+        "control": 0.0326,
+        "purpose": 0.7753,
+        "flow": 0.6121
+      },
+      "clipSha": "6e5442cdd3a669c97da0a208e650c8af329f0f5327c7e4691efbace8a07ea681",
+      "video": 70.93,
+      "actions": 100.0,
+      "total": 79.65
+    },
+    {
+      "id": "phone-more",
+      "goal": "See the next group of previews, explore the whole library and use search to study Soap film.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "different previews": true,
+        "all 200": true,
+        "chosen": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#shuffle",
+        "#strip .pick",
+        "#pick-all",
+        "#entries [data-id=\"soap-film\"]"
+      ],
+      "sha256": "307fefefe5674874e83c5b62c4bc492b2c32af243c65db18ad97df9241531bda",
+      "model": "gemini-decision-1",
+      "usage": 1346,
+      "scores": {
+        "delight": 0.8623,
+        "craft": 0.6705,
+        "readability": 0.6452,
+        "response": 0.6748,
+        "flow": 0.6759,
+        "purpose": 0.9018,
+        "control": 0.0651
+      },
+      "clipSha": "bcd608ae152908f5d30957d552194c9c9e280665aae2bdc3e1b9075968f95309",
+      "video": 73.84,
+      "actions": 100.0,
+      "total": 81.69
+    },
+    {
+      "id": "phone-myreel",
+      "goal": "Pick two previews without interrupting playback. Watch only the saved pair as a reel, pause the second example and return to the first.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "my reel": true,
+        "advanced inside saved": true,
+        "paused here": true,
+        "still in saved": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-pin=\"paper-rip\"]",
+        "#strip [data-pin=\"glass-ribs\"]",
+        "#saved",
+        "#play-saved",
+        "#play",
+        "#previous"
+      ],
+      "sha256": "23883915beb02f83908880fa08c1685a48737379811abbde6a8b0680a013c41c",
+      "model": "gemini-decision-1",
+      "usage": 1621,
+      "scores": {
+        "readability": 0.6321,
+        "delight": 0.7812,
+        "control": 0.0415,
+        "craft": 0.5246,
+        "flow": 0.6283,
+        "purpose": 0.9058,
+        "response": 0.6541
+      },
+      "clipSha": "8f3fa70351f5fb117b9c23af9d2b67c66f734515f583684057a30cfd54843179",
+      "video": 68.77,
+      "actions": 100.0,
+      "total": 78.14
+    },
+    {
+      "id": "phone-pin",
+      "goal": "Keep two interesting previews while the original keeps playing. Return to Saved after reloading, remove one and open the other.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "unchanged player": true,
+        "saved locally": true,
+        "two saved": true,
+        "restored after reload": true,
+        "removed one": true,
+        "opened correct item": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#strip [data-pin=\"paper-rip\"]",
+        "#strip [data-pin=\"harmonic-orb\"]",
+        "#saved",
+        "#entries [data-pin=\"paper-rip\"]",
+        "#entries [data-id=\"harmonic-orb\"]"
+      ],
+      "sha256": "a6b9fe6e737fbe173d1db78637a85f1ecfeac7988eb3e7f65652086a7c85a223",
+      "model": "gemini-decision-1",
+      "usage": 1417,
+      "scores": {
+        "purpose": 0.8494,
+        "response": 0.6347,
+        "flow": 0.5123,
+        "craft": 0.6294,
+        "readability": 0.5681,
+        "control": 0.0427,
+        "delight": 0.8565
+      },
+      "clipSha": "5f7f3316fb3500a308196a3205652f415ce88898b86874a2de19c95fe1330024",
+      "video": 67.51,
+      "actions": 100.0,
+      "total": 77.25
+    },
+    {
+      "id": "phone-previews",
+      "goal": "Pause only the gallery motion while the main player continues. Check the preference on a return visit, resume the previews, then pause everything.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "library previews active": true,
+        "quiet": true,
+        "stage independent": true,
+        "preference persisted": true,
+        "previews resumed": true,
+        "master pause stops both": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#mini-previews",
+        "#mini-previews",
+        "#play"
+      ],
+      "sha256": "5efdbf37eb3e93b43642b27f36a28c674d9b1def68e15a0eee4dc4c8d262fcdc",
+      "model": "gemini-decision-1",
+      "usage": 1354,
+      "scores": {
+        "readability": 0.6611,
+        "delight": 0.7786,
+        "response": 0.7395,
+        "control": 0.0532,
+        "purpose": 0.5491,
+        "flow": 0.5179,
+        "craft": 0.6249
+      },
+      "clipSha": "060047cabdd2a1cb1a15f905411c7d0fb35ca22a34096e104a90df1be286bdd7",
+      "video": 64.52,
+      "actions": 100.0,
+      "total": 75.16
+    },
+    {
+      "id": "phone-reel",
+      "goal": "Start the highlights reel. Let the first three play, isolate the fluted glass, save it and inspect the middle beat.",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": {
+        "reel on": true,
+        "second": true,
+        "isolated third": true,
+        "inspected": true,
+        "kept": true,
+        "no horizontal overflow": true,
+        "completed without error": true
+      },
+      "errors": [],
+      "events": [
+        "#reel-stop",
+        "#reel",
+        "#reel-stop",
+        "#save",
+        "#beats-tab",
+        "#beats button:nth-child(2)"
+      ],
+      "sha256": "78cf94987a04a00d62228c0fc97795c5d797bde7554bb7cdadc79e920c81c397",
+      "model": "gemini-decision-1",
+      "usage": 1754,
+      "scores": {
+        "readability": 0.7541,
+        "purpose": 0.9079,
+        "craft": 0.7432,
+        "response": 0.7592,
+        "control": 0.0298,
+        "flow": 0.7541,
+        "delight": 0.8797
+      },
+      "clipSha": "796c1155f94b4f63083f9a41ec75fa44dc03a8c2e4e076d0a834ac97d93b7b8b",
+      "video": 79.97,
+      "actions": 100.0,
+      "total": 85.98
+    }
+  ]
+}

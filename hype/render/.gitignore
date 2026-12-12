@@ -1,0 +1,6 @@
+.venv/
+*.ttf
+*.jpg
+*.log
+media/
+video/

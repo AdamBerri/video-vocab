@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "flat-pan-parallax",
+    "category": "Camera",
+    "question": "Give this still some depth.",
+    "cue": "Watch the gap between the fern and the bottle.",
+    "url": "http://127.0.0.1:8080/comparisons/flat-pan-parallax/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Flat pan",
+        "label": "Move the image as one.",
+        "prompt": "Slide the whole still 52 px to the left, keeping the fern, bottle and backdrop locked together. Ease to a stop without zooming."
+      },
+      {
+        "key": "B",
+        "name": "2.5D parallax",
+        "label": "Move near layers faster.",
+        "prompt": "Split the still into three layers. Slide the fern left 104 px, the bottle 52 px and the backdrop 15 px over the same interval. Keep the label sharp and the shadow attached."
+      }
+    ]
+  },
+  {
+    "id": "temperature",
+    "category": "Color grading",
+    "question": "Change the time of day with color.",
+    "cue": "Follow the tint of the white paper around the bottle.",
+    "url": "http://127.0.0.1:8080/comparisons/temperature/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Warm white balance",
+        "label": "Warm the scene",
+        "prompt": "Warm the neutral label and wall slightly to suggest late afternoon. Keep exposure fixed."
+      },
+      {
+        "key": "B",
+        "name": "Cool white balance",
+        "label": "Cool the scene",
+        "prompt": "Shift the wall and paper toward a cool morning blue. Preserve the orange of the glass."
+      }
+    ]
+  },
+  {
+    "id": "orbit",
+    "category": "Motion design",
+    "question": "Make the shape turn.",
+    "cue": "Watch whether the orange disc changes position.",
+    "url": "http://127.0.0.1:8080/comparisons/orbit/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Rotation",
+        "label": "Spin around its own center",
+        "prompt": "Rotate the marked disc one full turn about its own center. Lock the center in place."
+      },
+      {
+        "key": "B",
+        "name": "Revolution",
+        "label": "Orbit another point",
+        "prompt": "Orbit the small disc once around the center marker. Keep the notch pointing upward throughout."
+      }
+    ]
+  },
+  {
+    "id": "circle",
+    "category": "Transitions",
+    "question": "Open or close the scene in a circle.",
+    "cue": "The opening stays centered on the label.",
+    "url": "http://127.0.0.1:8080/comparisons/circle/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Iris in",
+        "label": "Open from a point",
+        "prompt": "Start on black and open a circular window from the label until the whole shot is visible."
+      },
+      {
+        "key": "B",
+        "name": "Iris out",
+        "label": "Close to a point",
+        "prompt": "Close an iris around the label over twelve frames. Finish on solid black."
+      }
+    ]
+  },
+  {
+    "id": "placement",
+    "category": "Framing",
+    "question": "Where should the product sit?",
+    "cue": "Follow the guide lines as the framing settles.",
+    "url": "http://127.0.0.1:8080/comparisons/placement/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Rule of thirds",
+        "label": "Align with a third",
+        "prompt": "Slide the bottle onto the right vertical third. Keep the tabletop near the lower horizontal third."
+      },
+      {
+        "key": "B",
+        "name": "Center framing",
+        "label": "Align with the center",
+        "prompt": "Reframe until the bottle is centered horizontally with the cap on the vertical centerline."
+      }
+    ]
+  },
+  {
+    "id": "spring",
+    "category": "Motion design",
+    "question": "Give the landing some spring.",
+    "cue": "Look at which side of the target the dot can reach.",
+    "url": "http://127.0.0.1:8080/comparisons/spring/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Bounce easing",
+        "label": "Bounce off the line",
+        "prompt": "Drop the dot onto the baseline and give it three smaller bounces. Keep it above the line on every rebound."
+      },
+      {
+        "key": "B",
+        "name": "Elastic easing",
+        "label": "Spring past the line",
+        "prompt": "Slide the dot past its mark, then let it spring back and forth across the target with decreasing travel."
+      }
+    ]
+  },
+  {
+    "id": "glow",
+    "category": "Color grading",
+    "question": "Draw the eye toward the light.",
+    "cue": "Watch the corners and the glow around the label.",
+    "url": "http://127.0.0.1:8080/comparisons/glow/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Vignette",
+        "label": "Shade the edges",
+        "prompt": "Add a broad, soft dark vignette centered on the product. Keep the label at its original exposure."
+      },
+      {
+        "key": "B",
+        "name": "Bloom",
+        "label": "Spread the highlights",
+        "prompt": "Add a restrained glow to the brightest reflections on the glass. Keep the type crisp."
+      }
+    ]
+  },
+  {
+    "id": "hidden-cut",
+    "category": "Transitions",
+    "question": "Hide the cut with movement.",
+    "cue": "Watch what fills the frame when the first shot becomes the second.",
+    "url": "http://127.0.0.1:8080/comparisons/hidden-cut/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Foreground wipe",
+        "label": "Let an object cover the cut",
+        "prompt": "Cut from the shelf to the countertop on the frame where the passing box fills the lens."
+      },
+      {
+        "key": "B",
+        "name": "Whip-pan transition",
+        "label": "Carry the cut through motion blur",
+        "prompt": "Exit the setup shot on a fast rightward pan and enter the product shot moving right at the same apparent speed."
+      }
+    ]
+  },
+  {
+    "id": "stereo",
+    "category": "Sound design",
+    "question": "Move a sound across the screen.",
+    "cue": "Use headphones and follow the note between your ears.",
+    "url": "http://127.0.0.1:8080/comparisons/stereo/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Stereo panning",
+        "label": "Travel left to right",
+        "prompt": "Pan the tone from the left speaker to the right over the length of the shot. Keep the pitch fixed."
+      },
+      {
+        "key": "B",
+        "name": "Mono audio",
+        "label": "Keep one centered signal",
+        "prompt": "Fold the cue to mono and send the same signal to both speakers. Keep it centered for the whole shot."
+      }
+    ]
+  },
+  {
+    "id": "space",
+    "category": "Framing",
+    "question": "Leave room for a headline.",
+    "cue": "Notice how much of the backdrop remains available.",
+    "url": "http://127.0.0.1:8080/comparisons/space/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Negative space",
+        "label": "Open space beside the subject",
+        "prompt": "Move the bottle to the right and clear the left half of the frame for two lines of copy."
+      },
+      {
+        "key": "B",
+        "name": "Fill the frame",
+        "label": "Move in for detail",
+        "prompt": "Push in until the bottle label fills the frame. Let the cap and base fall outside the crop."
+      }
+    ]
+  },
+  {
+    "id": "tone",
+    "category": "Color grading",
+    "question": "Give this shot a color signature.",
+    "cue": "Watch the warm label and the deep green leaves.",
+    "url": "http://127.0.0.1:8080/comparisons/tone/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Split toning",
+        "label": "Tint lights and shadows separately",
+        "prompt": "Cool the shadows toward teal and warm the highlights toward amber. Keep the paper label close to neutral."
+      },
+      {
+        "key": "B",
+        "name": "Monochrome",
+        "label": "Use a single family of tones",
+        "prompt": "Take the product shot to black and white. Keep enough contrast to separate the cap from the glass."
+      }
+    ]
+  },
+  {
+    "id": "easing",
+    "category": "Motion design",
+    "question": "Which end should feel softer?",
+    "cue": "Both dots leave and arrive together. Watch the spacing between ticks.",
+    "url": "http://127.0.0.1:8080/comparisons/easing/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Ease in",
+        "label": "Start slowly",
+        "prompt": "Ease the dot into motion from the left. Build speed continuously until it crosses the right mark."
+      },
+      {
+        "key": "B",
+        "name": "Ease out",
+        "label": "Finish slowly",
+        "prompt": "Send the dot quickly toward the right mark and glide to a stop without overshooting."
+      }
+    ]
+  },
+  {
+    "id": "tiles",
+    "category": "Transitions",
+    "question": "Reveal the next scene in pieces.",
+    "cue": "Watch the edges of the mask rather than the subject.",
+    "url": "http://127.0.0.1:8080/comparisons/tiles/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Venetian blinds transition",
+        "label": "Open parallel strips",
+        "prompt": "Reveal the second shot through eight horizontal blinds. Open all eight together over half a second."
+      },
+      {
+        "key": "B",
+        "name": "Checkerboard transition",
+        "label": "Alternate squares",
+        "prompt": "Replace the warm product shot with the cool one on an eight-by-four grid. Reveal alternating squares over six frames, then the remaining squares over six more."
+      }
+    ]
+  },
+  {
+    "id": "guides",
+    "category": "Framing",
+    "question": "Guide the eye toward the bottle.",
+    "cue": "Watch how the set directs your eye to the label.",
+    "url": "http://127.0.0.1:8080/comparisons/guides/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Leading lines",
+        "label": "Point lines inward",
+        "prompt": "Run two seams in the tabletop from the lower corners toward the foot of the bottle."
+      },
+      {
+        "key": "B",
+        "name": "Frame within a frame",
+        "label": "Surround the subject",
+        "prompt": "Shoot through a narrow arch and center the bottle inside it. Leave a sliver of space above the cap."
+      }
+    ]
+  },
+  {
+    "id": "key",
+    "category": "Color grading",
+    "question": "Light the same bottle two ways.",
+    "cue": "Look at the amount of the frame left in shadow.",
+    "url": "http://127.0.0.1:8080/comparisons/key/",
+    "options": [
+      {
+        "key": "A",
+        "name": "High-key lighting",
+        "label": "Surround it with soft light",
+        "prompt": "Light the bottle against a pale sweep. Add broad fill until the shadows under the cap are soft and open."
+      },
+      {
+        "key": "B",
+        "name": "Low-key lighting",
+        "label": "Let most of the set fall dark",
+        "prompt": "Flag the fill and use a narrow side light. Let the background fall dark while a strip of light catches the label."
+      }
+    ]
+  },
+  {
+    "id": "swing",
+    "category": "Motion design",
+    "question": "Make the oscillation settle.",
+    "cue": "Check the distance from the center on successive swings.",
+    "url": "http://127.0.0.1:8080/comparisons/swing/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Damped oscillation",
+        "label": "Lose energy over time",
+        "prompt": "Swing the bead across the center three times, halving its travel each cycle until it settles."
+      },
+      {
+        "key": "B",
+        "name": "Simple harmonic motion",
+        "label": "Keep a steady rhythm",
+        "prompt": "Move the bead back and forth in a sine wave. Keep each cycle the same length and slow smoothly at both ends."
+      }
+    ]
+  },
+  {
+    "id": "fade-cut",
+    "category": "Transitions",
+    "question": "Get from one product shot to the next.",
+    "cue": "Watch whether the two images overlap.",
+    "url": "http://127.0.0.1:8080/comparisons/fade-cut/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Hard cut",
+        "label": "Switch instantly",
+        "prompt": "Switch directly from the opening shot to the product shot on the next frame."
+      },
+      {
+        "key": "B",
+        "name": "Cross dissolve",
+        "label": "Blend the two shots",
+        "prompt": "Blend the outgoing station picture into the incoming shore picture over 0.6 s. Center the mix on the cut."
+      }
+    ]
+  },
+  {
+    "id": "match-or-morph",
+    "category": "Transitions",
+    "question": "Turn this round product into a chart.",
+    "cue": "Look for a single cut or a gradual change in shape.",
+    "url": "http://127.0.0.1:8080/comparisons/match-or-morph/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Graphic match cut",
+        "label": "Align the shape across a cut",
+        "prompt": "Match the top-down bottle lid to a circular chart by aligning center, diameter, and rotation across the cut."
+      },
+      {
+        "key": "B",
+        "name": "Path morph",
+        "label": "Gradually reshape the outline",
+        "prompt": "Morph the outlined tag into a cart icon over 300 ms, aligning corresponding path points to keep edges from crossing."
+      }
+    ]
+  },
+  {
+    "id": "flat-or-impact",
+    "category": "Motion",
+    "question": "Give the stamp some impact.",
+    "cue": "Focus on the instant the stamp touches the paper.",
+    "url": "http://127.0.0.1:8080/comparisons/flat-or-impact/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Timing",
+        "label": "Let the contact speak for itself",
+        "prompt": "Let the stamp land once and keep the surrounding frame steady so the contact reads clearly."
+      },
+      {
+        "key": "B",
+        "name": "Impact frame",
+        "label": "Add a one-frame accent",
+        "prompt": "At the exact stamp contact frame, replace the normal palette with a dark silhouette on cream for one frame, then restore the color."
+      }
+    ]
+  },
+  {
+    "id": "delay-or-follow",
+    "category": "Motion",
+    "question": "Make the mascot feel less stiff.",
+    "cue": "Watch whether the extra motion begins before or after the main move.",
+    "url": "http://127.0.0.1:8080/comparisons/delay-or-follow/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Anticipation",
+        "label": "Pull back before moving",
+        "prompt": "Pull the package tab backward by a few pixels before the tear accelerates forward."
+      },
+      {
+        "key": "B",
+        "name": "Follow-through",
+        "label": "Let the tail catch up afterward",
+        "prompt": "Stop the shopping bag on the table and let its handles swing to rest afterward."
+      }
+    ]
+  },
+  {
+    "id": "arc-or-straight",
+    "category": "Motion",
+    "question": "Move the badge across the screen.",
+    "cue": "The start and end positions stay fixed while the route changes.",
+    "url": "http://127.0.0.1:8080/comparisons/arc-or-straight/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Motion path",
+        "label": "Take the direct route",
+        "prompt": "Guide the paper coupon through a shallow S-curve before it docks in the CTA area."
+      },
+      {
+        "key": "B",
+        "name": "Arc of motion",
+        "label": "Travel along a curve",
+        "prompt": "Move the floating bottle from bottom left through an apex at upper center and down to bottom right over 18 frames."
+      }
+    ]
+  },
+  {
+    "id": "even-or-ramped",
+    "category": "Motion",
+    "question": "Change how quickly the dot moves.",
+    "cue": "The two dots cover the same distance in the same time.",
+    "url": "http://127.0.0.1:8080/comparisons/even-or-ramped/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Linear interpolation",
+        "label": "Move at a steady speed",
+        "prompt": "Rotate the bottle at a constant rate for one full turn over two seconds."
+      },
+      {
+        "key": "B",
+        "name": "Speed ramp",
+        "label": "Accelerate through the move",
+        "prompt": "Slow into the spray when it peaks, then ramp back up as the bottle exits frame."
+      }
+    ]
+  },
+  {
+    "id": "step-or-blend",
+    "category": "Motion",
+    "question": "Make the movement feel smoother or more stepped.",
+    "cue": "Watch the moving dot against the same floor line.",
+    "url": "http://127.0.0.1:8080/comparisons/step-or-blend/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Posterize Time",
+        "label": "Let the position step between frames",
+        "prompt": "Run the mascot’s gesture at 12 sampled frames per second while keeping the final text hold steady."
+      },
+      {
+        "key": "B",
+        "name": "Frame blending",
+        "label": "Blend neighboring positions",
+        "prompt": "Play the bottle turn at 50% speed and enable frame blending across just the slowed segment. Inspect the resulting label for ghosting."
+      }
+    ]
+  },
+  {
+    "id": "follow-or-overlap",
+    "category": "Motion",
+    "question": "Make the tail react to the move.",
+    "cue": "Watch the tail while the body begins and ends its travel.",
+    "url": "http://127.0.0.1:8080/comparisons/follow-or-overlap/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Follow-through",
+        "label": "Keep moving after the stop",
+        "prompt": "Stop the shopping bag on the table and let its handles swing to rest afterward."
+      },
+      {
+        "key": "B",
+        "name": "Overlapping action",
+        "label": "Start the parts at different times",
+        "prompt": "Lift the lid first and let the ribbon lag before it follows the direction of the lid."
+      }
+    ]
+  },
+  {
+    "id": "stagger-or-group",
+    "category": "Motion",
+    "question": "Bring three cards onto the screen.",
+    "cue": "Compare the relative start times of the cards.",
+    "url": "http://127.0.0.1:8080/comparisons/stagger-or-group/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Grouped motion",
+        "label": "Move together",
+        "prompt": "Slide the thumbnail, title, and metadata together as the card reorders."
+      },
+      {
+        "key": "B",
+        "name": "Stagger",
+        "label": "Start one after another",
+        "prompt": "Bring in the three benefit cards 80 ms apart while each uses the same rise and fade."
+      }
+    ]
+  },
+  {
+    "id": "loop-or-reverse",
+    "category": "Motion",
+    "question": "Repeat this motion seamlessly.",
+    "cue": "One motion completes a circuit and one reverses.",
+    "url": "http://127.0.0.1:8080/comparisons/loop-or-reverse/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cycle loop",
+        "label": "Keep traveling the same way",
+        "prompt": "Repeat the product’s full-turn animation continuously, with the final sampled frame one step before the initial angle."
+      },
+      {
+        "key": "B",
+        "name": "Ping-pong loop",
+        "label": "Reverse at each endpoint",
+        "prompt": "Move the small pointer up 10 px and back along the same path each cycle for a gentle bob."
+      }
+    ]
+  },
+  {
+    "id": "smear-or-trail",
+    "category": "Motion",
+    "question": "Make the fast move read clearly.",
+    "cue": "One stretches the current drawing and one leaves copies behind it.",
+    "url": "http://127.0.0.1:8080/comparisons/smear-or-trail/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Smear frame",
+        "label": "Stretch the moving shape",
+        "prompt": "On the fastest frame of the mascot’s turn, stretch the silhouette along its travel, then restore the normal shape on the next pose."
+      },
+      {
+        "key": "B",
+        "name": "Motion trail",
+        "label": "Leave silhouettes in its wake",
+        "prompt": "Leave two fading silhouettes behind the passing star, spaced two frames apart, and clear them on the hold."
+      }
+    ]
+  },
+  {
+    "id": "instant-or-ramp",
+    "category": "Motion",
+    "question": "Speed up the action inside the clip.",
+    "cue": "A uniform speed stays even. The ramp changes during the shot.",
+    "url": "http://127.0.0.1:8080/comparisons/instant-or-ramp/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Time stretch",
+        "label": "Change speed by the same amount throughout",
+        "prompt": "Fit the four-second turn into a two-second window by playing the complete move at double speed."
+      },
+      {
+        "key": "B",
+        "name": "Speed ramp",
+        "label": "Change speed during the move",
+        "prompt": "Slow into the spray when it peaks, then ramp back up as the bottle exits frame."
+      }
+    ]
+  },
+  {
+    "id": "little-or-big",
+    "category": "Motion",
+    "question": "Push the reaction further.",
+    "cue": "Compare the size of the pose at the same moment.",
+    "url": "http://127.0.0.1:8080/comparisons/little-or-big/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Secondary action",
+        "label": "Keep the reaction small",
+        "prompt": "Have the mascot tap its foot once while it points at the featured control."
+      },
+      {
+        "key": "B",
+        "name": "Exaggeration",
+        "label": "Push the action to read clearly",
+        "prompt": "Widen the mascot’s recoil and hold the strongest pose for three frames after the price reveal."
+      }
+    ]
+  },
+  {
+    "id": "draw-or-reveal",
+    "category": "Type & shape",
+    "question": "Bring in the logo line by line.",
+    "cue": "One reveals the vector length and the other draws the stroke onto the scene.",
+    "url": "http://127.0.0.1:8080/comparisons/draw-or-reveal/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Trim Paths",
+        "label": "Expose the existing path",
+        "prompt": "Animate the closed logo outline’s Trim Paths End from 0% to 100% clockwise over 18 frames with Start at 0%."
+      },
+      {
+        "key": "B",
+        "name": "Write-on",
+        "label": "Draw the mark on screen",
+        "prompt": "Write the check mark across the receipt in one accelerating pen stroke."
+      }
+    ]
+  },
+  {
+    "id": "offset-or-scale",
+    "category": "Type & shape",
+    "question": "Give this label more breathing room.",
+    "cue": "See whether the type remains the same size.",
+    "url": "http://127.0.0.1:8080/comparisons/offset-or-scale/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Offset Paths",
+        "label": "Expand only the outline",
+        "prompt": "Animate the rounded price badge’s path offset from 0 to +8 px without changing the size of the price text."
+      },
+      {
+        "key": "B",
+        "name": "Scale transform",
+        "label": "Enlarge the entire label",
+        "prompt": "Scale the whole label and its type together while holding the anchor at the center."
+      }
+    ]
+  },
+  {
+    "id": "shape-or-matte",
+    "category": "Type & shape",
+    "question": "Reveal the artwork as the shape changes.",
+    "cue": "Notice whether the outline itself changes or masks the image below it.",
+    "url": "http://127.0.0.1:8080/comparisons/shape-or-matte/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Path morph",
+        "label": "Change the visible vector shape",
+        "prompt": "Morph the outlined tag into a cart icon over 300 ms, aligning corresponding path points to keep edges from crossing."
+      },
+      {
+        "key": "B",
+        "name": "Mask path animation",
+        "label": "Reshape the window onto the artwork",
+        "prompt": "Start the mask as a narrow slit and animate its four corners outward to reveal the full packshot."
+      }
+    ]
+  },
+  {
+    "id": "luminance-or-alpha",
+    "category": "Type & shape",
+    "question": "Use one layer to reveal another.",
+    "cue": "One mask follows brightness and one follows opacity.",
+    "url": "http://127.0.0.1:8080/comparisons/luminance-or-alpha/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Alpha matte",
+        "label": "Reveal through the opaque shape",
+        "prompt": "Use the icon’s moving alpha as a matte for the texture so it is visible inside the icon silhouette and transparent everywhere outside."
+      },
+      {
+        "key": "B",
+        "name": "Luma matte",
+        "label": "Reveal more where the mask is brighter",
+        "prompt": "Reveal the product where the matte is bright and keep the darkest areas transparent."
+      }
+    ]
+  },
+  {
+    "id": "reverse-the-matte",
+    "category": "Type & shape",
+    "question": "Show the moving artwork through a circle.",
+    "cue": "The same shape can reveal the inside or the outside.",
+    "url": "http://127.0.0.1:8080/comparisons/reverse-the-matte/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Alpha matte",
+        "label": "Show what is inside the circle",
+        "prompt": "Use the icon’s moving alpha as a matte for the texture so it is visible inside the icon silhouette and transparent everywhere outside."
+      },
+      {
+        "key": "B",
+        "name": "Inverted matte",
+        "label": "Show everything outside the circle",
+        "prompt": "Use the circle’s inverted alpha to reveal the color layer everywhere outside the circle and show the footage through the circular opening."
+      }
+    ]
+  },
+  {
+    "id": "sweep-or-ramp",
+    "category": "Type & shape",
+    "question": "Add a moving highlight to the label.",
+    "cue": "Look for a narrow band versus a broad tonal transition.",
+    "url": "http://127.0.0.1:8080/comparisons/sweep-or-ramp/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Light sweep",
+        "label": "Pass a band of light across it",
+        "prompt": "Sweep a narrow highlight across the rim of the rendered bottle, then let it exit completely."
+      },
+      {
+        "key": "B",
+        "name": "Gradient ramp",
+        "label": "Move a broad color transition",
+        "prompt": "Animate the gradient center upward behind the hero product while the packshot stays fixed."
+      }
+    ]
+  },
+  {
+    "id": "letters-or-lines",
+    "category": "Type & shape",
+    "question": "Reveal this sentence over time.",
+    "cue": "Compare letters arriving separately with a line arriving as one unit.",
+    "url": "http://127.0.0.1:8080/comparisons/letters-or-lines/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Per-character animation",
+        "label": "Bring in each letter",
+        "prompt": "Raise the brand letters by 16 px in sequence at two-frame offsets, then settle them on the same baseline."
+      },
+      {
+        "key": "B",
+        "name": "Per-line reveal",
+        "label": "Reveal one line at a time",
+        "prompt": "Reveal the headline, then the evidence line 220 ms later, keeping both left-aligned."
+      }
+    ]
+  },
+  {
+    "id": "weight-or-tracking",
+    "category": "Type & shape",
+    "question": "Make the headline read stronger.",
+    "cue": "Weight changes stroke thickness. Tracking changes spacing.",
+    "url": "http://127.0.0.1:8080/comparisons/weight-or-tracking/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Tracking animation",
+        "label": "Open up the spacing",
+        "prompt": "Bring the headline from wide tracking to its normal spacing over twelve frames as the title lands."
+      },
+      {
+        "key": "B",
+        "name": "Contrast by weight",
+        "label": "Give the words more weight",
+        "prompt": "Keep the body in regular weight and transition just the number to bold when the chart reaches its value."
+      }
+    ]
+  },
+  {
+    "id": "baseline-or-curve",
+    "category": "Type & shape",
+    "question": "Make the letters follow the shape.",
+    "cue": "Check the baseline as the label moves.",
+    "url": "http://127.0.0.1:8080/comparisons/baseline-or-curve/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Tracking animation",
+        "label": "Spread the letters on a straight baseline",
+        "prompt": "Bring the headline from wide tracking to its normal spacing over twelve frames as the title lands."
+      },
+      {
+        "key": "B",
+        "name": "Text on a path",
+        "label": "Follow a curved baseline",
+        "prompt": "Send the label around the rim of the bottle cap, keeping the glyphs upright where they enter."
+      }
+    ]
+  },
+  {
+    "id": "contained-or-sliding",
+    "category": "UI",
+    "question": "Open the next screen.",
+    "cue": "One grows out of the selected card and the other slides directionally.",
+    "url": "http://127.0.0.1:8080/comparisons/contained-or-sliding/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Container transform",
+        "label": "Grow the selected card",
+        "prompt": "Expand the selected invoice row outward into the detail panel, keeping its title aligned through the move."
+      },
+      {
+        "key": "B",
+        "name": "Shared-axis transition",
+        "label": "Slide both views along one axis",
+        "prompt": "Push the old setup step left and bring the next step in from the right on the same horizontal axis."
+      }
+    ]
+  },
+  {
+    "id": "slide-or-fade",
+    "category": "UI",
+    "question": "Replace this dashboard view.",
+    "cue": "Compare directional movement with a quiet fade between views.",
+    "url": "http://127.0.0.1:8080/comparisons/slide-or-fade/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Shared-axis transition",
+        "label": "Use a shared direction",
+        "prompt": "Push the old setup step left and bring the next step in from the right on the same horizontal axis."
+      },
+      {
+        "key": "B",
+        "name": "Fade-through",
+        "label": "Fade out, then in",
+        "prompt": "Fade the reports tab to the base background, then fade in Settings in place."
+      }
+    ]
+  },
+  {
+    "id": "glide-or-punch",
+    "category": "UI",
+    "question": "Show the export button more clearly.",
+    "cue": "Watch the framing change around the pointer.",
+    "url": "http://127.0.0.1:8080/comparisons/glide-or-punch/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cursor-follow zoom",
+        "label": "Glide closer with the pointer",
+        "prompt": "Ease into the cursor’s destination as it moves to Export and hold the framing until the menu opens."
+      },
+      {
+        "key": "B",
+        "name": "Punch-in",
+        "label": "Cut to a tighter crop",
+        "prompt": "Cut directly from the full interface to a 150% crop centered on the newly populated total, then hold this crop for 12 frames."
+      }
+    ]
+  },
+  {
+    "id": "pulse-or-label",
+    "category": "UI",
+    "question": "Show exactly where someone should click.",
+    "cue": "One confirms the action and the other names the control.",
+    "url": "http://127.0.0.1:8080/comparisons/pulse-or-label/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Click highlight",
+        "label": "Pulse on the click",
+        "prompt": "Show a short ring centered on Apply at mouse-down and clear it before the result state."
+      },
+      {
+        "key": "B",
+        "name": "Feature callout",
+        "label": "Label the target before clicking",
+        "prompt": "Attach “Schedule” to the menu item with a short leader line and remove it on selection."
+      }
+    ]
+  },
+  {
+    "id": "regular-or-calm",
+    "category": "UI",
+    "question": "Make the cursor easier to follow.",
+    "cue": "The pointer either grows in the frame or its route is cleaned up.",
+    "url": "http://127.0.0.1:8080/comparisons/regular-or-calm/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cursor scaling",
+        "label": "Make the pointer larger",
+        "prompt": "Scale the cursor to 125% during the mobile crop and return it to its original size when the full screen returns."
+      },
+      {
+        "key": "B",
+        "name": "Cursor smoothing",
+        "label": "Remove rough changes in direction",
+        "prompt": "Smooth the arc from the file list to Export while keeping the click on its original frame and coordinates."
+      }
+    ]
+  },
+  {
+    "id": "remember-the-card",
+    "category": "UI",
+    "question": "Keep the viewer oriented between screens.",
+    "cue": "Look for the same accent chip in both views.",
+    "url": "http://127.0.0.1:8080/comparisons/remember-the-card/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Scale transition",
+        "label": "Resize the whole view",
+        "prompt": "Scale the confirmation panel from 96% to its final size while the background stays fixed."
+      },
+      {
+        "key": "B",
+        "name": "Shared element",
+        "label": "Carry one element across the change",
+        "prompt": "Carry the same profile photo from the list row to the detail header while the surrounding UI transitions."
+      }
+    ]
+  },
+  {
+    "id": "hero-or-macro",
+    "category": "Product",
+    "question": "Make this product readable at a glance.",
+    "cue": "One shot explains the whole object and one shows its surface detail.",
+    "url": "http://127.0.0.1:8080/comparisons/hero-or-macro/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Hero shot",
+        "label": "Show the complete product",
+        "prompt": "Frame the entire drill from a front three-quarter angle, light its profile, and settle the move on a clear view of the grip and brand."
+      },
+      {
+        "key": "B",
+        "name": "Macro material shot",
+        "label": "Fill the frame with texture",
+        "prompt": "Track across the leather stitching with shallow depth of field and place focus on the needle holes."
+      }
+    ]
+  },
+  {
+    "id": "exploded-or-xray",
+    "category": "Product",
+    "question": "Show how this product is put together.",
+    "cue": "Compare separated parts with parts visible inside their housing.",
+    "url": "http://127.0.0.1:8080/comparisons/exploded-or-xray/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Exploded view",
+        "label": "Pull the pieces apart",
+        "prompt": "Lift the lid, filter, and housing along a shared vertical axis, pause with their order legible, then reassemble them in reverse."
+      },
+      {
+        "key": "B",
+        "name": "X-ray reveal",
+        "label": "See through the outer shell",
+        "prompt": "Fade the lid to 25% opacity and light up the sensor inside while preserving the silhouette."
+      }
+    ]
+  },
+  {
+    "id": "cutaway-or-xray",
+    "category": "Product",
+    "question": "Let us see what is inside.",
+    "cue": "Does the shell disappear on one side or turn transparent?",
+    "url": "http://127.0.0.1:8080/comparisons/cutaway-or-xray/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cutaway render",
+        "label": "Remove a section of the shell",
+        "prompt": "Remove the right half of the shell at the 3-second mark and keep the fan visible inside the left half."
+      },
+      {
+        "key": "B",
+        "name": "X-ray reveal",
+        "label": "Make the shell transparent",
+        "prompt": "Fade the lid to 25% opacity and light up the sensor inside while preserving the silhouette."
+      }
+    ]
+  },
+  {
+    "id": "turn-or-swap",
+    "category": "Product",
+    "question": "Show more versions of this product.",
+    "cue": "One reveals different faces and the other changes color in place.",
+    "url": "http://127.0.0.1:8080/comparisons/turn-or-swap/",
+    "options": [
+      {
+        "key": "A",
+        "name": "360° product view",
+        "label": "Rotate the product",
+        "prompt": "Turn the sneaker once at constant speed, keeping the camera and lighting fixed."
+      },
+      {
+        "key": "B",
+        "name": "Colorway swap",
+        "label": "Keep the position and change the finish",
+        "prompt": "Hold the view and lighting fixed as the bottle changes from amber to slate to ivory on three beats."
+      }
+    ]
+  },
+  {
+    "id": "add-or-take-light",
+    "category": "Lighting",
+    "question": "Make the product read against the set.",
+    "cue": "Compare light added to the shadow side with light removed from it.",
+    "url": "http://127.0.0.1:8080/comparisons/add-or-take-light/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Bounce fill",
+        "label": "Lift the shadow side",
+        "prompt": "Use a white card opposite the key to lift the unreadable side of the box without changing the highlight angle."
+      },
+      {
+        "key": "B",
+        "name": "Negative fill",
+        "label": "Deepen the shadow side",
+        "prompt": "Put black foam core on camera left to deepen the shadow side of the silver bottle while the key stays fixed."
+      }
+    ]
+  },
+  {
+    "id": "gloss-or-matte",
+    "category": "Lighting",
+    "question": "Make the bottle feel less glossy.",
+    "cue": "Compare the tight and soft reflections on the same surface.",
+    "url": "http://127.0.0.1:8080/comparisons/gloss-or-matte/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Specular highlight",
+        "label": "Keep a bright, tight reflection",
+        "prompt": "Track the long highlight along the metal chamfer while keeping it off the engraved text."
+      },
+      {
+        "key": "B",
+        "name": "Surface roughness",
+        "label": "Spread the reflection",
+        "prompt": "Raise roughness on the matte body to soften its reflection while the cap keeps a sharper highlight."
+      }
+    ]
+  },
+  {
+    "id": "rim-or-fill",
+    "category": "Lighting",
+    "question": "Make the outline stand out.",
+    "cue": "The thin light follows the silhouette, while fill brightens the side.",
+    "url": "http://127.0.0.1:8080/comparisons/rim-or-fill/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Rim light",
+        "label": "Light the edge",
+        "prompt": "Place a soft light behind the black bottle so a thin rim separates it from the dark backdrop."
+      },
+      {
+        "key": "B",
+        "name": "Bounce fill",
+        "label": "Brighten the dark side",
+        "prompt": "Use a white card opposite the key to lift the unreadable side of the box without changing the highlight angle."
+      }
+    ]
+  },
+  {
+    "id": "anchor-or-catch",
+    "category": "Lighting",
+    "question": "Make a product feel grounded.",
+    "cue": "One darkens the point of contact and one isolates the full shadow for a composite.",
+    "url": "http://127.0.0.1:8080/comparisons/anchor-or-catch/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Contact shadow",
+        "label": "Anchor the base",
+        "prompt": "Darken the thin contact area under the base and keep that shadow attached as the bottle rotates."
+      },
+      {
+        "key": "B",
+        "name": "Shadow catcher",
+        "label": "Capture a separate shadow pass",
+        "prompt": "Place a shadow catcher on the filmed table plane and composite the rendered product’s shadow into the plate."
+      }
+    ]
+  },
+  {
+    "id": "cutout-or-clay",
+    "category": "Style",
+    "question": "Give the move a handmade feel.",
+    "cue": "Watch for flat paper joints versus a rounded material that deforms.",
+    "url": "http://127.0.0.1:8080/comparisons/cutout-or-clay/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cutout animation",
+        "label": "Move separate flat pieces",
+        "prompt": "Cut the mascot’s arm, forearm, and hand into three pieces, then rotate each from its joint while keeping the paper edges visible."
+      },
+      {
+        "key": "B",
+        "name": "Clay animation",
+        "label": "Deform a modeled shape",
+        "prompt": "Make the clay pebble flatten slightly on impact, keeping the fingerprints and material texture visible."
+      }
+    ]
+  },
+  {
+    "id": "paper-or-collage",
+    "category": "Style",
+    "question": "Choose a handmade treatment for the opener.",
+    "cue": "Compare one paper layer with several arranged sources.",
+    "url": "http://127.0.0.1:8080/comparisons/paper-or-collage/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Paper texture",
+        "label": "Use one tactile surface",
+        "prompt": "Use fine paper fibers on the cream background and a different fiber direction on the cutout headline."
+      },
+      {
+        "key": "B",
+        "name": "Animated collage",
+        "label": "Assemble fragments and type",
+        "prompt": "Animate torn photo cutouts and printed headlines into place over textured paper, with each layer settling on a different beat."
+      }
+    ]
+  },
+  {
+    "id": "reference-or-cel",
+    "category": "Style",
+    "question": "Draw a character over a background.",
+    "cue": "Watch whether the actor's reference motion remains visible.",
+    "url": "http://127.0.0.1:8080/comparisons/reference-or-cel/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Rotoscoped animation",
+        "label": "Trace the reference poses",
+        "prompt": "Trace the runner’s pose from the filmed reference, then simplify the contours and retain the original footfall timing."
+      },
+      {
+        "key": "B",
+        "name": "Cel-style animation",
+        "label": "Move a flat drawn character",
+        "prompt": "Animate the 2D figure over a held painted scene, using flat fill and a consistent ink outline."
+      }
+    ]
+  },
+  {
+    "id": "stepped-or-on-twos",
+    "category": "Style",
+    "question": "Give the motion a visible frame cadence.",
+    "cue": "One illustrates discrete object positions and one holds each digital drawing for two frames.",
+    "url": "http://127.0.0.1:8080/comparisons/stepped-or-on-twos/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Stop motion",
+        "label": "Reposition physical objects in steps",
+        "prompt": "Photograph the stationery advancing across the desk in small steps, keeping the camera and light fixed for each exposure."
+      },
+      {
+        "key": "B",
+        "name": "Animation on twos",
+        "label": "Hold each drawing for two frames",
+        "prompt": "In a 24 fps timeline, change the character pose every two frames through the walk. Keep the camera move at the full frame rate."
+      }
+    ]
+  },
+  {
+    "id": "line-boil-or-wiggle",
+    "category": "Style",
+    "question": "Make the drawing feel alive while it holds.",
+    "cue": "Compare a small outline variation with a deliberately deforming path.",
+    "url": "http://127.0.0.1:8080/comparisons/line-boil-or-wiggle/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Line boil",
+        "label": "Vary the ink outline gently",
+        "prompt": "Cycle three hand-drawn versions of the outline while the badge’s position stays fixed. Keep the lettering steady."
+      },
+      {
+        "key": "B",
+        "name": "Wiggle Paths",
+        "label": "Move the path vertices with a larger motion",
+        "prompt": "Apply a restrained wobble to the illustrated burst while keeping the product label still."
+      }
+    ]
+  },
+  {
+    "id": "how-or-show",
+    "category": "Ads",
+    "question": "Prove what the product can do.",
+    "cue": "One teaches the steps and one shows the central action and result.",
+    "url": "http://127.0.0.1:8080/comparisons/how-or-show/",
+    "options": [
+      {
+        "key": "A",
+        "name": "How-to ad",
+        "label": "Teach the sequence",
+        "prompt": "Show how to hang the hook in three numbered steps, with the final shot showing it holding a bag."
+      },
+      {
+        "key": "B",
+        "name": "Product demo",
+        "label": "Show the feature in action",
+        "prompt": "Show a bottle go in cold, display the temperature reading, then repeat with the insulated sleeve."
+      }
+    ]
+  },
+  {
+    "id": "hook-question-answer",
+    "category": "Ads",
+    "question": "Start with a reason to keep watching.",
+    "cue": "One opens a question and one leads with a clear message.",
+    "url": "http://127.0.0.1:8080/comparisons/hook-question-answer/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Question hook",
+        "label": "Ask a question first",
+        "prompt": "Put “Why is this export blurry?” over the flawed result, then resolve it with a settings demo."
+      },
+      {
+        "key": "B",
+        "name": "Headline hook",
+        "label": "Lead with an on-screen claim",
+        "prompt": "Start on the in-use product with “Pack for two days in one pouch” centered above it for the opening second."
+      }
+    ]
+  },
+  {
+    "id": "proof-two-ways",
+    "category": "Ads",
+    "question": "Give the claim some proof.",
+    "cue": "Compare a customer explaining it with two conditions shown side by side.",
+    "url": "http://127.0.0.1:8080/comparisons/proof-two-ways/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Testimonial",
+        "label": "Show someone describing their result",
+        "prompt": "Lead with the customer’s approved quote about finding files, then show their real search workflow."
+      },
+      {
+        "key": "B",
+        "name": "Split-screen proof",
+        "label": "Show the difference at the same time",
+        "prompt": "Line up the hands in both halves and start both timers on the same frame."
+      }
+    ]
+  },
+  {
+    "id": "one-or-many-openers",
+    "category": "Ads",
+    "question": "Make another version of the ad.",
+    "cue": "Look at which sections of the timeline actually change.",
+    "url": "http://127.0.0.1:8080/comparisons/one-or-many-openers/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Hook variant",
+        "label": "Swap just the opening",
+        "prompt": "Export a question hook and a product-in-use hook. Start the identical body at 0:02 in both versions."
+      },
+      {
+        "key": "B",
+        "name": "Modular creative",
+        "label": "Swap the hook and proof independently",
+        "prompt": "Shoot three openings and two proof modules that enter and exit on compatible actions, so any opening can connect to either proof."
+      }
+    ]
+  },
+  {
+    "id": "short-or-local",
+    "category": "Ads",
+    "question": "Version this edit for another placement.",
+    "cue": "Compare a change to edit length with one to the final graphics.",
+    "url": "http://127.0.0.1:8080/comparisons/short-or-local/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cutdown",
+        "label": "Rebuild it at a shorter duration",
+        "prompt": "Rebuild the 20-second ad as a six-second cut with one opening action, one proof shot, and a readable final CTA."
+      },
+      {
+        "key": "B",
+        "name": "End card swap",
+        "label": "Replace the closing graphic",
+        "prompt": "Replace the last 48 frames in the 24 fps master with the approved French end card. Keep all frames and audio before the replacement point identical."
+      }
+    ]
+  },
+  {
+    "id": "captions-two-ways",
+    "category": "Delivery",
+    "question": "Put captions on this version.",
+    "cue": "One caption is part of the picture and one can toggle independently.",
+    "url": "http://127.0.0.1:8080/comparisons/captions-two-ways/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Burned-in captions",
+        "label": "Render captions into the video",
+        "prompt": "Render the approved captions into the picture of the 9:16 export. Inspect the export with the player’s captions turned off and confirm the rendered text is still visible."
+      },
+      {
+        "key": "B",
+        "name": "Sidecar captions",
+        "label": "Keep the timed text separate",
+        "prompt": "Export the approved SRT alongside the clean master and spot-check timing against the first and last spoken lines."
+      }
+    ]
+  },
+  {
+    "id": "build-before-animate",
+    "category": "Planning",
+    "question": "Review the direction before making the full video.",
+    "cue": "One establishes the finished look and one establishes the timing.",
+    "url": "http://127.0.0.1:8080/comparisons/build-before-animate/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Style frame",
+        "label": "Show a finished-looking still",
+        "prompt": "Make a style frame for the hero shot showing the exact type hierarchy, palette, product material, lighting, and grain."
+      },
+      {
+        "key": "B",
+        "name": "Animatic",
+        "label": "Time rough shots to the edit",
+        "prompt": "Cut the four boards against scratch narration and check whether the proof shot has time to register before the CTA."
+      }
+    ]
+  },
+  {
+    "id": "block-or-polish",
+    "category": "Planning",
+    "question": "Check what is ready to review.",
+    "cue": "Staging comes first, then the sequence can be cut together.",
+    "url": "http://127.0.0.1:8080/comparisons/block-or-polish/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Blocking",
+        "label": "Check the poses and placements",
+        "prompt": "Block the mascot’s three silhouettes and the camera stops using flat shapes, then play them in order at edit speed."
+      },
+      {
+        "key": "B",
+        "name": "Rough cut",
+        "label": "Review the assembled edit",
+        "prompt": "Assemble the real opening, product demo, proof, and close with temporary titles and leave handles around each cut."
+      }
+    ]
+  },
+  {
+    "id": "looks-or-sequence",
+    "category": "Planning",
+    "question": "Give the editor references they can act on.",
+    "cue": "One collects influences and the other shows the project's designed shots.",
+    "url": "http://127.0.0.1:8080/comparisons/looks-or-sequence/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Mood board",
+        "label": "Choose the visual references",
+        "prompt": "Make one six-image reference board. Annotate two examples for type and color, two for paper texture, and two for lighting and composition."
+      },
+      {
+        "key": "B",
+        "name": "Design boards",
+        "label": "Design a sequence of frames",
+        "prompt": "Lay out four designed 9:16 frames at the hook, reveal, overlay, and end-card beats, using final artwork, typography, and palette as a sequence."
+      }
+    ]
+  },
+  {
+    "id": "tracking-or-pinning",
+    "category": "Compositing",
+    "question": "Put the actual UI on a phone shot.",
+    "cue": "See the difference between following a plane and mapping an insert to its corners.",
+    "url": "http://127.0.0.1:8080/comparisons/tracking-or-pinning/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Planar tracking",
+        "label": "Solve the plane's movement",
+        "prompt": "Track the phone’s glass plane from pickup to tilt and apply that solve to the screen insert."
+      },
+      {
+        "key": "B",
+        "name": "Corner pin",
+        "label": "Fit the insert to the four corners",
+        "prompt": "Align the UI artwork’s corners to the four display corners and preserve the screen’s bevel."
+      }
+    ]
+  },
+  {
+    "id": "key-cleanup",
+    "category": "Compositing",
+    "question": "Clean the foreground edge.",
+    "cue": "One softens the matte boundary and one removes reflected key color.",
+    "url": "http://127.0.0.1:8080/comparisons/key-cleanup/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Edge feather",
+        "label": "Soften the matte edge",
+        "prompt": "Feather the insert at one or two pixels to blend into the existing display bezel while keeping the text sharp."
+      },
+      {
+        "key": "B",
+        "name": "Spill suppression",
+        "label": "Remove the green edge color",
+        "prompt": "Remove the green rim from the presenter’s hair while preserving their original skin tone."
+      }
+    ]
+  },
+  {
+    "id": "logo-or-lettering",
+    "category": "AI fixes",
+    "question": "Keep this package art consistent.",
+    "cue": "On the left side of each diagram, watch for position drift or changed letter shapes.",
+    "url": "http://127.0.0.1:8080/comparisons/logo-or-lettering/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Logo drift",
+        "label": "Inspect whether the mark moves",
+        "prompt": "Use the original logo artwork as an overlay attached to a tracked product surface. Check the first, middle, and last frames for changes in relative position, scale, or letter shapes."
+      },
+      {
+        "key": "B",
+        "name": "Warped lettering",
+        "label": "Inspect whether the glyphs deform",
+        "prompt": "Replace the distorted words on the package with the approved label artwork. Track the label to the package so its letters stay stable, readable, and unchanged as the package moves."
+      }
+    ]
+  },
+  {
+    "id": "flicker-or-texture",
+    "category": "AI fixes",
+    "question": "Find what is breaking between frames.",
+    "cue": "Compare exposure changes with the material sliding across the object.",
+    "url": "http://127.0.0.1:8080/comparisons/flicker-or-texture/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Temporal flicker",
+        "label": "Look for repeated exposure changes",
+        "prompt": "Keep exposure and the backdrop tone stable through the turn. Preserve the deliberate specular movement on the cap."
+      },
+      {
+        "key": "B",
+        "name": "Texture swimming",
+        "label": "Look for a moving surface pattern",
+        "prompt": "Lock the woodgrain to the handle so each knot stays anchored as the handle rotates."
+      }
+    ]
+  },
+  {
+    "id": "camera-or-background",
+    "category": "AI fixes",
+    "question": "Find the movement that should stay locked.",
+    "cue": "One drifts the whole viewpoint and the other warps the set itself.",
+    "url": "http://127.0.0.1:8080/comparisons/camera-or-background/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Unmotivated camera drift",
+        "label": "Watch the entire frame",
+        "prompt": "Hold the camera and vanishing lines fixed for the whole shot while only the product rotates."
+      },
+      {
+        "key": "B",
+        "name": "Background breathing",
+        "label": "Watch the set edges flex",
+        "prompt": "Lock the wall and shelf edges to the original plate and let only the presenter’s sleeve move."
+      }
+    ]
+  },
+  {
+    "id": "reference-start-or-end",
+    "category": "AI direction",
+    "question": "Lock the critical frame in a shot.",
+    "cue": "Compare an opening anchor with an ending anchor.",
+    "url": "http://127.0.0.1:8080/comparisons/reference-start-or-end/",
+    "options": [
+      {
+        "key": "A",
+        "name": "First-frame conditioning",
+        "label": "Start on a supplied composition",
+        "prompt": "Use the approved side-angle still as the first frame, then animate only the box opening."
+      },
+      {
+        "key": "B",
+        "name": "End-frame conditioning",
+        "label": "Finish on a supplied composition",
+        "prompt": "Supply the approved two-bottle still as the final frame reference where the tool supports it. Set the motion to settle into that layout and hold it for the final twelve frames."
+      }
+    ]
+  },
+  {
+    "id": "sound-lead-or-hit",
+    "category": "Sound",
+    "question": "Pick where the sound meets the movement.",
+    "cue": "One builds toward the reveal and one lands on contact.",
+    "url": "http://127.0.0.1:8080/comparisons/sound-lead-or-hit/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Riser",
+        "label": "Build energy before the reveal",
+        "prompt": "Build a soft riser under the product turn and let its peak lead into the reveal frame."
+      },
+      {
+        "key": "B",
+        "name": "Impact hit",
+        "label": "Land one sound on the contact",
+        "prompt": "Place a dry impact on the frame the heavy lid snaps shut and trim the tail before the voice starts."
+      }
+    ]
+  },
+  {
+    "id": "motion-or-motif",
+    "category": "Sound",
+    "question": "Give this brand animation a sound.",
+    "cue": "Compare a movement sound with a recognizable note pattern.",
+    "url": "http://127.0.0.1:8080/comparisons/motion-or-motif/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Whoosh",
+        "label": "Follow the movement with sound",
+        "prompt": "Pan a light whoosh left to right across the eight frames when the card crosses the screen."
+      },
+      {
+        "key": "B",
+        "name": "Sonic logo",
+        "label": "Play a reusable brand motif",
+        "prompt": "Place the approved three-note brand mnemonic starting on frame 108 as the symbol locks up. Preserve the supplied sound’s pitch and timing across both variants."
+      }
+    ]
+  },
+  {
+    "id": "focus-pull-or-hold",
+    "category": "Camera",
+    "question": "Tell the viewer which object to look at.",
+    "cue": "Watch where sharpness travels as the shot progresses.",
+    "url": "http://127.0.0.1:8080/comparisons/focus-pull-or-hold/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Rack focus",
+        "label": "Shift focus from front to back",
+        "prompt": "Rack focus from the front bottle to the product box behind it while keeping the frame locked."
+      },
+      {
+        "key": "B",
+        "name": "Shallow focus",
+        "label": "Keep the front subject sharp",
+        "prompt": "Focus on the front bottle and leave the distant box softly defocused."
+      }
+    ]
+  },
+  {
+    "id": "focus-all-or-split",
+    "category": "Camera",
+    "question": "Make both subjects readable.",
+    "cue": "One uses a broad focus range. The other uses separate optical zones.",
+    "url": "http://127.0.0.1:8080/comparisons/focus-all-or-split/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Deep focus",
+        "label": "Keep the entire depth legible",
+        "prompt": "Keep both the bottle in front and the box behind it sharp through the hold."
+      },
+      {
+        "key": "B",
+        "name": "Split-diopter shot",
+        "label": "Hold near and far on separate sides",
+        "prompt": "Keep the foreground bottle on the right and far box on the left sharp, with the seam hidden along the set divider."
+      }
+    ]
+  },
+  {
+    "id": "dolly-zoom-or-optical",
+    "category": "Camera",
+    "question": "Make the shot feel like it closes in.",
+    "cue": "Watch what changes relative to the bottle.",
+    "url": "http://127.0.0.1:8080/comparisons/dolly-zoom-or-optical/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Dolly zoom",
+        "label": "Hold the subject size as perspective shifts",
+        "prompt": "Move closer and zoom out together to hold the bottle size, exposing more of the background."
+      },
+      {
+        "key": "B",
+        "name": "Optical zoom",
+        "label": "Magnify the whole view",
+        "prompt": "Zoom in from a fixed camera position so the product and background both enlarge."
+      }
+    ]
+  },
+  {
+    "id": "height-or-look",
+    "category": "Camera",
+    "question": "Look up from the bottom of this product.",
+    "cue": "Compare moving the camera upward with rotating it in place.",
+    "url": "http://127.0.0.1:8080/comparisons/height-or-look/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Pedestal shot",
+        "label": "Raise the camera's height",
+        "prompt": "Raise the camera from the package base toward the cap while maintaining a level viewpoint."
+      },
+      {
+        "key": "B",
+        "name": "Camera tilt",
+        "label": "Pivot the camera upward",
+        "prompt": "Tilt up from the bottle base to the top without raising the camera."
+      }
+    ]
+  },
+  {
+    "id": "eye-or-low",
+    "category": "Camera",
+    "question": "Make the hero object feel imposing.",
+    "cue": "Compare ordinary viewing height with an angle from below.",
+    "url": "http://127.0.0.1:8080/comparisons/eye-or-low/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Eye-level shot",
+        "label": "Approach it straight on",
+        "prompt": "Frame the product square on at label height and keep the horizon level."
+      },
+      {
+        "key": "B",
+        "name": "Low-angle shot",
+        "label": "Look up at the object",
+        "prompt": "Put the lens below the product, tilt up toward the cap, and retain a glimpse of the underside."
+      }
+    ]
+  },
+  {
+    "id": "high-or-top",
+    "category": "Camera",
+    "question": "Show how everything is arranged.",
+    "cue": "The two angles show different amounts of the sides.",
+    "url": "http://127.0.0.1:8080/comparisons/high-or-top/",
+    "options": [
+      {
+        "key": "A",
+        "name": "High-angle shot",
+        "label": "Look down at a slant",
+        "prompt": "Place the camera above the label line, angle down, and keep the top surface visible."
+      },
+      {
+        "key": "B",
+        "name": "Overhead shot",
+        "label": "Look straight down",
+        "prompt": "Frame the product and its components directly overhead, with parallel tabletop edges."
+      }
+    ]
+  },
+  {
+    "id": "dutch-or-level",
+    "category": "Camera",
+    "question": "Make the framing feel off balance.",
+    "cue": "Watch the horizon while the camera rolls.",
+    "url": "http://127.0.0.1:8080/comparisons/dutch-or-level/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Eye-level shot",
+        "label": "Keep the framing level",
+        "prompt": "Frame the product square on at label height and keep the horizon level."
+      },
+      {
+        "key": "B",
+        "name": "Dutch angle",
+        "label": "Roll the horizon diagonally",
+        "prompt": "Roll the framing clockwise by about twelve degrees during the reveal."
+      }
+    ]
+  },
+  {
+    "id": "pov-or-shoulder",
+    "category": "Camera",
+    "question": "Show this through the shopper's experience.",
+    "cue": "One adopts the shopper's view and the other locates us behind them.",
+    "url": "http://127.0.0.1:8080/comparisons/pov-or-shoulder/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Point-of-view shot",
+        "label": "Use the shopper's own viewpoint",
+        "prompt": "Show two hands reaching for the product as if the viewer were picking it up."
+      },
+      {
+        "key": "B",
+        "name": "Over-the-shoulder shot",
+        "label": "Stay behind the shopper",
+        "prompt": "Film the product from behind the shopper's shoulder, with the shoulder soft along the left edge."
+      }
+    ]
+  },
+  {
+    "id": "wide-or-extreme",
+    "category": "Camera",
+    "question": "Decide how much of the set matters.",
+    "cue": "Look at how much of the scene is visible.",
+    "url": "http://127.0.0.1:8080/comparisons/wide-or-extreme/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Wide shot",
+        "label": "Show the context around the product",
+        "prompt": "Start with the full shelf and several objects around the bottle before changing scale."
+      },
+      {
+        "key": "B",
+        "name": "Extreme close-up",
+        "label": "Isolate a single detail",
+        "prompt": "Cut from the complete product to the letters and surface around the mark."
+      }
+    ]
+  },
+  {
+    "id": "detail-or-reaction",
+    "category": "Editing",
+    "question": "Tell us what to notice when the cap opens.",
+    "cue": "Compare a mechanism detail with the response to the action.",
+    "url": "http://127.0.0.1:8080/comparisons/detail-or-reaction/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Insert shot",
+        "label": "Cut to the opening cap",
+        "prompt": "Cut to a tight shot of the cap as it opens, then return to the product view."
+      },
+      {
+        "key": "B",
+        "name": "Reaction shot",
+        "label": "Cut to the viewer's response",
+        "prompt": "Cut from the opening product to the viewer's expression, then back to the result."
+      }
+    ]
+  },
+  {
+    "id": "truck-or-flat",
+    "category": "Camera",
+    "question": "Move sideways past the product.",
+    "cue": "Watch the changing relationship between objects at different distances.",
+    "url": "http://127.0.0.1:8080/comparisons/truck-or-flat/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Truck shot",
+        "label": "Move through the scene",
+        "prompt": "Truck right past a foreground plant with the bottle and backdrop at different depths."
+      },
+      {
+        "key": "B",
+        "name": "Flat pan",
+        "label": "Slide a single image sideways",
+        "prompt": "Slide the whole still 52 px to the left, keeping the fern, bottle and backdrop locked together. Ease to a stop without zooming."
+      }
+    ]
+  },
+  {
+    "id": "intensity",
+    "category": "Color grading",
+    "question": "Make the colors pop.",
+    "cue": "Compare the label with the already rich amber glass.",
+    "url": "http://127.0.0.1:8080/comparisons/intensity/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Saturation",
+        "label": "Strengthen every color",
+        "prompt": "Raise overall saturation until the amber bottle looks richer. Stop before the orange loses detail."
+      },
+      {
+        "key": "B",
+        "name": "Vibrance",
+        "label": "Favor muted colors",
+        "prompt": "Bring up the muted gold in the backdrop with vibrance. Keep the amber glass close to its original color."
+      }
+    ]
+  },
+  {
+    "id": "levels",
+    "category": "Color grading",
+    "question": "Open up one end of the tonal range.",
+    "cue": "Look at the dark cap first, then the white label.",
+    "url": "http://127.0.0.1:8080/comparisons/levels/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Lift",
+        "label": "Raise the dark end",
+        "prompt": "Lift the black point until the ribs on the cap are visible. Keep the brightest paper near its starting level."
+      },
+      {
+        "key": "B",
+        "name": "Gain",
+        "label": "Raise the bright end",
+        "prompt": "Raise gain to brighten the label and the glass highlights. Keep the darkest leaf shadows anchored."
+      }
+    ]
+  },
+  {
+    "id": "clipping",
+    "category": "Color grading",
+    "question": "See where the texture disappears.",
+    "cue": "The cap goes solid black on one side. The label goes flat white on the other.",
+    "url": "http://127.0.0.1:8080/comparisons/clipping/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Crushed blacks",
+        "label": "Lose shadow detail",
+        "prompt": "For a stark silhouette, crush the darkest leaves to black. Preserve the midtones in the bottle."
+      },
+      {
+        "key": "B",
+        "name": "Clipped highlights",
+        "label": "Lose highlight detail",
+        "prompt": "Push exposure until the patch of sunlight clips to white. Keep the lettering on the bottle legible."
+      }
+    ]
+  },
+  {
+    "id": "process",
+    "category": "Color grading",
+    "question": "Give the image a film treatment.",
+    "cue": "Compare the neutral label and the shadows on the table.",
+    "url": "http://127.0.0.1:8080/comparisons/process/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Bleach bypass",
+        "label": "Build dense, muted contrast",
+        "prompt": "Apply a bleach bypass look to the bottle shot. Cut saturation in half and deepen the shadows with an S-curve, keeping detail in the white label."
+      },
+      {
+        "key": "B",
+        "name": "Cross processing",
+        "label": "Shift the color relationships",
+        "prompt": "Simulate a cross-processed print with greenish shadows and warm yellow highlights. Hold the camera still."
+      }
+    ]
+  },
+  {
+    "id": "bars",
+    "category": "Framing",
+    "question": "Fit one aspect ratio inside another.",
+    "cue": "Watch where the unused space falls.",
+    "url": "http://127.0.0.1:8080/comparisons/bars/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Letterboxing",
+        "label": "Add bars above and below",
+        "prompt": "Fit the full widescreen master into a 16:9 frame. Center it with equal black bars above and below."
+      },
+      {
+        "key": "B",
+        "name": "Pillarboxing",
+        "label": "Add bars on either side",
+        "prompt": "Fit the full 4:3 archival shot into the 16:9 sequence. Keep the proportions and center the side bars."
+      }
+    ]
+  },
+  {
+    "id": "edge",
+    "category": "Transitions",
+    "question": "Bring the next shot in from the side.",
+    "cue": "Watch whether the bottle crosses the edge or travels with it.",
+    "url": "http://127.0.0.1:8080/comparisons/edge/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Wipe transition",
+        "label": "Reveal a stationary image",
+        "prompt": "Reveal the cool setup with a straight edge traveling left to right. Keep both product shots stationary."
+      },
+      {
+        "key": "B",
+        "name": "Push transition",
+        "label": "Move both shots together",
+        "prompt": "Push the cool shot in from the left and move the warm shot right at the same speed. Keep their edges touching."
+      }
+    ]
+  },
+  {
+    "id": "dip",
+    "category": "Transitions",
+    "question": "Pass through a solid color.",
+    "cue": "Check the frame exactly halfway through.",
+    "url": "http://127.0.0.1:8080/comparisons/dip/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Dip to black",
+        "label": "Darken between shots",
+        "prompt": "Fade the warm set to black in eight frames. Bring the second setup up from black over the next eight."
+      },
+      {
+        "key": "B",
+        "name": "Dip to white",
+        "label": "Brighten between shots",
+        "prompt": "Fade the first setup to white, then fade the next one in from that same white over six frames."
+      }
+    ]
+  },
+  {
+    "id": "sweep",
+    "category": "Transitions",
+    "question": "Choose the shape of the reveal.",
+    "cue": "The boundary turns on the left and splits in two on the right.",
+    "url": "http://127.0.0.1:8080/comparisons/sweep/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Clock wipe",
+        "label": "Sweep around a pivot",
+        "prompt": "Start at twelve o’clock and wipe clockwise around the center of the label for one full turn."
+      },
+      {
+        "key": "B",
+        "name": "Barn doors transition",
+        "label": "Open from the center",
+        "prompt": "Open two vertical edges outward from the center. Reveal the cooler shot between them."
+      }
+    ]
+  },
+  {
+    "id": "radial",
+    "category": "Transitions",
+    "question": "Blur the shot into motion.",
+    "cue": "Look at the direction of the streaks near the corners.",
+    "url": "http://127.0.0.1:8080/comparisons/radial/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Zoom blur",
+        "label": "Streak away from a point",
+        "prompt": "Build a brief zoom blur centered on the label, stretching the outside edges radially. Resolve back to sharp focus."
+      },
+      {
+        "key": "B",
+        "name": "Spin blur",
+        "label": "Curve around a point",
+        "prompt": "Spin the blur around the middle of the label. Keep the axis readable and lengthen the streaks toward the corners."
+      }
+    ]
+  },
+  {
+    "id": "shutter",
+    "category": "Motion design",
+    "question": "Show the path of a fast object.",
+    "cue": "Look for a continuous streak or distinct silhouettes.",
+    "url": "http://127.0.0.1:8080/comparisons/shutter/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Motion blur",
+        "label": "Blend the exposure",
+        "prompt": "Give the moving ball a short horizontal blur proportional to its speed. Keep the background sharp."
+      },
+      {
+        "key": "B",
+        "name": "Stroboscopic effect",
+        "label": "Separate the positions",
+        "prompt": "Show the moving ball at six evenly spaced instants on one frame, with crisp gaps between impressions."
+      }
+    ]
+  },
+  {
+    "id": "mask",
+    "category": "Motion design",
+    "question": "Put a picture inside a shape.",
+    "cue": "Watch the hard silhouette and the soft painted edge.",
+    "url": "http://127.0.0.1:8080/comparisons/mask/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Clipping mask",
+        "label": "Use another layer’s outline",
+        "prompt": "Clip the product photo to a circular shape layer. Slide the circle across the stationary image."
+      },
+      {
+        "key": "B",
+        "name": "Layer mask",
+        "label": "Paint visibility on the layer",
+        "prompt": "Paint a soft white stripe into a black layer mask to reveal the label. Feather both edges into the dark field."
+      }
+    ]
+  },
+  {
+    "id": "fade",
+    "category": "Sound design",
+    "question": "Bring the music in or take it out.",
+    "cue": "Listen for which end of the phrase is quiet.",
+    "url": "http://127.0.0.1:8080/comparisons/fade/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Fade in",
+        "label": "Grow from silence",
+        "prompt": "Fade the opening chord up from silence over three seconds. Hold the pitch steady."
+      },
+      {
+        "key": "B",
+        "name": "Fade out",
+        "label": "Disappear into silence",
+        "prompt": "Start the chord at its normal level and fade it to silence before the final cut."
+      }
+    ]
+  },
+  {
+    "id": "filter",
+    "category": "Sound design",
+    "question": "Change the weight of the sound.",
+    "cue": "Listen for the bass under the bright upper notes.",
+    "url": "http://127.0.0.1:8080/comparisons/filter/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Low-pass filter",
+        "label": "Keep the low end",
+        "prompt": "Low-pass the music at 450 Hz so the high notes recede and the bass remains."
+      },
+      {
+        "key": "B",
+        "name": "High-pass filter",
+        "label": "Keep the high end",
+        "prompt": "High-pass the same music at 900 Hz to thin out the bass and leave the bright notes."
+      }
+    ]
+  },
+  {
+    "id": "room",
+    "category": "Sound design",
+    "question": "Give a short sound some space.",
+    "cue": "Count the echoes or listen for a smooth tail.",
+    "url": "http://127.0.0.1:8080/comparisons/room/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Delay",
+        "label": "Repeat the sound",
+        "prompt": "Repeat each pluck at 320 ms intervals and turn each echo down until it disappears."
+      },
+      {
+        "key": "B",
+        "name": "Reverb",
+        "label": "Surround it with reflections",
+        "prompt": "Put the pluck in a small hall. Let the reflections decay smoothly for about one second."
+      }
+    ]
+  },
+  {
+    "id": "modulate",
+    "category": "Sound design",
+    "question": "Make the sustained note waver.",
+    "cue": "Listen for a change in loudness or a change in tuning.",
+    "url": "http://127.0.0.1:8080/comparisons/modulate/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Tremolo",
+        "label": "Pulse the level",
+        "prompt": "Pulse the level of the sustained note five times per second without moving its pitch."
+      },
+      {
+        "key": "B",
+        "name": "Vibrato",
+        "label": "Bend the pitch",
+        "prompt": "Rock the sustained note gently above and below pitch five times per second. Hold its level steady."
+      }
+    ]
+  },
+  {
+    "id": "duration",
+    "category": "Sound design",
+    "question": "Change the pitch or the duration.",
+    "cue": "Listen to where the final note lands.",
+    "url": "http://127.0.0.1:8080/comparisons/duration/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Pitch shift",
+        "label": "Transpose the notes",
+        "prompt": "Transpose the three-note phrase up one octave. Keep the start and release of each note in place."
+      },
+      {
+        "key": "B",
+        "name": "Time stretching",
+        "label": "Lengthen the phrase",
+        "prompt": "Play the phrase at half speed with pitch preservation. Double the length of each note and gap."
+      }
+    ]
+  },
+  {
+    "id": "dynamics",
+    "category": "Sound design",
+    "question": "Shape the energy of the phrase.",
+    "cue": "Listen to the strength of the repeated notes.",
+    "url": "http://127.0.0.1:8080/comparisons/dynamics/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Crescendo",
+        "label": "Build note by note",
+        "prompt": "Play eight even pulses on the same note, making each one a little louder than the last."
+      },
+      {
+        "key": "B",
+        "name": "Diminuendo",
+        "label": "Soften note by note",
+        "prompt": "Repeat the same note eight times at a steady tempo and reduce the level with each attack."
+      }
+    ]
+  },
+  {
+    "id": "echo",
+    "category": "Sound design",
+    "question": "Place an echo behind the sound.",
+    "cue": "Use headphones to locate the returning sound.",
+    "url": "http://127.0.0.1:8080/comparisons/echo/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Slapback delay",
+        "label": "Add one quick repeat",
+        "prompt": "Add a single quieter echo 110 ms after the pluck. Turn feedback off."
+      },
+      {
+        "key": "B",
+        "name": "Ping-pong delay",
+        "label": "Bounce repeats between channels",
+        "prompt": "Send the pluck through a stereo delay with a 320 ms interval. Alternate sides and fade each repeat."
+      }
+    ]
+  },
+  {
+    "id": "title-motion",
+    "category": "Title motion",
+    "question": "Should it slide neatly into place, or shoot past its mark and settle back?",
+    "cue": "Watch where the baseline lands.",
+    "url": "http://127.0.0.1:8080/comparisons/title-motion/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Ease-out",
+        "label": "Land gently",
+        "prompt": "Move the title up 64 px over 0.5 s with ease-out. Finish on its baseline."
+      },
+      {
+        "key": "B",
+        "name": "Overshoot",
+        "label": "Go past, then settle",
+        "prompt": "Move the title up 64 px, pass its baseline by 10 px, then settle back within 0.5 s."
+      }
+    ]
+  },
+  {
+    "id": "closer",
+    "category": "Camera distance",
+    "question": "Should the whole view enlarge together, or should it feel like the camera is moving through the space?",
+    "cue": "Compare the foreground rings with the mountain.",
+    "url": "http://127.0.0.1:8080/comparisons/closer/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Zoom in",
+        "label": "Enlarge the view",
+        "prompt": "Over 1.2 s zoom from a medium view to a tighter view, keeping the subject centered. For flat footage, animate scale from 100% to 135% if resolution permits."
+      },
+      {
+        "key": "B",
+        "name": "Dolly in",
+        "label": "Travel forward",
+        "prompt": "Move the camera toward the subject over 1.2 s. Let the near objects expand faster than the background. Use camera-ready footage, a 3D scene, or depth layers."
+      }
+    ]
+  },
+  {
+    "id": "look-around",
+    "category": "Camera direction",
+    "question": "Should we look across the landscape, or look up from the shore to the sky?",
+    "cue": "The tripod stays in one place.",
+    "url": "http://127.0.0.1:8080/comparisons/look-around/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Pan",
+        "label": "Look sideways",
+        "prompt": "Pan right from the left shore to the sun over 1.5 s, keeping the horizon level."
+      },
+      {
+        "key": "B",
+        "name": "Tilt",
+        "label": "Look upward",
+        "prompt": "Tilt up from the shore toward the sky over 1.5 s, keeping the camera position fixed."
+      }
+    ]
+  },
+  {
+    "id": "split-edit",
+    "category": "Sound across a cut",
+    "question": "Should we hear the beach before we see it, or keep hearing the station after the beach appears?",
+    "cue": "Compare when PICTURE and SOUND switch.",
+    "url": "http://127.0.0.1:8080/comparisons/split-edit/",
+    "options": [
+      {
+        "key": "A",
+        "name": "J-cut",
+        "label": "Hear the next place early",
+        "prompt": "Bring the beach ambience in 0.4 s before the picture cuts from the station to the shore."
+      },
+      {
+        "key": "B",
+        "name": "L-cut",
+        "label": "Let the old sound linger",
+        "prompt": "Cut the picture to the shore and carry the station sound for another 0.4 s."
+      }
+    ]
+  },
+  {
+    "id": "visual-transition",
+    "category": "Picture transitions",
+    "question": "Should the two pictures overlap, or should the screen briefly go dark between them?",
+    "cue": "Watch the midpoint of the change.",
+    "url": "http://127.0.0.1:8080/comparisons/visual-transition/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Cross dissolve",
+        "label": "Blend the pictures",
+        "prompt": "Blend the outgoing station picture into the incoming shore picture over 0.6 s. Center the mix on the cut."
+      },
+      {
+        "key": "B",
+        "name": "Dip to black",
+        "label": "Pass through black",
+        "prompt": "Fade the station to black over 0.3 s, then bring the shore up from black over 0.3 s."
+      }
+    ]
+  },
+  {
+    "id": "cover-cut",
+    "category": "Cutting for pace",
+    "question": "Should we see the moment skip ahead, or look at a detail while the time is removed?",
+    "cue": "Follow the moving train through the cut.",
+    "url": "http://127.0.0.1:8080/comparisons/cover-cut/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Jump cut",
+        "label": "Skip ahead in the same view",
+        "prompt": "Remove the wait in the middle of the take. Join the remaining shots in the same framing so the train jumps forward."
+      },
+      {
+        "key": "B",
+        "name": "Cutaway",
+        "label": "Show a nearby detail",
+        "prompt": "Cover the shortened pause with 0.8 s of the station clock, then return to the train farther down the platform. Keep the underlying sound continuous."
+      }
+    ]
+  },
+  {
+    "id": "moment",
+    "category": "Timing",
+    "question": "Should the action keep moving slowly, or should one exact frame stay on screen?",
+    "cue": "Watch the ball as it crosses the center mark.",
+    "url": "http://127.0.0.1:8080/comparisons/moment/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Slow motion",
+        "label": "Keep moving, slowly",
+        "prompt": "Play the selected section at 25% speed through the center mark, then resume normal speed. Choose frame interpolation for the available footage."
+      },
+      {
+        "key": "B",
+        "name": "Freeze frame",
+        "label": "Hold one instant",
+        "prompt": "Hold the frame where the ball reaches the center mark for 0.7 s, then resume the action from that point."
+      }
+    ]
+  },
+  {
+    "id": "caption-reveal",
+    "category": "Text reveals",
+    "question": "Should individual letters type on, or should each whole word arrive together?",
+    "cue": "Both captions finish with the same line.",
+    "url": "http://127.0.0.1:8080/comparisons/caption-reveal/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Typewriter reveal",
+        "label": "Letter by letter",
+        "prompt": "Reveal “Take it slow” one character at a time across 1.2 s. Anchor the full text block so the letters stay in place."
+      },
+      {
+        "key": "B",
+        "name": "Word-by-word reveal",
+        "label": "One whole word at a time",
+        "prompt": "Reveal “Take”, then “it”, then “slow” on successive beats. Keep earlier words visible and reserve space for the whole line."
+      }
+    ]
+  },
+  {
+    "id": "music-level",
+    "category": "Audio levels",
+    "question": "Should the music return after the foreground cue, or disappear for the rest of the scene?",
+    "cue": "Follow the music level across the cue.",
+    "url": "http://127.0.0.1:8080/comparisons/music-level/",
+    "options": [
+      {
+        "key": "A",
+        "name": "Audio ducking",
+        "label": "Dip and come back",
+        "prompt": "Under the line of dialogue, lower the music by 12 dB as a starting point. Recover over 0.25 s once the line ends. Listen at the intended playback volume."
+      },
+      {
+        "key": "B",
+        "name": "Audio fade-out",
+        "label": "Fade to silence",
+        "prompt": "Fade the music to silence across 0.7 s at the cue and leave it silent for the rest of this scene."
+      }
+    ]
+  }
+]
