@@ -25,14 +25,15 @@ function chunk(name, ...parts) {
     Buffer.alloc(payload.length % 2),
   ]);
 }
-// A WebP animation has a transparent-free canvas and complete, independently
-// readable frames. The embedded VP8 data comes from the browser's own encoder.
+// The first frame fills the canvas. Later frames may redraw just the area
+// to the right of a fixed title. WebP stores the x offset in two-pixel units.
 // Container layout: https://developers.google.com/speed/webp/docs/riff_container
-function webp(frames, width, height, ms = 3600) {
-  const extent = Buffer.concat([integer(width - 1, 3), integer(height - 1, 3)]);
+function webp(frames, width, height, { ms = 3600, inset = 0 } = {}) {
+  assert(inset >= 0 && inset < width && inset % 2 === 0);
+  const extent = (x) => Buffer.concat([integer(width - x - 1, 3), integer(height - 1, 3)]);
   const parts = [
     Buffer.from('WEBP'),
-    chunk('VP8X', integer(2, 4), extent),
+    chunk('VP8X', integer(2, 4), extent(0)),
     chunk('ANIM', Buffer.from([0, 0, 0, 255, 0, 0])),
   ];
   const index = (i) => Math.round((ms * i) / frames.length);
@@ -54,12 +55,67 @@ function webp(frames, width, height, ms = 3600) {
     else unique.push({ payload, duration });
   }
   assert(unique.length > 1);
-  for (const { payload, duration } of unique)
-    parts.push(chunk('ANMF', Buffer.alloc(6), extent, integer(duration, 3), Buffer.of(2), payload));
+  for (const [i, { payload, duration }] of unique.entries()) {
+    const x = i === 0 ? 0 : inset;
+    const origin = Buffer.concat([integer(x / 2, 3), integer(0, 3)]);
+    parts.push(chunk('ANMF', origin, extent(x), integer(duration, 3), Buffer.of(2), payload));
+  }
   return chunk('RIFF', ...parts);
 }
-async function hero(page) {
-  const frames = await page.evaluate(() => {
+// Pair the wordmark and the moving study in one tile. The stacked type
+// stays legible even when GitHub narrows the tile to a phone screen.
+async function readmeCover(page) {
+  const layout = { width: 876, height: 336, inset: 400 };
+  const frames = await page.evaluate(async ({ width, height, inset }) => {
+    await document.fonts.load('850 116px DM');
+    const banner = document.createElement('canvas');
+    banner.width = width;
+    banner.height = height;
+    const moving = document.createElement('canvas');
+    moving.width = width - inset;
+    moving.height = height;
+    const panel = moving.getContext('2d', { alpha: false });
+    const art = document.createElement('canvas');
+    art.width = 540;
+    art.height = 382;
+    const c = banner.getContext('2d', { alpha: false });
+    const fade = panel.createLinearGradient(0, 0, 76, 0);
+    fade.addColorStop(0, '#0c0b0d');
+    fade.addColorStop(1, '#0c0b0d00');
+
+    c.fillStyle = '#0c0b0d';
+    c.fillRect(0, 0, banner.width, banner.height);
+    c.save();
+    c.translate(48, 39);
+    c.scale(1.62, 1.62);
+    c.fillStyle = '#ff5a26';
+    c.fill(new Path2D('M2 2H36V9H2ZM2 9H11V32H2ZM11 14H24V21H11Z'));
+    c.fillStyle = '#ffb188';
+    c.fill(new Path2D('M31 14Q32 22 40 23Q32 24 31 32Q30 24 22 23Q30 22 31 14Z'));
+    c.restore();
+    c.fillStyle = '#fffaf5';
+    c.font = '850 116px DM, sans-serif';
+    c.letterSpacing = '-7px';
+    c.fillText('Frame', 43, 191);
+    c.fillText('Tricks', 49, 287);
+
+    return Array.from({ length: 72 }, (_, index) => {
+      draw(art, 'pleated-halo', (0.418 + index / 72) % 1, 0.69);
+      panel.drawImage(art, -35, -23);
+      panel.fillStyle = fade;
+      panel.fillRect(0, 0, 76, height);
+      if (index) return moving.toDataURL('image/webp', 0.81);
+      c.drawImage(moving, inset, 0);
+      return banner.toDataURL('image/webp', 0.92);
+    });
+  }, layout);
+  save('hero.webp', webp(frames, layout.width, layout.height, { inset: layout.inset }));
+  save('poster.webp', decode(frames[0]));
+}
+
+// The website share card keeps its wide composition. Only the first frame is needed.
+async function socialCard(page) {
+  const firstFrame = await page.evaluate(() => {
     const cv = document.createElement('canvas');
     cv.width = 1232;
     cv.height = 474;
@@ -74,46 +130,39 @@ async function hero(page) {
       c.fillText(str, x, y);
       c.letterSpacing = '0px';
     };
-    const frames = [];
-    for (let j = 0; j < 72; j++) {
-      const v = j / 72,
-        phase = (0.418 + v) % 1;
-      c.fillStyle = '#0c0b0d';
-      c.fillRect(0, 0, cv.width, cv.height);
-      draw(art, 'pleated-halo', phase, 0.69);
-      c.drawImage(art, 500, 0, 741, 474);
-      const g = c.createLinearGradient(493, 0, 675, 0);
-      g.addColorStop(0, '#0c0b0d');
-      g.addColorStop(1, '#0c0b0d00');
-      c.fillStyle = g;
-      c.fillRect(490, 0, 186, 474);
-      c.save();
-      c.translate(60, 62);
-      c.scale(1.41, 1.41);
-      c.fillStyle = '#ff5a26';
-      c.fill(new Path2D('M2 2H36V9H2ZM2 9H11V32H2ZM11 14H24V21H11Z'));
-      c.fillStyle = '#ffb188';
-      c.fill(new Path2D('M31 14Q32 22 40 23Q32 24 31 32Q30 24 22 23Q30 22 31 14Z'));
-      c.restore();
-      print('Frame Tricks', 55, 233, 86, '#fffaf5', 755, 'DM', -5.5);
-      print('200 interactive motion studies', 62, 289, 33, '#d0c7c3', 475, 'DM', -1);
-      print('001', 62, 373, 18, '#ff8358', 500, 'Plex');
-      print('PLEATED HALO', 114, 373, 18, '#f4edeb', 500, 'Plex', 1);
-      const left = 62,
-        len = 470;
-      for (let i = 0; i <= 94; i++) {
-        const h = i % 10 === 0 ? 18 : i % 5 === 0 ? 11 : 6;
-        c.fillStyle = i / 94 <= phase ? '#ff7040' : '#585051';
-        c.fillRect(left + (len * i) / 94, 403 - h / 2, 1.6, h);
-      }
-      c.fillStyle = '#ff6b37';
-      c.fillRect(left + len * phase - 1.5, 388, 3, 30);
-      frames.push(cv.toDataURL('image/webp', 0.855));
+    const phase = 0.418;
+    c.fillStyle = '#0c0b0d';
+    c.fillRect(0, 0, cv.width, cv.height);
+    draw(art, 'pleated-halo', phase, 0.69);
+    c.drawImage(art, 500, 0, 741, 474);
+    const g = c.createLinearGradient(493, 0, 675, 0);
+    g.addColorStop(0, '#0c0b0d');
+    g.addColorStop(1, '#0c0b0d00');
+    c.fillStyle = g;
+    c.fillRect(490, 0, 186, 474);
+    c.save();
+    c.translate(60, 62);
+    c.scale(1.41, 1.41);
+    c.fillStyle = '#ff5a26';
+    c.fill(new Path2D('M2 2H36V9H2ZM2 9H11V32H2ZM11 14H24V21H11Z'));
+    c.fillStyle = '#ffb188';
+    c.fill(new Path2D('M31 14Q32 22 40 23Q32 24 31 32Q30 24 22 23Q30 22 31 14Z'));
+    c.restore();
+    print('Frame Tricks', 55, 233, 86, '#fffaf5', 755, 'DM', -5.5);
+    print('200 interactive motion studies', 62, 289, 33, '#d0c7c3', 475, 'DM', -1);
+    print('001', 62, 373, 18, '#ff8358', 500, 'Plex');
+    print('PLEATED HALO', 114, 373, 18, '#f4edeb', 500, 'Plex', 1);
+    const left = 62,
+      len = 470;
+    for (let i = 0; i <= 94; i++) {
+      const h = i % 10 === 0 ? 18 : i % 5 === 0 ? 11 : 6;
+      c.fillStyle = i / 94 <= phase ? '#ff7040' : '#585051';
+      c.fillRect(left + (len * i) / 94, 403 - h / 2, 1.6, h);
     }
-    return frames;
+    c.fillStyle = '#ff6b37';
+    c.fillRect(left + len * phase - 1.5, 388, 3, 30);
+    return cv.toDataURL('image/webp', 0.855);
   });
-  save('hero.webp', webp(frames, 1232, 474));
-  save('poster.webp', decode(frames[0]));
   const share = await page.evaluate(async (src) => {
     const poster = new Image();
     poster.src = src;
@@ -126,10 +175,9 @@ async function hero(page) {
     ctx.fillRect(0, 0, 1200, 630);
     ctx.drawImage(poster, 0, 84, 1200, 462);
     return canvas.toDataURL('image/jpeg', 0.94);
-  }, frames[0]);
+  }, firstFrame);
   if (process.env.MOTION_OUTPUT) save('share.jpg', decode(share));
   else fs.writeFileSync('hype/share.jpg', decode(share));
-  console.log('Cover', fs.statSync(path.join(root, 'hero.webp')).size);
 }
 async function render(page, id, width = 480, count = 54, quality = 0.77) {
   const height = (width * 9) / 16;
@@ -247,9 +295,13 @@ async function main() {
         save('posters/' + id + '.webp', decode(poster));
       }
     }
+    if (!args.length || args.includes('cover') || args.includes('readme')) {
+      await readmeCover(page);
+      const cover = fs.readFileSync(path.join(root, 'hero.webp'));
+      console.log('README', await inspect(page, cover), 'frames', cover.length, 'bytes');
+    }
     if (!args.length || args.includes('cover')) {
-      await hero(page);
-      await inspect(page, fs.readFileSync(path.join(root, 'hero.webp')));
+      await socialCard(page);
       await indexCards(page, [...new Set(items.map((s) => s.family))]);
     }
     let total = 0;

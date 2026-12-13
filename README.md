@@ -1,40 +1,45 @@
-<a href="https://frametricks.com/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="docs/art/poster.webp">
-    <img width="100%" alt="Frame Tricks · 200 interactive motion studies. A pleated copper ring rolls through itself." src="docs/art/hero.webp">
-  </picture>
-</a>
-
 <p align="center">
-  <strong><a href="https://frametricks.com/">Open Frame Tricks ↗</a></strong>
-  &nbsp; · &nbsp; <a href="https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html">Download for offline use</a>
-  &nbsp; · &nbsp; <a href="examples/README.md">See the launch demos</a>
-  &nbsp; · &nbsp; <a href="docs/catalog.md">Browse 200 studies</a>
-  &nbsp; · &nbsp; <a href="docs/paths.md">Choose a goal</a>
-  &nbsp; · &nbsp; <a href="docs/agents.md">Connect an agent</a>
-  &nbsp; · &nbsp; <a href="https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-GIFs.zip">Get all GIFs</a>
+  <a href="https://frametricks.com/#pleated-halo?level=69" title="Pleated halo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/poster.webp"><img width="57.4%" src="docs/art/hero.webp" alt="Frame Tricks. A pleated copper ring rolls through itself."></picture></a>
+  <a href="https://frametricks.com/#paper-rip" title="Paper tear"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/paper-rip.webp"><img width="39.15%" src="docs/art/loops/paper-rip.webp" alt="Blue paper tears down the middle to reveal OPEN on orange."></picture></a><br>
+  <a href="https://frametricks.com/#glass-ribs" title="Fluted glass"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/glass-ribs.webp"><img width="32%" src="docs/art/loops/glass-ribs.webp" alt="Glass ribs bend the word FORM as they cross the poster."></picture></a>
+  <a href="https://frametricks.com/#harmonic-orb" title="Harmonic orb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/harmonic-orb.webp"><img width="32%" src="docs/art/loops/harmonic-orb.webp" alt="Luminous threads ripple around a violet sphere."></picture></a>
+  <a href="https://frametricks.com/#pixel-scatter" title="Pixel scatter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/pixel-scatter.webp"><img width="32%" src="docs/art/loops/pixel-scatter.webp" alt="A wave of blue and red tiles peels off the image."></picture></a><br>
+  <a href="https://frametricks.com/#type-portal" title="Through the O"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/type-portal.webp"><img width="32%" src="docs/art/loops/type-portal.webp" alt="A camera moves through the letter O into a mountain landscape."></picture></a>
+  <a href="https://frametricks.com/#kinetic-typography" title="Kinetic type"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/kinetic-typography.webp"><img width="32%" src="docs/art/loops/kinetic-typography.webp" alt="One word pushes the next into place on a lime background."></picture></a>
+  <a href="https://frametricks.com/#particle-vortex" title="Particle vortex"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/particle-vortex.webp"><img width="32%" src="docs/art/loops/particle-vortex.webp" alt="Glowing stars spiral into the center of a galaxy."></picture></a>
 </p>
 
-**See the trick. Copy the prompt.** [Explore 200 interactive animations](https://frametricks.com/). On your first visit, four highlights play in sequence. Choose **Loop this** to stay on one, or pick any thumbnail to try its controls. Save favorites while the current animation keeps playing.
+<p align="center">
+  <strong><a href="https://frametricks.com/">Browse all 200 ↗</a></strong> · <a href="https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-GIFs.zip">Download&nbsp;GIFs</a>
+</p>
+
+Click any preview to open that animation in the player. Save it as a GIF for your project or copy the instructions for your editor.
+
+[Open these eight together](https://frametricks.com/#pleated-halo?level=69&set=pleated-halo,paper-rip,glass-ribs,harmonic-orb,pixel-scatter,type-portal,kinetic-typography,particle-vortex&tune=69x3.6,60x3.6,60x3.6,60x3.6,60x3.6,60x3.6,60x3.6,60x3.6) and choose **Play reel** to watch them in order.
+
+<details>
+<summary>Prompts, timing and source code</summary>
+
+| Study | What to watch |
+| --- | --- |
+| [Pleated halo](docs/studies/pleated-halo.md) | A pleated copper ring rolls through itself. |
+| [Paper tear](docs/studies/paper-rip.md) | Blue paper tears down the middle to reveal OPEN on orange. |
+| [Fluted glass](docs/studies/glass-ribs.md) | Glass ribs bend the word FORM as they cross the poster. |
+| [Harmonic orb](docs/studies/harmonic-orb.md) | Luminous threads ripple around a violet sphere. |
+| [Pixel scatter](docs/studies/pixel-scatter.md) | A wave of blue and red tiles peels off the image. |
+| [Through the O](docs/studies/type-portal.md) | A camera moves through the letter O into a mountain landscape. |
+| [Kinetic type](docs/studies/kinetic-typography.md) | One word pushes the next into place on a lime background. |
+| [Particle vortex](docs/studies/particle-vortex.md) | Glowing stars spiral into the center of a galaxy. |
+
+</details>
+
+[Agent skill](docs/agents.md) · [Offline player](https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html) · [Full catalog](docs/catalog.md)
 
 ### As seen in the launch film
 
-[Replay the spellbook, the four choices and the sunrise ending](examples/README.md). Each example includes a moving preview and the code that draws it. [Open the same four moves in the player](https://frametricks.com/#whip-pan-transition?set=whip-pan-transition,paper-rip,ink-spill,type-portal).
+[Replay the spellbook, the four choices and the sunrise ending](examples/README.md). Each scene includes a moving preview and the code that draws it. [Try the four transitions in the player](https://frametricks.com/#whip-pan-transition?set=whip-pan-transition,paper-rip,ink-spill,type-portal).
 
 ## Try a technique
-
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://frametricks.com/#pleated-halo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/pleated-halo.webp"><img src="docs/art/loops/pleated-halo.webp" alt="Try Pleated halo" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#pleated-halo">Pleated halo</a></strong> · <a href="docs/studies/pleated-halo.md">Notes</a><br>Roll light over a ribbed copper ring.</td>
-<td width="33%" valign="top"><a href="https://frametricks.com/#paper-rip"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/paper-rip.webp"><img src="docs/art/loops/paper-rip.webp" alt="Try Paper tear" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#paper-rip">Paper tear</a></strong> · <a href="docs/studies/paper-rip.md">Notes</a><br>Tear through a graphic to reveal a word.</td>
-<td width="33%" valign="top"><a href="https://frametricks.com/#glass-ribs"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/glass-ribs.webp"><img src="docs/art/loops/glass-ribs.webp" alt="Try Fluted glass" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#glass-ribs">Fluted glass</a></strong> · <a href="docs/studies/glass-ribs.md">Notes</a><br>Slide a glass lens over a print.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><a href="https://frametricks.com/#harmonic-orb"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/harmonic-orb.webp"><img src="docs/art/loops/harmonic-orb.webp" alt="Try Harmonic orb" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#harmonic-orb">Harmonic orb</a></strong> · <a href="docs/studies/harmonic-orb.md">Notes</a><br>Send a pulse through luminous threads.</td>
-<td width="33%" valign="top"><a href="https://frametricks.com/#kinetic-typography"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/kinetic-typography.webp"><img src="docs/art/loops/kinetic-typography.webp" alt="Try Kinetic type" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#kinetic-typography">Kinetic type</a></strong> · <a href="docs/studies/kinetic-typography.md">Notes</a><br>Let one word push the next into place.</td>
-<td width="33%" valign="top"><a href="https://frametricks.com/#pixel-scatter"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/art/posters/pixel-scatter.webp"><img src="docs/art/loops/pixel-scatter.webp" alt="Try Pixel scatter" width="100%"></picture></a><br><strong><a href="https://frametricks.com/#pixel-scatter">Pixel scatter</a></strong> · <a href="docs/studies/pixel-scatter.md">Notes</a><br>Peel tiles away in a wave.</td>
-</tr>
-</table>
 
 | I want to… | Compare these approaches |
 | --- | --- |

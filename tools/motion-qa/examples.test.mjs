@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import { strict as assert } from 'node:assert';
 import { readFileSync, readdirSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
+import { loadLibrary } from '../../skills/motion-studies/scripts/motion.mjs';
 
 const root = new URL('../../', import.meta.url);
 const bytes = (path) => readFileSync(new URL(path, root));
@@ -9,6 +10,29 @@ const text = (path) => bytes(path).toString('utf8');
 const studies = JSON.parse(text('skills/motion-studies/studies.json'));
 const index = text('examples/README.md');
 const folder = 'examples/launch/';
+
+test('the README opens with eight loops and the reel plays the same studies in order', () => {
+  const lib = loadLibrary();
+  const readme = text('README.md');
+  const opening = readme.split('</p>', 1)[0];
+  const cards = [...opening.matchAll(/<a href="(https:\/\/frametricks\.com\/#[^"]+)"[^>]*>(.*?)<\/a>/gs)];
+  const reel = lib.selection(readme.match(/\]\((https:\/\/frametricks\.com\/#[^)]*&set=[^)]*)\)/)[1]);
+  assert.equal(cards.length, 8);
+  assert.deepEqual(cards.map(([, url]) => lib.selection(url).id), reel.ids);
+  for (const [, url, picture] of cards) {
+    const { id, tuning } = lib.selection(url);
+    assert.deepEqual(tuning[id], reel.tuning[id], id);
+    assert(readme.includes('](docs/studies/' + id + '.md)'), id);
+    const still = picture.match(/<source media="\(prefers-reduced-motion: reduce\)" srcset="([^"]+)"/)[1];
+    const loop = picture.match(/<img [^>]*src="([^"]+)"/)[1];
+    const branded = id === 'pleated-halo';
+    assert.equal(still, branded ? 'docs/art/poster.webp' : 'docs/art/posters/' + id + '.webp');
+    assert.equal(loop, branded ? 'docs/art/hero.webp' : 'docs/art/loops/' + id + '.webp');
+    assert.match(picture, /alt="[^"]+"/);
+    assert(!bytes(still).includes('ANMF'), still);
+    assert(bytes(loop).includes('ANMF'), loop);
+  }
+});
 
 test('every study has one animated gallery card in its own family', () => {
   const galleries = readdirSync(new URL('examples/gallery/', root)).filter((p) => p.endsWith('.md'));

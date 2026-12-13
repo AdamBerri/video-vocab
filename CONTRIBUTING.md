@@ -55,6 +55,8 @@ node tools/motion-qa/render.cjs cover posters pleated-halo
 node tools/motion-qa/docs.mjs --check
 ~~~
 
+Run `node tools/motion-qa/render.cjs readme` to regenerate only the title animation and its reduced-motion still. The other seven previews at the top of the README reuse the study loops and posters.
+
 For local agent checks run `npm ci --prefix mcp`, `npm --prefix mcp run build` and `npm --prefix mcp test`. See [the browser test guide](tools/motion-qa/README.md) for recorded journeys and the isolated app fixture.
 
 ## Before proposing a change
