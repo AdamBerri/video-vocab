@@ -21,9 +21,11 @@ const save = async (name, lines) => {
 const list = [
   '# Launch index',
   '',
-  'Choose a move and open the film. The bold number marks the detail to inspect. All times are seconds from the beginning of the film. Follow a tag to get its prompt and other examples.',
+  '**' + rows.length + ' software launches** · [Shot prompts](SHOT-PROMPTS.md) · [Animation examples](../examples/README.md)',
   '',
-  '[Research](RESEARCH.md) · [Technique prompts](TECHNIQUES.md) · [Player setup](../README.md#play-it) · [Machine-readable data](../skills/hype-cuts/launches.json) · [Selection method](../README.md#how-the-launches-were-selected)',
+  'Select a move for its shot prompt or open the film to see it in context. The bold number marks the detail to inspect. All times are seconds from the beginning of the film. Follow a tag to get its prompt and other examples.',
+  '',
+  '[Research](RESEARCH.md) · [Technique prompts](TECHNIQUES.md) · [Player setup](../README.md#play-it) · [Machine-readable data](../skills/hype-cuts/launches.json) · [Selection method](../docs/film-library.md#how-the-launches-were-selected)',
   '',
   sections.map((s) => '[' + s + '](#' + s.toLowerCase() + ')').join(' · '),
 ];
@@ -39,7 +41,7 @@ for (const s of sections) {
     const labels = c.tags.map((id) => '[' + tags[id].name + '](TECHNIQUES.md#' + id + ')').join(' · ');
     const product = c.productUrl ? ' · [Product](' + c.productUrl + ')' : '';
     list.push(
-      c.title +
+      '[' + c.title + '](SHOT-PROMPTS.md#' + c.id + ')' +
         '<br>' +
         labels +
         ' | ' +
@@ -60,6 +62,38 @@ for (const s of sections) {
   }
 }
 await save('LAUNCHES.md', list);
+
+const prompts = [
+  '# Launch shot prompts',
+  '',
+  'Choose a move, open its source film and pause at the marked second. Each block ends with a direction you can adapt to your product.',
+  '',
+  '[Browse launches](LAUNCHES.md) · [Technique prompts](TECHNIQUES.md) · [All demos](../examples/README.md)',
+  '',
+  sections.map((s) => '[' + s + '](#' + s.toLowerCase() + ')').join(' · '),
+];
+for (const section of sections) {
+  prompts.push('', '## ' + section);
+  for (const c of rows.filter((c) => c.category === section)) {
+    prompts.push(
+      '',
+      '<a id="' + c.id + '"></a>',
+      '',
+      '### ' + c.title,
+      '',
+      film(c) + ' · ' + time(c.start) + '–' + time(c.end) + 's · [Original post](' + c.source + ')',
+      '',
+      c.description,
+      '',
+      '**At ' + time(c.inspect) + 's** ' + c.notice,
+      '',
+      '> ' + c.prompt,
+      '',
+      c.tags.map((id) => '[' + tags[id].name + '](TECHNIQUES.md#' + id + ')').join(' · '),
+    );
+  }
+}
+await save('SHOT-PROMPTS.md', prompts);
 const index = [
   '# Technique prompts',
   '',

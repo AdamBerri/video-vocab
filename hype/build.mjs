@@ -154,10 +154,16 @@ if (process.argv[2] && process.argv[2]!=='--sync-skill') {
 // Keep the review tool self-contained, including the model scores. Films stream from the source.
 const leads = { 'isolated-component-demo':38, 'notification-to-conversation':63, 'expanding-canvas':47,
   'reveal-the-editor':13, 'alert-pileup':13, 'feedback-whip':33, 'receipt-to-sign-off':8 };
-const filmData = launches.map(c => {
+// Only films with full window-by-window reviews belong in the scored audit.
+const filmData = launches.filter(c => Object.hasOwn(motion.films, c.id)).map(c => {
   const { windows, miss, fusionGap, note } = motion.films[c.id];
   const cues = [c, ...studies.filter(x=>x.shot===c.id)].map(({title,start,end,inspect})=>({title,start,end,inspect})).sort((a,b)=>a.inspect-b.inspect);
   return {id:c.id,company:c.company,product:c.product,video:c.video,release:c.release,cues,miss,fusionGap,windows,note,lead:leads[c.id]??0};
 });
 await mkdir('dist/audit',{recursive:true});
-await writeFile('dist/audit/index.html', (await text('audit.html')).replace('@@FILMS@@',()=>JSON.stringify(filmData).replaceAll('<','\\u003c')));
+const auditPage = (await text('audit.html'))
+  .replace('@@AUDITED@@', String(filmData.length))
+  .replace('@@TOTAL@@', String(launches.length))
+  .replace('@@FLAGGED@@', String(filmData.filter((film) => film.miss >= 0.65).length))
+  .replace('@@FILMS@@', () => JSON.stringify(filmData).replaceAll('<', '\\u003c'));
+await writeFile('dist/audit/index.html', auditPage);

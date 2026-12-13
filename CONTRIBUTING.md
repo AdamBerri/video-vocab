@@ -34,7 +34,7 @@ Use Node 22+, Python 3 and a clean checkout. Source changes in a renderer can mo
 ~~~sh
 node hype/build.mjs --sync-skill
 node hype/check.mjs
-node --test tools/motion-qa/agent.test.mjs
+node --test tools/motion-qa/*.test.mjs
 node tools/motion-qa/benchmark.mjs
 node tools/motion-qa/docs.mjs
 node tools/motion-qa/docs.mjs --check
@@ -43,7 +43,7 @@ python3 tools/motion-qa/review.py
 
 The last command recalculates published scores offline. It uses the included data and sends no requests.
 
-The generated skill catalog, embedded player and study pages are tracked so a checkout works immediately. Avoid editing generated files by hand. Open `hype/dist/playground.html` to check the portable version. The full workflow also verifies the [older comparison library](ARCHIVE.md).
+The generated skill catalog, embedded player, [animated galleries](examples/README.md) and study pages are tracked so a checkout works immediately. Avoid editing generated files by hand. Open `hype/dist/playground.html` to check the portable version. The full workflow also verifies the [older comparison library](ARCHIVE.md).
 
 ## Refresh rendered previews
 

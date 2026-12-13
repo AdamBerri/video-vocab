@@ -620,5 +620,151 @@
         "whip-zoom"
       ]
     }
+  ],
+  "launchLanguage": [
+    {
+      "query": "Interrupt a dark CLI with a bright approval sheet, then cut straight back",
+      "accept": [
+        "polarity-cut"
+      ]
+    },
+    {
+      "query": "Send the selected passage to the assistant sidebar as a citation chip",
+      "accept": [
+        "selection-handoff"
+      ]
+    },
+    {
+      "query": "Collapse five separate logins into a single team hub",
+      "accept": [
+        "many-accounts-to-one"
+      ]
+    },
+    {
+      "query": "Blow up just the tiny button under the mouse without zooming the whole page",
+      "accept": [
+        "cursor-magnifier"
+      ]
+    },
+    {
+      "query": "Pin a checklist beside the screencast and light up the current task",
+      "accept": [
+        "persistent-step-list"
+      ]
+    },
+    {
+      "query": "Swap the DJ mid-set but keep the crowd and club lighting in place",
+      "accept": [
+        "subject-substitution"
+      ]
+    },
+    {
+      "query": "Turn the splash screen branding into a dock icon I can click",
+      "accept": [
+        "logo-to-launcher"
+      ]
+    },
+    {
+      "query": "Let a rolling door peel up to uncover a new color from below",
+      "accept": [
+        "practical-wipe"
+      ]
+    },
+    {
+      "query": "Leave a breadcrumb at every spot the reviewer critiques",
+      "accept": [
+        "persistent-annotation-pins"
+      ]
+    },
+    {
+      "query": "Let the brand mark open like curtains onto the action",
+      "accept": [
+        "logo-as-aperture"
+      ]
+    },
+    {
+      "query": "Turn overlapping voices into neat rows of dialogue",
+      "accept": [
+        "speech-to-transcript"
+      ]
+    },
+    {
+      "query": "Carry the same numeral across a jersey and a street sign",
+      "accept": [
+        "one-number-through-every-cut"
+      ]
+    },
+    {
+      "query": "Sweep a pinpoint of light along the bend in the workflow",
+      "accept": [
+        "light-path"
+      ]
+    },
+    {
+      "query": "Put the founder between two layers of the headline",
+      "accept": [
+        "headline-behind-the-speaker"
+      ]
+    },
+    {
+      "query": "Make the map bloom from black and white to full color where I tap",
+      "accept": [
+        "radial-color-wipe"
+      ]
+    },
+    {
+      "query": "Show the output beside the snippet as soon as it runs",
+      "accept": [
+        "code-to-execution"
+      ]
+    },
+    {
+      "query": "Lose the editing chrome mid-jump without interrupting the whale’s motion",
+      "accept": [
+        "preview-breakout"
+      ]
+    },
+    {
+      "query": "Make each preset swell as its tile crosses the middle of the strip",
+      "accept": [
+        "center-weighted-carousel"
+      ]
+    },
+    {
+      "query": "Go from a web address and scattered ads to a tidy palette and font samples",
+      "accept": [
+        "brand-extraction"
+      ]
+    },
+    {
+      "query": "Slide the demo in from the left until it nudges the host offscreen",
+      "accept": [
+        "presenter-displacement"
+      ]
+    },
+    {
+      "query": "Give a terminal command a physical Enter key in extreme close-up",
+      "accept": [
+        "command-as-hardware"
+      ]
+    },
+    {
+      "query": "Whittle four tiers of access down to one surviving rule",
+      "accept": [
+        "animated-hierarchy"
+      ]
+    },
+    {
+      "query": "Turn plain nouns into colored file pills before they land in the chat box",
+      "accept": [
+        "inline-product-chips"
+      ]
+    },
+    {
+      "query": "Race along the connector and brake on the yellow Run control",
+      "accept": [
+        "follow-the-wire"
+      ]
+    }
   ]
 }

@@ -14,7 +14,7 @@ jobs:
           node-version: 24
       - run: node hype/build.mjs
       - run: node hype/check.mjs
-      - run: node --test tools/motion-qa/agent.test.mjs
+      - run: node --test tools/motion-qa/*.test.mjs
       - run: node tools/motion-qa/docs.mjs --check
       - run: python3 tools/motion-qa/review.py
       - run: node site/build.mjs

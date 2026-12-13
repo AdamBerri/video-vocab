@@ -73,9 +73,9 @@
     "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2118389256930660352%2Fvid%2Favc1%2F1920x1080%2FYolVp4rKqeN6t210.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Fperplexity_ai%2Fstatus%2F2118389326459670825",
     "start": 1.67,
     "end": 5.83,
-    "inspect": 3.0,
-    "description": "The title grows beyond the frame. A cut lands in an orange room with a person at a desk, carrying the title card’s color into live action.",
-    "notice": "The letters run past all four edges just before the cut.",
+    "inspect": 3.24,
+    "description": "The two-line title scales up until the letters fill the frame and crop off all four sides. A streak of orange hides the cut to a wide shot of an orange room. A person at a desk replaces the type.",
+    "notice": "As the title grows beyond the frame, a narrow band of orange blur briefly conceals the change to live action.",
     "prompt": "Push straight through the title in the last half second. Cut at maximum scale to a wide physical set in the same dominant color, then let the shot breathe.",
     "tags": [
       "scale-transition",
@@ -282,9 +282,9 @@
     "start": 9.5,
     "end": 15.0,
     "inspect": 13.33,
-    "description": "The cursor comments on separate elements of a landing page. Each comment collapses into a blue pin, leaving a visible record of work.",
-    "notice": "The first marker stays visible while a second note is added.",
-    "prompt": "Attach a short note to the headline, collapse it to a numbered pin and move to the next element. Keep earlier pins in view so each action visibly adds to the last.",
+    "description": "A reviewer selects the landing page headline and leaves a comment. The comment shrinks to a numbered blue pin. A second pin appears beside the subheading while the first stays in place.",
+    "notice": "Watch the blue pin beside the headline as the reviewer marks the line below. Each marker stays next to the exact element it refers to.",
+    "prompt": "Select the page headline and enter one short comment. Collapse the note to a blue pin anchored at its right edge. Keep that pin visible while marking the subheading. Hold both markers for the final half second.",
     "tags": [
       "ui-state-change",
       "product-demo"
@@ -552,9 +552,9 @@
     "start": 5.17,
     "end": 12.33,
     "inspect": 7.83,
-    "description": "A point on a calibrated dial leaves a curved light trail. The camera follows the line to the next step of the automation.",
-    "notice": "The traveling point connects labels that would otherwise need a diagram.",
-    "prompt": "Put the trigger on a dark dial. Send a point of light along the route to the first action, then track the point to the next label. Fade the tail behind it.",
+    "description": "A glowing point follows a curved path around a dark dial from one automation step to the next. Its white trail pulses, fading to a dot at each stop and brightening on the next bend.",
+    "notice": "The tail arcs down to the label for related issues. It shrinks to a point and brightens again as it travels toward the Slack step.",
+    "prompt": "Start a bright dot at the trigger on a dark dial. Send it around the curve in one second, tracking the tip as it rounds the bend. Let its tail shrink to a point beside the next label. Hold that label for half a second.",
     "tags": [
       "motion-path",
       "arc-of-motion",
@@ -636,9 +636,9 @@
     "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2104993904491913216%2Fvid%2Favc1%2F1920x1080%2FuYCe-8suFekwT7D4.mp4&tweet=https%3A%2F%2Fx.com%2Ffigma%2Fstatus%2F2104994048381792487",
     "start": 34.33,
     "end": 39.5,
-    "inspect": 36.83,
-    "description": "Colored control points contract into the Figma mark. A second app icon joins it on a clean field to close the integration demo.",
-    "notice": "The second icon gets a separate arrival beat.",
+    "inspect": 37.33,
+    "description": "Colored control points snap together to form the Figma logo. It pops against pale gray, slides left and settles alongside the OpenAI logo. Both marks hold in a balanced horizontal lockup at the end of the demo.",
+    "notice": "The colored handles have collapsed into a black Figma icon. Watch the space to its right fill with the second logo, completing the paired lockup.",
     "prompt": "Gather the product’s shape handles into the first mark. Shift it just left of center, introduce the partner icon at equal visual weight and hold the pair.",
     "tags": [
       "logo-lockup",
@@ -744,7 +744,7 @@
     "inspect": 1.67,
     "description": "A shopkeeper lifts a metal shutter. The aquarium behind it adds a band of green that grows from the bottom of the frame.",
     "notice": "The moving edge of the shutter draws the boundary between the two colors.",
-    "prompt": "Find a physical cover in the location. Lock the camera and let a hand lift the cover to expose the first burst of brand color. Cut wider when the movement ends.",
+    "prompt": "Fill the screen with a closed shutter. Lift it over two seconds so the lower edge reveals a strip of brand color from the bottom up. Keep the view fixed during the lift, then widen to show the full storefront.",
     "tags": [
       "foreground-wipe",
       "wipe-transition"
@@ -763,9 +763,9 @@
     "start": 18.0,
     "end": 24.33,
     "inspect": 23.0,
-    "description": "Stripe pulls a white approval card out of a dark conversation. The details fall away and the crop tightens around the confirmation button.",
-    "notice": "The button dominates the purple field just before the cut back to chat.",
-    "prompt": "Lift the approval step onto a saturated field. Collapse the transaction details, punch in on the affirmative action and cut straight back to the completed task.",
+    "description": "Stripe shows an entire approval card, then jumps to a much tighter crop around the purple Confirm button. The click cuts straight back to the chat and its completion message.",
+    "notice": "The button now fills the corner of the frame beneath the pointer. The confirmation appears in the dark conversation about a second later.",
+    "prompt": "Crop the approval panel down to one readable action. Hold the pointer on the button for a beat. Cut directly from the click to its result in the original conversation and hold the confirmation long enough to read.",
     "tags": [
       "punch-in",
       "ui-state-change"
@@ -928,9 +928,9 @@
     "start": 0.0,
     "end": 6.67,
     "inspect": 5.5,
-    "description": "A glowing forest portal appears in a bedroom. Runway cuts to an extreme close-up of a pug, then reveals the portal behind it.",
-    "notice": "The wider shot finally puts the dog and the circle in the same frame.",
-    "prompt": "Open on the impossible scene your tool produced. After one second, cut to a startled face looking straight at it. Reverse the camera angle and pull wide to put the character and the generated scene together in one shot.",
+    "description": "A glowing circular portal opens onto a forest inside a bedroom. Runway cuts to an extreme close-up of a dog in a pink costume, then to a wide shot of the pug standing directly in front of the portal.",
+    "notice": "The wide reverse angle puts the dog in front of the glowing forest circle. Both are visible at once.",
+    "prompt": "Open with the impossible scene your tool generated. After one second, cut to an extreme close-up of a character reacting to it. Reverse the angle to show that character and the generated scene together, then hold the wide view for a beat.",
     "tags": [
       "surprise-hook",
       "extreme-close-up"
@@ -948,9 +948,9 @@
     "start": 2.0,
     "end": 8.83,
     "inspect": 6.5,
-    "description": "Figma starts on a rider small enough to hold. A cut drops us to street level inside the model, where the maker’s face fills a doorway.",
-    "notice": "The face behind the tiny rider establishes both scales at once.",
-    "prompt": "Start on the creator moving a tiny object across a design canvas. Match its position to the same object in the generated world. Cut down to its eye level and let the creator’s face fill a doorway behind it to establish scale.",
+    "description": "Figma cuts from a tiny rider in the maker’s hands to a straight-down overhead view of the model street. The angle drops to street level, where a doorway frames the rider and the giant face of the maker.",
+    "notice": "The rider fills the bottom of the doorway and the maker’s glasses span the gap above it. Both scales fit in the same opening.",
+    "prompt": "Show a creator placing a tiny figure in the center of a design canvas. Hold for one second. Cut to eye level inside the generated scene, keeping the figure at the same horizontal position. Frame the creator’s face in the doorway behind it to establish scale.",
     "tags": [
       "frame-within-a-frame",
       "overhead-shot"
@@ -1008,9 +1008,9 @@
     "start": 5.0,
     "end": 11.0,
     "inspect": 6.67,
-    "description": "A single line of code pulls back into a white editor pane. Black space opens alongside it and fills with terminal output.",
-    "notice": "The white code pane has already narrowed before the terminal fills in.",
-    "prompt": "Start on the exact call that triggers the result. Pull back, move the code left and open a contrasting output pane. Run the call once with both cause and effect visible.",
+    "description": "The view pulls back from the final lines of a Cursor SDK call to show the whole script. A black terminal opens on the right. The code stays visible on the left while its output appears alongside it.",
+    "notice": "Look for the agent.send call on the left. The run command appears opposite it, followed by file and directory operations.",
+    "prompt": "Start tight on the final line of a code sample. Pull back and slide the editor left. Hold the blank terminal on the right for half a second, then print the output one line at a time while the code remains visible.",
     "tags": [
       "split-screen-proof",
       "pull-back"
@@ -1133,8 +1133,8 @@
     "start": 0.0,
     "end": 3.67,
     "inspect": 1.67,
-    "description": "Motion dims a crowded editing timeline under a short question. A white circle expands from the center, clearing the entire workspace for one empty input.",
-    "notice": "The colored tracks stay visible behind the question until the white circle expands.",
+    "description": "Motion opens with a question over a darkened editing timeline. A bright circle grows over the colored tracks until the frame switches to a white page with a single input.",
+    "notice": "The question sits over a stack of dim tracks just before the expanding white disk clears the workspace.",
     "prompt": "Dim the crowded workspace for one beat. Expand a white circle from the center until it covers the frame, then reveal one empty input at the same center point.",
     "tags": [
       "question-hook",
@@ -1214,8 +1214,8 @@
     "start": 0.0,
     "end": 6.0,
     "inspect": 3.5,
-    "description": "Partner icons surround the Slack Code title. Slack cuts into a full-screen speaker, then pulls the interview into the same gradient as the title.",
-    "notice": "The speaker sits inside the gradient with a small name tag.",
+    "description": "Slack arranges app icons and contributor portraits around the Slack Code title. The film cuts to a speaker, then shrinks his image into a rounded window inside the same blue and purple frame.",
+    "notice": "The interview has pulled back into a rounded window with the same gradient that held the GitHub and GitLab icons around the opening title.",
     "prompt": "Use a brand field to introduce the partners. Cut to one speaker full bleed, then scale the interview back into that field. Carry the speaker’s name into the product shot.",
     "tags": [
       "frame-within-a-frame",
@@ -1296,8 +1296,8 @@
     "start": 7.33,
     "end": 12.83,
     "inspect": 9.5,
-    "description": "Creatify sweeps along a connection between nodes and stops on the yellow Run button. The shot pulls back to show the input and output before three short commands take over.",
-    "notice": "The yellow control is isolated in the top corner after the sideways rush.",
+    "description": "The camera races along a curved yellow wire between nodes in the editor. It stops on the prompt, whips right again and lands on the bright Run button. A rapid pullback reveals the input and output together.",
+    "notice": "The wire gives the camera a path across the interface. Two quick pans in just over two seconds end here, with Run isolated in the upper right.",
     "prompt": "Use a connection in the graph as the camera path. Move fast past the intermediate nodes, brake at the action button and pull back to show both ends. End with one verb per step.",
     "tags": [
       "motion-path",
@@ -1421,7 +1421,7 @@
     "inspect": 7.83,
     "description": "Krea repeats a crowded red-lit DJ shot with a different performer behind the decks. The surrounding scene makes the change immediately apparent.",
     "notice": "The replacement performer occupies the same patch of light as the first.",
-    "prompt": "Lock the camera, background and action to one source shot. Replace just the central subject across three cuts. Save the most surprising approved variation for last.",
+    "prompt": "Frame two performers behind a console with a bright light on either side. Replace just the performer at the controls, keeping the deck height and both lights aligned. Hold the new subject in place for a full second.",
     "tags": [
       "subject-swap",
       "graphic-match-cut"
@@ -1440,9 +1440,9 @@
     "start": 0.0,
     "end": 6.0,
     "inspect": 3.5,
-    "description": "A typed domain is surrounded by scattered campaign images. Krea replaces the clutter with a tidy kit of swatches, type and branding.",
-    "notice": "The images still ring the frame as the brand kit is being built.",
-    "prompt": "Put a domain in the center of a field of finished designs. Clear the perimeter and grow a compact style board from that same center, revealing colors before typography.",
+    "description": "Krea centers a typed web address among scattered ads. The ads sweep away to reveal a compact brand kit. A row of color swatches and two font samples fill the board.",
+    "notice": "The ads still encircle the progress label. Watch them rush away before the first swatches fill the middle row.",
+    "prompt": "Type the website address in the middle of a loose ring of campaign images. Sweep the images out in half a second. Build a board in the space they leave, letting the palette enter one swatch at a time above two font samples.",
     "tags": [
       "product-reveal",
       "center-framing"
@@ -1584,9 +1584,9 @@
     "start": 0.0,
     "end": 5.33,
     "inspect": 2.17,
-    "description": "Anthropic opens on a typeset sentence. Plain nouns become colored document controls one by one, then the same icons appear in the composer.",
-    "notice": "The first two terms have become controls while the last is still text.",
-    "prompt": "Start with a sentence containing three product nouns. Replace them in reading order with actual UI chips, preserving the line breaks. Cut to their home inside the app.",
+    "description": "Anthropic replaces the nouns in a sentence with rounded white file chips. The blue, yellow and purple icons appear in succession, a fraction of a second apart. The chips move out of the sentence and stack below the chat composer.",
+    "notice": "The first two nouns have changed into chips with colored icons. The last is still plain type. As the sentence fades, the chips regroup in a vertical menu.",
+    "prompt": "Replace three nouns with rounded file chips in reading order, one every third of a second. Preserve the line breaks until all three icons are visible. Fade the remaining text and stack the chips beneath the composer.",
     "tags": [
       "stagger",
       "kinetic-typography"
@@ -1666,9 +1666,9 @@
     "start": 3.0,
     "end": 9.17,
     "inspect": 7.33,
-    "description": "Manus opens an editing timeline with a breaching whale in the preview. The surrounding panels drop away as the same jump fills the frame.",
-    "notice": "The whale continues upward after the editor disappears.",
-    "prompt": "Choose a shot with one strong continuous movement. Begin inside the editor preview, expand through its edges midway through the action and let the movement finish full screen.",
+    "description": "A whale breaches in a small preview above an editing timeline. The preview rapidly scales up to full screen, pushing the timeline and side panels out of view. The same whale continues its jump and splashes down.",
+    "notice": "The fins stay spread in both views. The whale is much larger now, and the last strip of editor chrome has cleared.",
+    "prompt": "Pause an action at its most recognizable pose in the editor preview. Push through the preview border over a quarter second. Resume the same shot from that pose in full screen and let the action finish before cutting.",
     "tags": [
       "shared-element",
       "scale-transition"
@@ -1687,8 +1687,8 @@
     "start": 1.0,
     "end": 6.5,
     "inspect": 3.17,
-    "description": "A software panel enters from the left and pushes the presenter into the right half. As the demo opens, the panel takes over the frame.",
-    "notice": "The presenter and the first usable screen share a clean vertical boundary.",
+    "description": "A white demo panel slides in from the left and pushes the host into the right half. They share the screen briefly before the expanding interface pushes the speaker off the right edge.",
+    "notice": "The dashboard list and the speaker share a vertical seam. Follow that seam to the right as the product fills the frame.",
     "prompt": "Give the speaker a full-frame introduction. Push the live app in from one edge, keeping their eyes clear. Complete the wipe on the first product action.",
     "tags": [
       "push-transition",
@@ -1892,8 +1892,8 @@
     "start": 1.0,
     "end": 9.83,
     "inspect": 6.0,
-    "description": "OpenRouter pairs a bill with its extracted fields. Green highlights and thin lines connect each number on the receipt to the matching output value.",
-    "notice": "Follow the line from the highlighted amount to the value on the right.",
+    "description": "OpenRouter demonstrates its Extractions API with a receipt on the left and the response fields on the right. Bright highlights and lines map the total, date and tax from the receipt to matching values in the response.",
+    "notice": "The total and date are already connected. A green highlight on the tax line leads to the next value in the API response.",
     "prompt": "Put an input document beside the actual extracted values. Highlight one field and draw a fine connector to its output. Add the remaining connections one at a time without moving the document.",
     "tags": [
       "split-screen-proof",
@@ -2266,6 +2266,550 @@
     "tags": [
       "punch-in",
       "text-overlay"
+    ]
+  },
+  {
+    "id": "push-the-walls-out",
+    "title": "Push the walls apart",
+    "category": "Hook",
+    "company": "OpenArt",
+    "product": "Resize Video",
+    "source": "https://x.com/openart_ai/status/2125323324997664885",
+    "release": "https://shipscenes.com/v/openart-resize-video-on-openart",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125323246312787968%2Fvid%2Favc1%2F1920x1080%2FgN99vGXVGkQ2Xa3t.mp4&tweet=https%3A%2F%2Fx.com%2Fopenart_ai%2Fstatus%2F2125323324997664885",
+    "start": 0,
+    "end": 5.5,
+    "inspect": 2.5,
+    "description": "OpenArt opens with a woman wedged between two pink walls. She shoves the walls apart until a furnished room fills the frame. The words “Resize Video” appear over the live action.",
+    "notice": "Her arms are extended against the wall on the right while a chair is already visible on the left. The title crosses her red suit after the push.",
+    "prompt": "Open with a presenter confined between two panels. Let the presenter push one panel out over two seconds, exposing more of the same room. Hold the wider composition and place the resize headline across it.",
+    "tags": [
+      "surprise-hook",
+      "visual-hook",
+      "text-overlay"
+    ]
+  },
+  {
+    "id": "ride-the-request-line",
+    "title": "Ride the request line",
+    "category": "Motion",
+    "company": "Tavus",
+    "product": "Tavus MCP",
+    "source": "https://x.com/tavus/status/2125312950194057239",
+    "release": "https://shipscenes.com/v/tavus-anyone-coding-agent-build-tavus",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125307345756397568%2Fvid%2Favc1%2F1920x1080%2FkDBXRl3C_X2y_TkR.mp4&tweet=https%3A%2F%2Fx.com%2Ftavus%2Fstatus%2F2125312950194057239",
+    "start": 23.17,
+    "end": 30.83,
+    "inspect": 26.83,
+    "description": "A diagram links four apps on the left to Tavus MCP and a video on the right. The view punches in on the four app names, follows their converging lines past a pink request and lands on the authorization window.",
+    "notice": "The black rows have slipped off the left edge, but their four dotted lines still guide the eye to the highlighted request on the way to the window.",
+    "prompt": "Stack four client names on the left and connect them to one line. Add a short sample request at the junction. Follow that line into the integration window and finish on a preview of the result.",
+    "tags": [
+      "leading-lines",
+      "punch-in"
+    ]
+  },
+  {
+    "id": "storyboard-to-vertical-cut",
+    "title": "From storyboard to vertical cut",
+    "category": "Transition",
+    "company": "Fish",
+    "product": "Fish Creative Agent",
+    "source": "https://x.com/FishAudio/status/2125273250376655176",
+    "release": "https://shipscenes.com/v/fish-creative-agent-in-fish-creative-fishcreativehq",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125271232044281856%2Fvid%2Favc1%2F2560x1440%2FenJ19O4LtuCNasaO.mp4&tweet=https%3A%2F%2Fx.com%2FFishAudio%2Fstatus%2F2125273250376655176",
+    "start": 18.17,
+    "end": 21.83,
+    "inspect": 19.83,
+    "description": "A storyboard fills in two rows beside the source assets. Three portrait edits appear in a column on the right. One dinner scene grows into a large vertical video while the storyboard blurs behind it.",
+    "notice": "The right column has three finished cuts. The first one shares the dinner-table image visible across the top row.",
+    "prompt": "Build a two-row storyboard from left to right. Add three portrait exports in a separate column. Enlarge the first export to the center over half a second and soften the board behind the playing clip.",
+    "tags": [
+      "emphasis-by-scale",
+      "scale-transition"
+    ]
+  },
+  {
+    "id": "trade-places-with-the-proof",
+    "title": "Trade places with the proof",
+    "category": "Type",
+    "company": "Firecrawl",
+    "product": "Live flight tracking",
+    "source": "https://x.com/firecrawl/status/2125270499835986006",
+    "release": "https://shipscenes.com/v/firecrawl-live-flight-tracking-agents",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F2125270473445437440%2Fpu%2Fvid%2Favc1%2F1280x720%2FcCRGu2qm0ukPIk7-.mp4%3Ftag%3D12&tweet=https%3A%2F%2Fx.com%2Ffirecrawl%2Fstatus%2F2125270499835986006",
+    "start": 4.17,
+    "end": 11.33,
+    "inspect": 8.5,
+    "description": "Firecrawl pairs a flight count on the left with a moving list on the right. The next layout puts a departures board on the left and a new airport count on the right. Both numbers stand out in orange.",
+    "notice": "The airport count has moved to the right of the board. Its orange digits match the first statistic.",
+    "prompt": "Divide a dark frame into two columns. Set a verified metric in orange beside a moving sample of its data. After two seconds, swap the columns and pair the next metric with a different view of the data.",
+    "tags": [
+      "split-screen-proof",
+      "type-hierarchy"
+    ]
+  },
+  {
+    "id": "one-product-three-locales",
+    "title": "One product in three languages",
+    "category": "Proof",
+    "company": "Runway",
+    "product": "Runway ad localization",
+    "source": "https://x.com/runwayml/status/2125246332642427088",
+    "release": "https://shipscenes.com/v/runway-everyday-agent-plan-ad",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125246268121497600%2Fvid%2Favc1%2F1920x1080%2FIZIscPwdQymn2VaN.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Frunwayml%2Fstatus%2F2125246332642427088",
+    "start": 45.17,
+    "end": 48,
+    "inspect": 46.33,
+    "description": "Three ads for the same green package play side by side. Small market labels sit above the panels. In the much larger headline, the gray word Gelato stays fixed while the white translation rolls up from Spanish to Japanese to French.",
+    "notice": "The Japanese line has moved into the headline. Compare the bright moving type with the small, stationary labels for Mexico, Japan and France below.",
+    "prompt": "Set three localized clips side by side with matching product shots and small market labels. Keep one word of a large headline fixed above the group. Roll only the translated phrase upward every second, matching the three versions in order.",
+    "tags": [
+      "split-screen-proof",
+      "kinetic-typography",
+      "type-hierarchy"
+    ]
+  },
+  {
+    "id": "paired-storefront-scroll",
+    "title": "Scroll both storefronts together",
+    "category": "Proof",
+    "company": "OJO",
+    "product": "OJO plugin",
+    "source": "https://x.com/OJOaidesign/status/2125243729644748812",
+    "release": "https://shipscenes.com/v/ojo-plugin-codex-claude-code-all-coding-agents",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125224619661791233%2Fvid%2Favc1%2F3840x2160%2FbqFRdDk-kkFmItfv.mp4&tweet=https%3A%2F%2Fx.com%2FOJOaidesign%2Fstatus%2F2125243729644748812",
+    "start": 30.83,
+    "end": 35.9,
+    "inspect": 33.17,
+    "description": "The original shopping site and its redesign scroll side by side from their opening banners to matching product grids. Both then show the detail page for a dark jacket.",
+    "notice": "Compare the same rows of products across the gap. The images line up even though the redesigned page uses bright green accents.",
+    "prompt": "Align the original and redesigned storefronts at their banners. Scroll both views for two seconds, matching the position of the same product row. Cut both to the same detail page and hold the pair.",
+    "tags": [
+      "before-and-after",
+      "split-screen-proof"
+    ]
+  },
+  {
+    "id": "a-switch-opens-a-door",
+    "title": "A switch opens a door",
+    "category": "Demo",
+    "company": "Clerk",
+    "product": "Personal Agent Protocol",
+    "source": "https://x.com/clerk/status/2124993217578009026",
+    "release": "https://shipscenes.com/v/clerk-open-sesame-one-toggle-let-users",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2124993144882421760%2Fvid%2Favc1%2F1920x1080%2F-Hm8zh5X6AD7n6sQ.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Fclerk%2Fstatus%2F2124993217578009026",
+    "start": 4.17,
+    "end": 13.83,
+    "inspect": 10.5,
+    "description": "A white settings card floats over a field of orange flowers. Its toggle turns purple. The film cuts to a closed door in the same field, inserts a close-up of its brass lock, then lets petals through the opening.",
+    "notice": "Watch the turning detail inside the brass lock. It sits between the view of the whole door and the first petals coming through.",
+    "prompt": "Show a single switch over a landscape. Click it once and let the on state hold. Cut to a door in the same landscape, insert one second of the lock turning, then show the door opening.",
+    "tags": [
+      "overlay-card",
+      "insert-shot"
+    ]
+  },
+  {
+    "id": "one-boat-to-a-fleet",
+    "title": "One boat becomes a fleet",
+    "category": "Motion",
+    "company": "Anicet",
+    "product": "Boat cloud computers",
+    "source": "https://x.com/AniC_dev/status/2124942311033626658",
+    "release": "https://shipscenes.com/v/anicet-boat-ourselves-while-building-coding-agents",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2124941828596363264%2Fvid%2Favc1%2F3840x2160%2F1imLLzy2IO91tWAL.mp4&tweet=https%3A%2F%2Fx.com%2FAniC_dev%2Fstatus%2F2124942311033626658",
+    "start": 50.5,
+    "end": 55.67,
+    "inspect": 53.83,
+    "description": "A single white sail sits near the center of the water. As the view pulls back, ranks of matching boats appear on both sides. A two-line heading introduces the command for creating copies.",
+    "notice": "The lead boat is still closest to the camera. Smaller sails fill two orderly banks behind it.",
+    "prompt": "Keep one recognizable unit at the front of the frame. Pull back over three seconds and bring in rows of smaller copies from the horizon. Add a short headline once both sides fill with repetitions.",
+    "tags": [
+      "pull-back",
+      "text-overlay"
+    ]
+  },
+  {
+    "id": "pixel-ring-opener",
+    "title": "Open a pixel ring around the title",
+    "category": "Hook",
+    "company": "Firecrawl",
+    "product": "Firecrawl recruiting tools",
+    "source": "https://x.com/firecrawl/status/2124908111248916579",
+    "release": "https://shipscenes.com/v/firecrawl-recruiting-tools-chatgpt-claude",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F2124908088297730048%2Fpu%2Fvid%2Favc1%2F1280x720%2Fc1FWKiYGF72MHgp7.mp4%3Ftag%3D12&tweet=https%3A%2F%2Fx.com%2Ffirecrawl%2Fstatus%2F2124908111248916579",
+    "start": 0,
+    "end": 3.5,
+    "inspect": 1.5,
+    "description": "The opening zooms through an orange ring made of square tiles. As the ring grows beyond the edges, a much smaller pattern expands into a white title card. Two lines of type settle at the exact center.",
+    "notice": "The outer ring is already leaving the frame. The small red squares around the middle spread outward and clear the center for the headline.",
+    "prompt": "Begin with four colored tiles around an empty cell. Expand them into a stepped ring over one second. Push the ring beyond the frame, leaving a few loose tiles around the headline as it appears.",
+    "tags": [
+      "scale-transition",
+      "center-framing"
+    ]
+  },
+  {
+    "id": "reference-beside-result",
+    "title": "Pair the motion reference with its result",
+    "category": "Proof",
+    "company": "ComfyUI",
+    "product": "Wan 3.0 in ComfyUI",
+    "source": "https://x.com/ComfyUI/status/2123963737627566560",
+    "release": "https://shipscenes.com/v/comfyui-three-things-do-wan-3-0-in",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123963705381756928%2Fvid%2Favc1%2F1920x1080%2FPJ-HmDilxno8GpzO.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2FComfyUI%2Fstatus%2F2123963737627566560",
+    "start": 6,
+    "end": 10.17,
+    "inspect": 7.83,
+    "description": "The left side shows a still character and a filmed dance reference connected to the workflow. The right side shows the character moving. The view widens to include the rest of the nodes and a short heading.",
+    "notice": "Look for the human dancer in the lower input on the left while the larger character on the right is mid-step.",
+    "prompt": "Stack a character still and a short movement reference on the left. Start the animated result on the right, then pull back on the input side enough to show the connections. Keep the performance running during the move.",
+    "tags": [
+      "split-screen-proof",
+      "pull-back"
+    ]
+  },
+  {
+    "id": "feature-reel-inside-a-zero",
+    "title": "Hide a feature reel inside a zero",
+    "category": "Type",
+    "company": "Umbrel",
+    "product": "UmbrelOS 2.1",
+    "source": "https://x.com/umbrel/status/2125628672090518003",
+    "release": "https://shipscenes.com/v/umbrel-umbrelos-2-1",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125628277629108224%2Fvid%2Favc1%2F1440x1080%2Fs2r7rF7Oo4iQ18XW.mp4&tweet=https%3A%2F%2Fx.com%2Fumbrel%2Fstatus%2F2125628672090518003",
+    "start": 2.5,
+    "end": 7.5,
+    "inspect": 5.33,
+    "description": "Feature cards shrink inside a white oval. As the view pulls back, the black surround turns out to be the zero in 2.0. The cards disappear and 2.1 replaces the previous version on purple.",
+    "notice": "Watch the opening in the zero. A tiny moving feature card is still visible inside it as the other digits come into view.",
+    "prompt": "Run a short vertical reel of features through the hollow center of the old version number. Start close enough to hide the type. Pull back over three seconds until the zero is legible. Fade out the reel, then replace the entire number with the new version.",
+    "tags": [
+      "pull-back",
+      "frame-within-a-frame"
+    ]
+  },
+  {
+    "id": "comparison-seam-escapes",
+    "title": "Let the comparison take over",
+    "category": "Transition",
+    "company": "Runway",
+    "product": "Ideogram 4.6",
+    "source": "https://x.com/runwayml/status/2127798197129281615",
+    "release": "https://shipscenes.com/v/runway-ideogram-4-6-live-on-runway",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2127798161804824576%2Fvid%2Favc1%2F1920x1080%2FOrFkcisN_kpUZmaK.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Frunwayml%2Fstatus%2F2127798197129281615",
+    "start": 15,
+    "end": 18.83,
+    "inspect": 17.17,
+    "description": "A cat hangs from balloons on the left. In the right preview the balloons become watermelons while the cat holds the same pose. A vertical seam moves left until the new image fills the screen.",
+    "notice": "At the divider, compare the raised paws on each side. They anchor the two versions as the cluster above them changes.",
+    "prompt": "Place two versions of the same still side by side. Keep the subject and horizon fixed while replacing one oversized prop on the right. Hold the pair for a beat, then move the boundary left over eight frames so the edited image takes over.",
+    "tags": [
+      "wipe-transition",
+      "split-screen-proof"
+    ]
+  },
+  {
+    "id": "lift-the-selection-into-focus",
+    "title": "Lift the selection into focus",
+    "category": "Interface",
+    "company": "Fuser",
+    "product": "Fuser Studio",
+    "source": "https://x.com/fuserstudio/status/2125666218137026778",
+    "release": "https://shipscenes.com/v/fuser-big-ideas-need-serious-tooling",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2125666057302282240%2Fvid%2Favc1%2F1920x1080%2FIyzkHXgCZKVG4r5N.mp4&tweet=https%3A%2F%2Fx.com%2Ffuserstudio%2Fstatus%2F2125666218137026778",
+    "start": 5.5,
+    "end": 8.67,
+    "inspect": 7.33,
+    "description": "A cursor crosses a wall of monochrome portraits. Several photos move together into a compact group at the center. The surrounding tiles blur while the selected photos stay sharp, then the wall returns to focus.",
+    "notice": "The selected portraits stay sharp in front of their blurred neighbors. A tall reference photo is still visible on the left.",
+    "prompt": "Start on a dense grid of images. Gather four selections into a single group at center over a third of a second. Blur the grid behind them, keep the left reference panel sharp, then restore the full grid after a short hold.",
+    "tags": [
+      "grouped-motion",
+      "center-framing"
+    ]
+  },
+  {
+    "id": "whip-between-wordmarks",
+    "title": "Whip between two wordmarks",
+    "category": "Transition",
+    "company": "Cohere",
+    "product": "North plugins for Microsoft 365",
+    "source": "https://x.com/cohere/status/2127783471330328599",
+    "release": "https://shipscenes.com/v/cohere-excel-warriors-ones-north-plugins-available-in",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2127779991349837824%2Fvid%2Favc1%2F2940x1912%2FuVaD28ytbi1WvZ1x.mp4&tweet=https%3A%2F%2Fx.com%2Fcohere%2Fstatus%2F2127783471330328599",
+    "start": 4.17,
+    "end": 7.67,
+    "inspect": 5.83,
+    "description": "The North 2 mark sits in a stack of translucent shapes. A horizontal blur smears the background into bands. The Microsoft 365 logo and name appear on the same central axis as the surrounding forms settle.",
+    "notice": "The incoming lettering is already sharp while the glass edges behind it are still streaking sideways.",
+    "prompt": "Center the first integration mark against layered translucent panels. Whip the panels sideways in a quarter second. Replace the mark at peak speed, keeping its center fixed. Resolve the new wordmark just before the background stops.",
+    "tags": [
+      "motion-blur",
+      "center-framing"
+    ]
+  },
+  {
+    "id": "enter-the-title-upside-down",
+    "title": "Enter the title upside down",
+    "category": "Camera",
+    "company": "Runway",
+    "product": "Seed Audio 1.5 on Runway",
+    "source": "https://x.com/runwayml/status/2127909636233888212",
+    "release": "https://shipscenes.com/v/runway-seed-audio-1-5-live-on-runway",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2127909297447206912%2Fvid%2Favc1%2F3840x2160%2FGIE_SPmRmQrs1Znz.mp4&tweet=https%3A%2F%2Fx.com%2Frunwayml%2Fstatus%2F2127909636233888212",
+    "start": 5.83,
+    "end": 9.5,
+    "inspect": 8,
+    "description": "A white title overlays a curved black-and-white street view. An upside-down face leans into the center from above, covering the middle letters while the street remains visible on both sides.",
+    "notice": "The face interrupts the title at the center of the frame. The bowed lines of the buildings point back toward it.",
+    "prompt": "Use a wide, low viewpoint with a short title across the street. Hold the words for half a second, then bring a presenter in from the top edge, upside down, between the title and the viewer. Stop when the face occupies the center.",
+    "tags": [
+      "center-framing",
+      "text-overlay"
+    ]
+  },
+  {
+    "id": "sketch-to-attachment",
+    "title": "Lift a drawing into the composer",
+    "category": "Transition",
+    "company": "Higgsfield",
+    "product": "MCP 2.0 for Claude",
+    "source": "https://x.com/higgsfield/status/2123188968472948999",
+    "release": "https://shipscenes.com/v/higgsfield-mcp-2-0-claude",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123188626255126528%2Fvid%2Favc1%2F1920x1080%2F9JHHOVAEnozjyHHK.mp4&tweet=https%3A%2F%2Fx.com%2Fhiggsfield%2Fstatus%2F2123188968472948999",
+    "start": 5.67,
+    "end": 9.83,
+    "inspect": 7.33,
+    "description": "A rounded selection lifts a colored drawing off a sketchbook. The same drawing crosses onto white, tilts upright and settles into the attachment slot of a chat composer.",
+    "notice": "The paper is gone. The drawing is still tilted over the left slot, just before it snaps into place.",
+    "prompt": "Frame one drawing on a real page. Lift its crop a few pixels, cut to the composer during the lift and land the same crop in the first attachment slot. Straighten it before the first typed character.",
+    "tags": [
+      "shared-element",
+      "motion-path"
+    ]
+  },
+  {
+    "id": "snail-to-speedboat",
+    "title": "From snail to speedboat",
+    "category": "Hook",
+    "company": "Shipper",
+    "product": "Claude for Business",
+    "source": "https://x.com/shipper_now/status/2123413611439968489",
+    "release": "https://shipscenes.com/v/shipper-breaking-today-introducing-claude-business",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123413558205743104%2Fvid%2Favc1%2F1920x1080%2F8xN28kdvvaSAC8q6.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Fshipper_now%2Fstatus%2F2123413611439968489",
+    "start": 1.83,
+    "end": 7.83,
+    "inspect": 3.67,
+    "description": "A snail carries a yellow note on its shell. A speedboat races across the water behind it. The view follows the boat until the waves break into dots and the silhouette holds beneath the launch title.",
+    "notice": "The slow foreground snail has fallen out of focus. Look just above it for the speedboat crossing the frame.",
+    "prompt": "Put a short problem label on a slow foreground subject. Hold for one second, send a fast subject across the background and follow it. Break the scenery into dots and keep the fast silhouette under the product name.",
+    "tags": [
+      "surprise-hook",
+      "visual-hook"
+    ]
+  },
+  {
+    "id": "one-fetch-many-nodes",
+    "title": "One fetch lights the grid",
+    "category": "Proof",
+    "company": "Together AI",
+    "product": "Together Storage Accelerator",
+    "source": "https://x.com/togethercompute/status/2123541292076421249",
+    "release": "https://shipscenes.com/v/together-ai-together-storage-accelerator-live-free-every",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F2123541272950407169%2Fpu%2Fvid%2Favc1%2F1280x720%2FC6pRzQKIZkgxjzpA.mp4%3Ftag%3D12&tweet=https%3A%2F%2Fx.com%2Ftogethercompute%2Fstatus%2F2123541292076421249",
+    "start": 20.33,
+    "end": 25.5,
+    "inspect": 23,
+    "description": "A dark grid starts with one orange cell. Each neighboring square lights up a fraction later than the one before it, building a full 200-cell array from left to right. The white cache counter runs from 0 to 199 beside a fixed orange 1.",
+    "notice": "The counter shows 106. Each new cluster of lit squares advances the lower figure while the orange origin count stays at one.",
+    "prompt": "Lock one input count above the output count. Light an array from the input outward over three seconds, advancing the lower count once per new cell. Stop the wave and the counter together on your verified total.",
+    "tags": [
+      "odometer",
+      "sequence-build"
+    ]
+  },
+  {
+    "id": "city-in-three-passes",
+    "title": "Build a city in flight",
+    "category": "Proof",
+    "company": "Higgsfield",
+    "product": "GPU Harness",
+    "source": "https://x.com/higgsfield/status/2123519417610825890",
+    "release": "https://shipscenes.com/v/higgsfield-gpu-harness-introducing-rent-demand-gpus",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123518834673876992%2Fvid%2Favc1%2F1920x1080%2FQhkHUy4YG7RNUrVl.mp4&tweet=https%3A%2F%2Fx.com%2Fhiggsfield%2Fstatus%2F2123519417610825890",
+    "start": 23.17,
+    "end": 28.5,
+    "inspect": 26.73,
+    "description": "A camera dives into the same city before and after textures and light are applied. Gray blocks become colored buildings. Three captions over the moving image name each pass, from geometry to textures to lighting.",
+    "notice": "The caption for the lighting pass overlays the lower right of the Ferris wheel as the view rolls toward the skyline.",
+    "prompt": "Start above an untextured scene. Carry one forward camera move from gray geometry to surface color and then to final lighting. Label each change in the lower corner and bank around one recognizable landmark.",
+    "tags": [
+      "before-and-after",
+      "text-overlay"
+    ]
+  },
+  {
+    "id": "version-badge-to-workspace",
+    "title": "Expand the version badge into a workspace",
+    "category": "Transition",
+    "company": "Soniox",
+    "product": "STT v6",
+    "source": "https://x.com/soniox_ai/status/2123477162644975849",
+    "release": "https://shipscenes.com/v/soniox-stt-v6-transcribes-medical-dictation-doctor-patient",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123476996181340161%2Fvid%2Favc1%2F1920x1080%2F9I5gqefD4yAnov9s.mp4&tweet=https%3A%2F%2Fx.com%2Fsoniox_ai%2Fstatus%2F2123477162644975849",
+    "start": 6.33,
+    "end": 9.83,
+    "inspect": 7.5,
+    "description": "A white version badge rests at the center of a black screen. The white rectangle expands past the edges as the dark letters fade. The next window appears on the white field.",
+    "notice": "The v6 label is fading inside the enlarged white rectangle. A black border is still visible on all four sides.",
+    "prompt": "Start with a small white version badge on black. Over half a second, grow the rectangle faster than the letters. Fade the number just before white reaches every edge, then slide the workspace up from below.",
+    "tags": [
+      "scale-transition",
+      "polarity-switch",
+      "center-framing"
+    ]
+  },
+  {
+    "id": "portrait-to-billboard",
+    "title": "Pull a portrait back onto a billboard",
+    "category": "Proof",
+    "company": "Invideo",
+    "product": "Ideogram 4.6",
+    "source": "https://x.com/invideoOfficial/status/2123462031521296423",
+    "release": "https://shipscenes.com/v/invideo-ideogram-4-6-live-on-invideo",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123461399544492032%2Fvid%2Favc1%2F1920x1080%2FSF_7Lh_p0QIVY9SM.mp4&tweet=https%3A%2F%2Fx.com%2FinvideoOfficial%2Fstatus%2F2123462031521296423",
+    "start": 24,
+    "end": 30.5,
+    "inspect": 25.33,
+    "description": "A lipstick close-up fills the screen. The view pulls back to reveal the same face on a brick facade. The billboard copy changes language while the building and portrait remain in place.",
+    "notice": "The entire portrait now fits inside the billboard border. A line of white ad copy appears over the flowers beside the face.",
+    "prompt": "Fill the frame with the video just exported by your design app. Pull back over half a second to show it playing inside a street billboard mockup. Keep that ad in place and change only its headline to demonstrate two language versions.",
+    "tags": [
+      "pull-back",
+      "shared-element"
+    ]
+  },
+  {
+    "id": "fix-button-to-status",
+    "title": "Let the button report the fix",
+    "category": "Demo",
+    "company": "Base44",
+    "product": "Production Agent",
+    "source": "https://x.com/Base44/status/2123448715633627324",
+    "release": "https://shipscenes.com/v/base44-app-finds-whats-broken-before-users-do",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123447714578878465%2Fvid%2Favc1%2F1920x1080%2F_XRd9bgOlWjjWuyX.mp4&tweet=https%3A%2F%2Fx.com%2FBase44%2Fstatus%2F2123448715633627324",
+    "start": 5.83,
+    "end": 9.67,
+    "inspect": 8.13,
+    "description": "The row starts with a broken product image warning and a Fix with AI button. One click changes the button to a gray spinner, then a green Solved badge. The original warning stays in place beside the result.",
+    "notice": "Compare the right end of the row before and after the click. The green status is under the same pointer. An email preview has appeared below.",
+    "prompt": "Hold the issue row still. Move the pointer to the repair action, show a brief busy state and replace that button with a green completion label at the same width. Leave the pointer there until the confirmation appears below.",
+    "tags": [
+      "ui-state-change",
+      "before-and-after"
+    ]
+  },
+  {
+    "id": "import-card-becomes-form",
+    "title": "Open the next screen from the card",
+    "category": "Transition",
+    "company": "Netlify",
+    "product": "Repository import",
+    "source": "https://x.com/Netlify/status/2123141035953971442",
+    "release": "https://shipscenes.com/v/netlify-story-behind-new-netlify-experience-who-we",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123141018384023552%2Fvid%2Favc1%2F1920x1080%2Fs9I9L0JwwfpDGrDQ.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2FNetlify%2Fstatus%2F2123141035953971442",
+    "start": 3.67,
+    "end": 6.83,
+    "inspect": 5.17,
+    "description": "A cursor clicks the repository import card. Its label clears, the colored outline remains and the rectangle grows over a darkening background. The import form appears inside that same frame.",
+    "notice": "The border is wider than the original card and the form is just becoming legible inside it.",
+    "prompt": "Zoom into the selected import option without losing its border. Clear the old label, grow the rectangle for half a second and dim the surrounding page. Reveal the next form inside that frame before expanding to full width.",
+    "tags": [
+      "shared-element",
+      "scale-transition",
+      "ui-state-change"
+    ]
+  },
+  {
+    "id": "tool-list-hard-stop",
+    "title": "Stop a tool list on a single caret",
+    "category": "Type",
+    "company": "Clerk",
+    "product": "Agent Readiness update",
+    "source": "https://x.com/clerk/status/2123178848418418935",
+    "release": "https://shipscenes.com/v/clerk-where-going-we-dont-need-dashboards",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123178813094002688%2Fvid%2Favc1%2F1920x1080%2FR6Yn7h84hxDu-QMh.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Fclerk%2Fstatus%2F2123178848418418935",
+    "start": 6.33,
+    "end": 14.67,
+    "inspect": 12.33,
+    "description": "A dense column of glowing commands races upward on a slant. A hard cut leaves a lone block cursor surrounded by black. The next line appears one letter at a time, with the cursor advancing after each new character.",
+    "notice": "The scroll has stopped. A single bright block is visible just left of center, before the first letter arrives.",
+    "prompt": "Race a dense column of tool names upward across a dark screen. Cut to a single centered block cursor, hold the blank space for half a second, then type one short benefit beside it.",
+    "tags": [
+      "typewriter-reveal",
+      "negative-space"
+    ]
+  },
+  {
+    "id": "terminal-to-phone-approval",
+    "title": "Keep the request beside the phone",
+    "category": "Demo",
+    "company": "Self",
+    "product": "Agent Vault x402 support",
+    "source": "https://x.com/selfxyz/status/2123824367029379450",
+    "release": "https://shipscenes.com/v/self-agent-vault-supports-x402-on-celo-favorite",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123824336549326848%2Fvid%2Favc1%2F1920x1080%2Fx55rekLJIwebDjLU.mp4%3Ftag%3D16&tweet=https%3A%2F%2Fx.com%2Fselfxyz%2Fstatus%2F2123824367029379450",
+    "start": 40,
+    "end": 46.33,
+    "inspect": 42.5,
+    "description": "A dark terminal stays on the left. A web page on the right gives way to a phone notification, followed by a bright approval screen. The request stays visible throughout the handoff.",
+    "notice": "The phone is showing a lock-screen alert beside the terminal text before the white approval screen arrives.",
+    "prompt": "Leave a request on the left for the entire shot. Replace only the right pane with a phone alert. Hold it for one second and open the confirmation on that phone, keeping the request available for comparison.",
+    "tags": [
+      "split-screen-proof",
+      "shared-element"
+    ]
+  },
+  {
+    "id": "two-doorway-chase",
+    "title": "Chase through two doorways",
+    "category": "Camera",
+    "company": "Mirage",
+    "product": "Tesseract spatial audio tools",
+    "source": "https://x.com/trymirage/status/2123467881560019423",
+    "release": "https://shipscenes.com/v/mirage-headphones-on-follow-hummingbird-eyes-closed",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Famplify_video%2F2123467851398844416%2Fvid%2Favc1%2F1920x1080%2FT6ZiYPX9e9N8EKRw.mp4&tweet=https%3A%2F%2Fx.com%2Ftrymirage%2Fstatus%2F2123467881560019423",
+    "start": 3.33,
+    "end": 9.33,
+    "inspect": 4.83,
+    "description": "The camera follows a hummingbird toward a small gap in a hedge. The opening frames a glasshouse at the end of the path. The view passes through the hedge, then through a second opening into flowers.",
+    "notice": "The dark rectangle of leaves encloses the bright doorway ahead. The path leads straight through both.",
+    "prompt": "Align a project card and the smaller preview frame inside it along one path. Follow the cursor through the outer card for one second, then through the preview border for another. Slow to a stop on the full-screen result.",
+    "tags": [
+      "frame-within-a-frame",
+      "leading-lines"
+    ]
+  },
+  {
+    "id": "pixel-field-to-mark",
+    "title": "Clear the pixel field for the mark",
+    "category": "Brand",
+    "company": "fal",
+    "product": "Kling 4.0 in 4K",
+    "source": "https://x.com/fal/status/2123481122638045551",
+    "release": "https://shipscenes.com/v/fal-kling-4-0-generates-video-in-native",
+    "video": "https://shipscenes.com/api/proxy?url=https%3A%2F%2Fvideo.twimg.com%2Fext_tw_video%2F2123481057697607680%2Fpu%2Fvid%2Favc1%2F1280x720%2FyKf-7Jcy2vi2bu45.mp4%3Ftag%3D12&tweet=https%3A%2F%2Fx.com%2Ffal%2Fstatus%2F2123481122638045551",
+    "start": 16.67,
+    "end": 21.67,
+    "inspect": 19.5,
+    "description": "The launch closes on a cyan end card. A line of text sits between scattered dark squares. A hard cut removes both and places the small fal logo dead center, with a broad empty field on every side.",
+    "notice": "The logo occupies only a small part of the screen. Its circular opening stays on the center point while the dark outer contour changes.",
+    "prompt": "Replace the final live shot with a solid brand color. Grow a few small squares around a centered release line for two seconds. Clear the type and squares in one frame. Hold the logo alone at the same center for a final second.",
+    "tags": [
+      "center-framing",
+      "negative-space"
     ]
   }
 ]

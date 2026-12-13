@@ -2,7 +2,9 @@
 
 # Film reference library
 
-**110 software launches · 4 AAA game intros · 101 research lessons · 79 technique tags.** The reference viewer stays available at `/references/`.
+**137 software launches · 12 original Studio clips · 4 AAA game intros · 101 research lessons · 79 technique tags.**
+
+[See the launch film demos](../examples/README.md) · [Browse by shot](../hype/SHOT-PROMPTS.md) · [Jump to Studio](#the-twelve-studio-cuts)
 
 [Game intros](../hype/GAMES.md) · [Explore the research](../hype/RESEARCH.md) · [Browse the films](../hype/LAUNCHES.md) · [Browse the technique prompts](../hype/TECHNIQUES.md) · [Use the launch data](../skills/hype-cuts/launches.json) · [Build the player](#play-it)
 
@@ -16,7 +18,15 @@ In the reference viewer, open **Games** to study one trailer at a time. **Setup*
 
 Start with [MiniMax at 13.33s](https://shipscenes.com/v/minimax-official-meet-minimax-h3-image). What looked like the entire scene acquires a frame. The image is still moving on a billboard, with people passing on either side. Jump to **24.50s** for the shop mockup and **42.50s** for the same motif rebuilt in other materials.
 
-There are 65 timed examples from 40 launches. Open **Research**, then use **In this film** to move between cues. Find a specific move in **Find → Research → Deep cuts**. The author disclosure includes the paper locator and the text and visual checks. The [film audit](../hype/COVERAGE.md) covers all 110 launches and identifies seven that still warrant attention.
+There are 65 timed examples from 40 launches. Open **Research**, then use **In this film** to move between cues. Find a specific move in **Find → Research → Deep cuts**. The author disclosure includes the paper locator and the text and visual checks. The [full-film audit](../hype/COVERAGE.md) covers the original 110 launches. The next 27 have verified shot windows. Seven of the audited films still warrant attention.
+
+## Three launch edits to try
+
+| Move | Film | Pause at | What to look for |
+| --- | --- | --- | --- |
+| [Lift a drawing into the composer](../hype/SHOT-PROMPTS.md#sketch-to-attachment) | Higgsfield | 7.33s | A sketch is still tilted as it lands in the attachment slot. |
+| [One fetch lights the grid](../hype/SHOT-PROMPTS.md#one-fetch-many-nodes) | Together AI | 23.00s | One number stays fixed while the grid and a second counter fill together. |
+| [From snail to speedboat](../hype/SHOT-PROMPTS.md#snail-to-speedboat) | Shipper | 3.67s | The speedboat races past a snail in the foreground. Both speeds fit in one frame. |
 
 ## Start with a real shot
 
@@ -38,15 +48,15 @@ Choose **This shot** for the specific direction written for the current film. Ch
 
 ## How the launches were selected
 
-We used Context.dev to read 1,313 release pages from [ShipScenes](https://shipscenes.com/). Each page was matched to the catalog by post ID and video URL. One video URL appeared twice. Source links identify the publisher and the release page.
+The initial review used Context.dev to read 1,313 release pages from [ShipScenes](https://shipscenes.com/). Each page was matched to the catalog by post ID and video URL. One video URL appeared twice. Source links identify the publisher and the release page.
 
 Jev 1.14.0 screened the announcement text. The [two questions and thresholds](../hype/launch-screen.json) require both a software product (0.78) and a specific release (0.72). The 647 candidates include product launches, features, integrations and developer tools. The scores concern the announcement only.
 
-We sampled up to six opening seconds of 646 candidates for visual change and extracted six frames per second across 190 films for closer inspection. A second pass reviewed 16 other candidates and added ten shots. The 110 selected shots, time ranges, names and prompts are editorial. The inspection times are approximate visual cues. The prompts suggest how to adapt the move, independent of the original production process.
+We sampled up to six opening seconds of 646 candidates for visual change and extracted six frames per second across 190 films for closer inspection. A second pass reviewed 16 other candidates and added ten shots. That brought the collection to 110. Three further reviews added 5, 10 and 12 shots. For each new entry we checked the post, media URL, visible action, cue and time range. The 137 selections, time ranges, names and prompts are editorial. The inspection times are approximate visual cues. The prompts suggest how to adapt the move, independent of the original production process.
 
-There are 228 tag assignments. The vocabulary combines 60 terms from the [original library](../ARCHIVE.md) and its comparisons with 19 additional visual techniques. Launch adaptations give software-specific directions while the originals remain in the archive. These include directions adapted from prior launch projects such as the rolling counter and progressive filtering. Three tags also have a Studio variation.
+There are 286 tag assignments. The vocabulary combines 60 terms from the [original library](../ARCHIVE.md) and its comparisons with 19 additional visual techniques. Launch adaptations give software-specific directions while the originals remain in the archive. These include directions adapted from prior launch projects such as the rolling counter and progressive filtering. Three tags also have a Studio variation.
 
-Jev compared the written shot description and inspection note with each proposed definition. Of the published assignments, 138 cleared the 0.75 threshold. The other 90 were retained after editorial review of the sampled footage. [Rubric and per-tag scores](../hype/tag-review.json). Context.dev also found supporting product pages for 61 films. Product notes provide context for the feature. Use the linked film itself to see the technique.
+Jev compared the written shot description and inspection note with each proposed definition. Of the published assignments, 211 cleared the 0.75 threshold. The other 75 were retained after editorial review of the sampled footage. [Rubric and per-tag scores](../hype/tag-review.json). Context.dev also found supporting product pages for 61 films. Product notes provide context for the feature. Use the linked film itself to see the technique.
 
 Movies stream from the media URLs published by ShipScenes. The repository and skill contain references to the launch films. The films remain with their respective owners. If a stream changes, follow the original post or the full release link.
 

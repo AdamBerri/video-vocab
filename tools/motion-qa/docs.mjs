@@ -32,7 +32,7 @@ const add = (path, lines) => generated.set(path, lines.join('\n').trimEnd() + '\
 const toc = [
   '# The motion catalog',
   '',
-  'Open a study to see its loop, pause points, editing prompt and source code. The numbers follow the order in the player. The pictures here are still frames.',
+  'Open a study to see its loop, pause points, editing prompt and source code. The numbers follow the order in the player. [See the animated galleries](../examples/README.md).',
   '',
   '[Browse by goal](paths.md) · [Download the player](' +
     release +
@@ -43,8 +43,41 @@ const toc = [
 ];
 for (const family of groups) {
   const group = lib.search('', { family });
+  // The catalog uses still contact sheets. Give each family a small, animated GitHub page too.
+  const gallery = [
+    '[All demos](../README.md) · [Motion catalog](../../docs/catalog.md#' + familyLabel(family) + ')',
+    '',
+    '# ' + family,
+    '',
+    'Select a loop to see its prompt, three cues and drawing code. Use **Play** to adjust it in Frame Tricks.',
+    '',
+    '<table>',
+  ];
+  for (const [i, study] of group.entries()) {
+    const note = '../../docs/studies/' + study.id + '.md';
+    const name = study.title.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
+    const alt = study.description.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
+    if (i % 2 === 0) gallery.push('<tr>');
+    gallery.push(
+      '<td width="50%" valign="top">',
+      '<a href="' + note + '"><picture>',
+      '<source media="(prefers-reduced-motion: reduce)" srcset="../../docs/art/posters/' + study.id + '.webp">',
+      '<img src="../../docs/art/loops/' + study.id + '.webp" width="480" alt="' + alt + '">',
+      '</picture></a><br>',
+      '<strong><a href="' + note + '">' + name + '</a></strong>',
+      ' · <a href="https://frametricks.com/#' + study.id + '">Play ↗</a><br>',
+      alt,
+      '</td>',
+    );
+    if (i % 2 === 1 || i === group.length - 1) gallery.push('</tr>');
+  }
+  const nextGroup = groups[(groups.indexOf(family) + 1) % groups.length];
+  gallery.push('</table>', '', '[All demos](../README.md) · ' + link('Next → ' + nextGroup, familyLabel(nextGroup) + '.md'));
+  add('examples/gallery/' + familyLabel(family) + '.md', gallery);
   toc.push(
     '## ' + family,
+    '',
+    '[See these ten loops in motion](../examples/gallery/' + familyLabel(family) + '.md)',
     '',
     '![Ten ' + family.toLowerCase() + ' motion studies](art/sheets/' + familyLabel(family) + '.webp)',
     '',
@@ -222,6 +255,11 @@ if (check) {
     'docs/agents.md',
     'docs/quality.md',
     'docs/film-library.md',
+    'examples/README.md',
+    'examples/launch/README.md',
+    'hype/LAUNCHES.md',
+    'hype/SHOT-PROMPTS.md',
+    'hype/TECHNIQUES.md',
   ]) {
     generated.set(name, readFileSync(name, 'utf8'));
   }
@@ -240,7 +278,7 @@ if (check) {
             .replace(/[^a-z0-9 -]/g, '')
             .replaceAll(' ', '-'),
         );
-        assert(headings.includes(section) || text.includes('name="' + section + '"'), name + ' → ' + raw);
+        assert(headings.includes(section) || text.includes('name="' + section + '"') || text.includes('id="' + section + '"'), name + ' → ' + raw);
       }
     }
   }

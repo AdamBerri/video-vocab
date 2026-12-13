@@ -8,6 +8,7 @@
 <p align="center">
   <strong><a href="https://frametricks.com/">Open Frame Tricks ↗</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html">Download for offline use</a>
+  &nbsp; · &nbsp; <a href="examples/README.md">See the launch demos</a>
   &nbsp; · &nbsp; <a href="docs/catalog.md">Browse 200 studies</a>
   &nbsp; · &nbsp; <a href="docs/paths.md">Choose a goal</a>
   &nbsp; · &nbsp; <a href="docs/agents.md">Connect an agent</a>
@@ -15,6 +16,10 @@
 </p>
 
 **See the trick. Copy the prompt.** [Explore 200 interactive animations](https://frametricks.com/). On your first visit, four highlights play in sequence. Choose **Loop this** to stay on one, or pick any thumbnail to try its controls. Save favorites while the current animation keeps playing.
+
+### As seen in the launch film
+
+[Replay the spellbook, the four choices and the sunrise ending](examples/README.md). Each example includes a moving preview and the code that draws it. [Open the same four moves in the player](https://frametricks.com/#whip-pan-transition?set=whip-pan-transition,paper-rip,ink-spill,type-portal).
 
 ## Try a technique
 
@@ -109,6 +114,6 @@ The animations are original, seekable Canvas drawings. Change the time or intens
 
 ## Film reference library
 
-The [film library](docs/film-library.md) connects 110 software launches, four AAA openings and 101 research lessons to editing techniques. Open **/references/** on the local server for the separate film viewer. Those films play from their publishers’ sources.
+The [film library](docs/film-library.md) connects 137 software launches, 12 original Studio clips, four AAA openings and 101 research lessons to editing techniques. Open **/references/** on the local server for the separate film viewer. Those films play from their publishers’ sources.
 
-[Launch index](hype/LAUNCHES.md) · [AAA intros](hype/GAMES.md) · [Papers and lessons](hype/RESEARCH.md) · [Technique prompts](hype/TECHNIQUES.md) · [Original A/B comparisons](ARCHIVE.md)
+[Launch index](hype/LAUNCHES.md) · [Shot prompts](hype/SHOT-PROMPTS.md) · [AAA intros](hype/GAMES.md) · [Papers and lessons](hype/RESEARCH.md) · [Technique prompts](hype/TECHNIQUES.md) · [Original A/B comparisons](ARCHIVE.md)

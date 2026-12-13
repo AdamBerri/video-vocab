@@ -1,6 +1,6 @@
 # Which edits are still missing?
 
-The library covers 110 launches. We added **65 individually timed lessons** across 40 of them. Seven films still have a possible missing effect above our review threshold. We cannot establish complete coverage.
+The full-film review covers 110 of the [137 launches](LAUNCHES.md). The additional 27 have reviewed [shot excerpts](SHOT-PROMPTS.md) and no whole-film scores. We added **65 individually timed lessons** across 40 of them. Seven films still have a possible missing effect above our review threshold. We cannot establish complete coverage.
 
 [Explore 101 research lessons](RESEARCH.md) · [Per-film and per-window decisions](motion-review.json) · [Jev scores](research-review.json) · [Run the player](../README.md#play-it)
 
@@ -29,7 +29,7 @@ Gemini Decision 1 flagged each **film**. The timestamps and notes below are edit
 
 ## How we looked for misses
 
-1. We matched all 110 entries to their source films. The original launch loops occupy about 625 seconds. The full visual samples total 4,463.5 seconds. Each source was sampled at six frames per second for its full runtime. The review covers 26,781 sampled frames. Fast transitions can fall between samples. This pass did not evaluate audio.
+1. We matched all 110 audit entries to their source films. The original launch loops occupy about 625 seconds. The full visual samples total 4,463.5 seconds. Each source was sampled at six frames per second for its full runtime. The review covers 26,781 sampled frames. Fast transitions can fall between samples. This pass did not evaluate audio.
 2. Gemini Decision 1 reviewed each full sampled video, then evaluated six-second contact sheets with a one-second overlap and a final end-aligned window. Each row holds one second of frames. It returned decisions for 906 of 914 sheets. Eight provider-blocked sheets received visual inspection. Their missing scores stay blank. The model may further sample the video inputs.
 3. We looked for physical and digital worlds meeting, matching actions, changes of material, camera moves, kinetic type, composition and editing rhythm. We used editorial review to write 83 candidate descriptions. We required a visual match of at least 0.75 and a visual usefulness score of at least 0.35 from Gemini for the corresponding window. Sixty-five passed. We reviewed the inspection frames separately. The same deliberately unrelated control question scored at most 0.14. This simple control does not measure recall.
 4. Context.dev Scholar and web searches located papers. We used matching passages for the research statements. Jev 1.14.0 required at least 0.75 for passage support and independently at least 0.75 for a usable prompt. We rewrote weak directions and narrowed claims before rechecking them. We kept additional existing tags only when the new description and note matched the tag with a Jev score of at least 0.75. Some new cuts rely on their own title and search terms.

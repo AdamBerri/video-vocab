@@ -43,4 +43,4 @@ node skills/motion-studies/scripts/motion.mjs preview grouped-motion --seconds 3
 
 **Related studies** &nbsp; [Anticipation](anticipation.md) · [Pendulum wave](pendulum-wave.md) · [Impact frame](impact-frame.md) · [Follow through](follow-through.md)
 
-[View animation code](../../hype/motion/draw.js#L514) · [Study data](../../skills/motion-studies/studies.json) · [Technique source](https://m3.material.io/styles/motion/transitions/applying-transitions) · [Motion · Many accounts to one](https://shipscenes.com/v/motion-organizations-in-motion)
+[View animation code](../../hype/motion/draw.js#L514) · [Study data](../../skills/motion-studies/studies.json) · [Technique source](https://m3.material.io/styles/motion/transitions/applying-transitions) · [Motion · Many accounts to one](https://shipscenes.com/v/motion-organizations-in-motion) · [Fuser · Lift the selection into focus](https://shipscenes.com/v/fuser-big-ideas-need-serious-tooling)

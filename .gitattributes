@@ -5,3 +5,6 @@ docs/studies/*.md linguist-generated=true
 docs/art/** linguist-generated=true
 docs/paths.md linguist-generated=true
 docs/quality/*.json linguist-generated=true
+examples/gallery/*.md linguist-generated=true
+examples/launch/previews/*.webp linguist-generated=true
+hype/SHOT-PROMPTS.md linguist-generated=true

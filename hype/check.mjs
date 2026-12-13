@@ -21,6 +21,7 @@ console.log('Verified all 12 clip pages, cues, media and the skill archive.');
 
 const launches = JSON.parse(await readFile('../skills/hype-cuts/launches.json', 'utf8'));
 const index = await readFile('LAUNCHES.md', 'utf8');
+const directions = await readFile('SHOT-PROMPTS.md', 'utf8');
 const media = new Set();
 assert.equal(new Set([...launches, ...cuts].map((c) => c.id)).size, launches.length + cuts.length);
 assert.equal(new Set(launches.map((c) => c.source)).size, launches.length);
@@ -42,6 +43,8 @@ for (const c of launches) {
   const html = await readFile('dist/cuts/' + c.id + '/index.html', 'utf8');
   assert.equal(html.match(/<video\b/g)?.length, 1);
   assert(!html.includes('@@') && html.includes(c.source) && html.includes(c.release));
+  assert(index.includes('SHOT-PROMPTS.md#' + c.id));
+  assert(directions.includes('<a id="' + c.id + '"></a>') && directions.includes(c.prompt));
   assert(index.includes(c.title) && index.includes(c.source) && index.includes(c.release));
 }
 execFileSync('python3', [
@@ -171,7 +174,12 @@ for (const g of intros.lessons) {
   assert(html.includes(g.source)&&html.match(/<video\b/g)?.length===1&&!html.includes('@@'));
 }
 assert((await readFile('dist/games/index.html','utf8')).includes(intros.lessons[0].title));
-assert(!(await readFile('dist/audit/index.html','utf8')).includes('@@FILMS@@'));
+const auditPage = await readFile('dist/audit/index.html', 'utf8');
+assert(!auditPage.includes('@@'));
+const audited = JSON.parse(auditPage.match(/^const films=(.*);$/m)[1]);
+assert.deepEqual(audited.map((film) => film.id).sort(), Object.keys(motion.films).sort());
+assert(auditPage.includes('All ' + audited.length + ' audited films'));
+assert(auditPage.includes(launches.length + ' launch references'));
 execFileSync('python3',['-c',`
 import pathlib,zipfile
 with zipfile.ZipFile('dist/hype-cuts.zip') as z:

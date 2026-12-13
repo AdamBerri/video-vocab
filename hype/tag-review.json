@@ -23,8 +23,8 @@
       "perspective-warp": 0.97
     },
     "push-through-the-title": {
-      "scale-transition": 0.55,
-      "fill-the-frame": 0.71
+      "scale-transition": 0.9,
+      "fill-the-frame": 0.89
     },
     "interface-tracking-shot": {
       "vertical-track": 0.84,
@@ -64,8 +64,8 @@
       "zoom-in": 0.91
     },
     "persistent-annotation-pins": {
-      "ui-state-change": 0.79,
-      "product-demo": 0.03
+      "ui-state-change": 0.89,
+      "product-demo": 0.02
     },
     "delayed-headline-payoff": {
       "contrast-by-weight": 0.86,
@@ -117,9 +117,9 @@
       "shared-element": 0.17
     },
     "light-path": {
-      "motion-path": 0.86,
-      "arc-of-motion": 0.91,
-      "motion-trail": 0.68
+      "motion-path": 0.94,
+      "arc-of-motion": 0.95,
+      "motion-trail": 0.94
     },
     "expanding-canvas": {
       "pull-back": 0.96,
@@ -135,9 +135,9 @@
       "negative-space": 0.81
     },
     "partner-lockup": {
-      "logo-lockup": 0.3,
-      "logo-reveal": 0.74,
-      "symbol-assembly": 0.58
+      "logo-lockup": 0.84,
+      "logo-reveal": 0.93,
+      "symbol-assembly": 0.91
     },
     "logo-to-launcher": {
       "logo-reveal": 0.87,
@@ -161,7 +161,7 @@
     },
     "decision-close-up": {
       "punch-in": 0.95,
-      "ui-state-change": 0.56
+      "ui-state-change": 0.87
     },
     "parallel-reveal": {
       "split-screen-proof": 0.85,
@@ -192,12 +192,12 @@
       "insert-shot": 0.77
     },
     "reverse-angle-surprise": {
-      "surprise-hook": 0.83,
-      "extreme-close-up": 0.95
+      "surprise-hook": 0.84,
+      "extreme-close-up": 0.91
     },
     "miniature-point-of-view": {
-      "frame-within-a-frame": 0.9,
-      "overhead-shot": 0.03
+      "frame-within-a-frame": 0.97,
+      "overhead-shot": 0.91
     },
     "framed-sign-off": {
       "negative-space": 0.83,
@@ -208,8 +208,8 @@
       "drawn-callout": 0.67
     },
     "code-to-execution": {
-      "split-screen-proof": 0.59,
-      "pull-back": 0.25
+      "split-screen-proof": 0.91,
+      "pull-back": 0.94
     },
     "feedback-whip": {
       "whip-pan-transition": 0.67,
@@ -232,8 +232,8 @@
       "frame-within-a-frame": 0.59
     },
     "complexity-reset": {
-      "question-hook": 0.55,
-      "polarity-switch": 0.34
+      "question-hook": 0.78,
+      "polarity-switch": 0.93
     },
     "character-lettering": {
       "write-on": 0.8,
@@ -248,8 +248,8 @@
       "graphic-match-cut": 0.91
     },
     "branded-interview-inset": {
-      "frame-within-a-frame": 0.21,
-      "scale-transition": 0.4
+      "frame-within-a-frame": 0.93,
+      "scale-transition": 0.91
     },
     "color-coded-use-cases": {
       "palette-switch": 0.97,
@@ -264,8 +264,8 @@
       "ui-state-change": 0.79
     },
     "follow-the-wire": {
-      "motion-path": 0.78,
-      "pull-back": 0.97
+      "motion-path": 0.83,
+      "pull-back": 0.96
     },
     "thread-convergence": {
       "negative-space": 0.86,
@@ -292,8 +292,8 @@
       "graphic-match-cut": 0.86
     },
     "brand-extraction": {
-      "product-reveal": 0.06,
-      "center-framing": 0.31
+      "product-reveal": 0.59,
+      "center-framing": 0.93
     },
     "retro-boot-sequence": {
       "low-key-lighting": 0.84,
@@ -320,8 +320,8 @@
       "progressive-funnel": 0.58
     },
     "inline-product-chips": {
-      "stagger": 0.85,
-      "kinetic-typography": 0.1
+      "stagger": 0.9,
+      "kinetic-typography": 0.68
     },
     "command-as-hardware": {
       "insert-shot": 0.81,
@@ -336,12 +336,12 @@
       "kinetic-typography": 0.4
     },
     "preview-breakout": {
-      "shared-element": 0.95,
-      "scale-transition": 0.81
+      "shared-element": 0.96,
+      "scale-transition": 0.97
     },
     "presenter-displacement": {
-      "push-transition": 0.91,
-      "split-screen-proof": 0.51
+      "push-transition": 0.93,
+      "split-screen-proof": 0.46
     },
     "pool-to-turntable": {
       "pull-back": 0.98,
@@ -381,8 +381,8 @@
       "text-overlay": 0.96
     },
     "receipt-trace": {
-      "split-screen-proof": 0.83,
-      "highlight-span": 0.5
+      "split-screen-proof": 0.93,
+      "highlight-span": 0.65
     },
     "persistent-step-list": {
       "highlight-span": 0.88,
@@ -457,6 +457,118 @@
     "push-in-before-the-title": {
       "punch-in": 0.92,
       "text-overlay": 0.97
+    },
+    "push-the-walls-out": {
+      "surprise-hook": 0.83,
+      "visual-hook": 0.86,
+      "text-overlay": 0.96
+    },
+    "ride-the-request-line": {
+      "leading-lines": 0.98,
+      "punch-in": 0.92
+    },
+    "storyboard-to-vertical-cut": {
+      "emphasis-by-scale": 0.96,
+      "scale-transition": 0.85
+    },
+    "trade-places-with-the-proof": {
+      "split-screen-proof": 0.85,
+      "type-hierarchy": 0.75
+    },
+    "one-product-three-locales": {
+      "split-screen-proof": 0.92,
+      "kinetic-typography": 0.93,
+      "type-hierarchy": 0.96
+    },
+    "paired-storefront-scroll": {
+      "before-and-after": 0.95,
+      "split-screen-proof": 0.96
+    },
+    "a-switch-opens-a-door": {
+      "overlay-card": 0.92,
+      "insert-shot": 0.89
+    },
+    "one-boat-to-a-fleet": {
+      "pull-back": 0.97,
+      "text-overlay": 0.81
+    },
+    "pixel-ring-opener": {
+      "scale-transition": 0.92,
+      "center-framing": 0.94
+    },
+    "reference-beside-result": {
+      "split-screen-proof": 0.93,
+      "pull-back": 0.96
+    },
+    "feature-reel-inside-a-zero": {
+      "pull-back": 0.97,
+      "frame-within-a-frame": 0.82
+    },
+    "comparison-seam-escapes": {
+      "wipe-transition": 0.97,
+      "split-screen-proof": 0.92
+    },
+    "lift-the-selection-into-focus": {
+      "grouped-motion": 0.95,
+      "center-framing": 0.75
+    },
+    "whip-between-wordmarks": {
+      "motion-blur": 0.86,
+      "center-framing": 0.94
+    },
+    "enter-the-title-upside-down": {
+      "center-framing": 0.93,
+      "text-overlay": 0.84
+    },
+    "sketch-to-attachment": {
+      "shared-element": 0.94,
+      "motion-path": 0.82
+    },
+    "snail-to-speedboat": {
+      "surprise-hook": 0.81,
+      "visual-hook": 0.88
+    },
+    "one-fetch-many-nodes": {
+      "odometer": 0.9,
+      "sequence-build": 0.89
+    },
+    "city-in-three-passes": {
+      "before-and-after": 0.92,
+      "text-overlay": 0.95
+    },
+    "version-badge-to-workspace": {
+      "scale-transition": 0.96,
+      "polarity-switch": 0.79,
+      "center-framing": 0.79
+    },
+    "portrait-to-billboard": {
+      "pull-back": 0.98,
+      "shared-element": 0.93
+    },
+    "fix-button-to-status": {
+      "ui-state-change": 0.9,
+      "before-and-after": 0.9
+    },
+    "import-card-becomes-form": {
+      "shared-element": 0.83,
+      "scale-transition": 0.93,
+      "ui-state-change": 0.82
+    },
+    "tool-list-hard-stop": {
+      "typewriter-reveal": 0.96,
+      "negative-space": 0.88
+    },
+    "terminal-to-phone-approval": {
+      "split-screen-proof": 0.77,
+      "shared-element": 0.93
+    },
+    "two-doorway-chase": {
+      "frame-within-a-frame": 0.95,
+      "leading-lines": 0.84
+    },
+    "pixel-field-to-mark": {
+      "center-framing": 0.97,
+      "negative-space": 0.93
     }
   }
 }

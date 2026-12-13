@@ -114,7 +114,7 @@
   "frame-within-a-frame": {
     "name": "Frame within a frame",
     "definition": "A foreground opening creates a second border around the subject inside the shot.",
-    "prompt": "Open through the boundary of a device or doorway. Center the action in that opening and keep the frame edges visible as the subject moves behind them.",
+    "prompt": "Use a device bezel or a preview window as a second frame inside the shot. Keep all four edges visible while a cursor moves to the result inside it. Pause there for half a second before pushing in to fill the screen.",
     "source": "https://lessonbucket.com/filmmaking/shot-composition/staging/frame-within-frame/",
     "origin": "Launch adaptation",
     "pair": "guides",

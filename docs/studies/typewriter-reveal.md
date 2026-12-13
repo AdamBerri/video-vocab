@@ -45,4 +45,4 @@ node skills/motion-studies/scripts/motion.mjs preview typewriter-reveal --second
 
 **Guided sets** &nbsp; [Give words a rhythm](../paths.md#flowing-type)
 
-[View animation code](../../hype/motion/more.js#L1313) · [Study data](../../skills/motion-studies/studies.json) · [Notion · Waveform to wordmark](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision)
+[View animation code](../../hype/motion/more.js#L1313) · [Study data](../../skills/motion-studies/studies.json) · [Notion · Waveform to wordmark](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision) · [Clerk · Stop a tool list on a single caret](https://shipscenes.com/v/clerk-where-going-we-dont-need-dashboards)

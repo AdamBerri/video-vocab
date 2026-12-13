@@ -22,7 +22,7 @@ A comparison of a starting condition and its resulting state.
 
 > Record the same task in the old and new interface. Match the crop and the starting state. Replay the action in the new version, then hold on the step that disappeared.
 
-[Motion · Wireframe to final · 18.90s](https://shipscenes.com/v/motion-apple-style-launch-videos-url) · [tldraw · Marked-up comparison · 8.83s](https://shipscenes.com/v/tldraw-page-switches-get-own-undo) · [Magnific · Synchronized restyle · 9.50s](https://shipscenes.com/v/magnific-chatgpt-magnific-mcp-restyle-only-main-character) · [Framer · Live article swap · 4.33s](https://shipscenes.com/v/framer-write-in-notion-publish-framer-let-ai)
+[Motion · Wireframe to final · 18.90s](https://shipscenes.com/v/motion-apple-style-launch-videos-url) · [tldraw · Marked-up comparison · 8.83s](https://shipscenes.com/v/tldraw-page-switches-get-own-undo) · [Magnific · Synchronized restyle · 9.50s](https://shipscenes.com/v/magnific-chatgpt-magnific-mcp-restyle-only-main-character) · [Framer · Live article swap · 4.33s](https://shipscenes.com/v/framer-write-in-notion-publish-framer-let-ai) · [OJO · Scroll both storefronts together · 33.17s](https://shipscenes.com/v/ojo-plugin-codex-claude-code-all-coding-agents) · [Higgsfield · Build a city in flight · 26.73s](https://shipscenes.com/v/higgsfield-gpu-harness-introducing-rent-demand-gpus) · [Base44 · Let the button report the fix · 8.13s](https://shipscenes.com/v/base44-app-finds-whats-broken-before-users-do)
 
 <a id="card-stack"></a>
 
@@ -42,7 +42,7 @@ The subject sits on the central axis of the frame.
 
 > Center the active panel on the vertical axis. Move neighboring cards past its edges while the selected card stays sharp and readable in the middle.
 
-[Krea · Center-weighted carousel · 13.17s](https://shipscenes.com/v/krea-all-new-krea-video) · [Perplexity · Orbiting cast · 1.50s](https://shipscenes.com/v/perplexity-multiplayer-teammates-introducing-multiple-work-together) · [OpenAI · Curved gallery · 12.33s](https://shipscenes.com/v/openai-introducing-chatgpt-space) · [Stripe · Polarity cut · 12.50s](https://shipscenes.com/v/stripe-pay-instant-business-to-business-transfers) · [Runway · Pull back to the campaign · 1.50s](https://shipscenes.com/v/introducing-runway-ads-autonomous-engine-performance-marketing) · [xAI · Color-coded use cases · 6.50s](https://shipscenes.com/v/xai-team-bots-shared-ai-teammates) · [Anthropic · Thread convergence · 4.00s](https://shipscenes.com/v/anthropic-claude-code-projects-keep-running-in-parallel) · [Krea · Brand extraction · 3.50s](https://shipscenes.com/v/krea-ad-studio-introducing-powered-new-expert) · [QuiverAI · Feature reel · 9.00s](https://shipscenes.com/v/quiverai-arrow-2-faster-more-precise-vector-graphics) · [Magnific · Location swap · 9.67s](https://shipscenes.com/v/magnific-available-to-all-users) · [Supermemory · Calendar track · 7.50s](https://shipscenes.com/v/supermemory-changelog-update-api-every-plugin-works) · [Prime Intellect · Type over a defocused terminal · 6.67s](https://shipscenes.com/v/primeintellect-glm-5-4-available-on-prime-inference)
+[Krea · Center-weighted carousel · 13.17s](https://shipscenes.com/v/krea-all-new-krea-video) · [Perplexity · Orbiting cast · 1.50s](https://shipscenes.com/v/perplexity-multiplayer-teammates-introducing-multiple-work-together) · [OpenAI · Curved gallery · 12.33s](https://shipscenes.com/v/openai-introducing-chatgpt-space) · [Stripe · Polarity cut · 12.50s](https://shipscenes.com/v/stripe-pay-instant-business-to-business-transfers) · [Runway · Pull back to the campaign · 1.50s](https://shipscenes.com/v/introducing-runway-ads-autonomous-engine-performance-marketing) · [xAI · Color-coded use cases · 6.50s](https://shipscenes.com/v/xai-team-bots-shared-ai-teammates) · [Anthropic · Thread convergence · 4.00s](https://shipscenes.com/v/anthropic-claude-code-projects-keep-running-in-parallel) · [Krea · Brand extraction · 3.50s](https://shipscenes.com/v/krea-ad-studio-introducing-powered-new-expert) · [QuiverAI · Feature reel · 9.00s](https://shipscenes.com/v/quiverai-arrow-2-faster-more-precise-vector-graphics) · [Magnific · Location swap · 9.67s](https://shipscenes.com/v/magnific-available-to-all-users) · [Supermemory · Calendar track · 7.50s](https://shipscenes.com/v/supermemory-changelog-update-api-every-plugin-works) · [Prime Intellect · Type over a defocused terminal · 6.67s](https://shipscenes.com/v/primeintellect-glm-5-4-available-on-prime-inference) · [Firecrawl · Open a pixel ring around the title · 1.50s](https://shipscenes.com/v/firecrawl-recruiting-tools-chatgpt-claude) · [Fuser · Lift the selection into focus · 7.33s](https://shipscenes.com/v/fuser-big-ideas-need-serious-tooling) · [Cohere · Whip between two wordmarks · 5.83s](https://shipscenes.com/v/cohere-excel-warriors-ones-north-plugins-available-in) · [Runway · Enter the title upside down · 8.00s](https://shipscenes.com/v/runway-seed-audio-1-5-live-on-runway) · [Soniox · Expand the version badge into a workspace · 7.50s](https://shipscenes.com/v/soniox-stt-v6-transcribes-medical-dictation-doctor-patient) · [fal · Clear the pixel field for the mark · 19.50s](https://shipscenes.com/v/fal-kling-4-0-generates-video-in-native)
 
 <a id="clipping-mask"></a>
 
@@ -72,7 +72,7 @@ Cut between a predominantly dark scene and a predominantly light one, in either 
 
 > Hold the focal point steady. Cut straight from a near-black field to a near-white one. Reverse the text color and keep the same optical center.
 
-[Stripe · Polarity cut · 12.50s](https://shipscenes.com/v/stripe-pay-instant-business-to-business-transfers) · [Motion · Countdown to zero · 32.00s](https://shipscenes.com/v/motion-claude-code-video-editing) · [Motion · Complexity reset · 1.67s](https://shipscenes.com/v/motion-gemini-neon-video-editing)
+[Stripe · Polarity cut · 12.50s](https://shipscenes.com/v/stripe-pay-instant-business-to-business-transfers) · [Motion · Countdown to zero · 32.00s](https://shipscenes.com/v/motion-claude-code-video-editing) · [Motion · Complexity reset · 1.67s](https://shipscenes.com/v/motion-gemini-neon-video-editing) · [Soniox · Expand the version badge into a workspace · 7.50s](https://shipscenes.com/v/soniox-stt-v6-transcribes-medical-dictation-doctor-patient)
 
 <a id="drawn-callout"></a>
 
@@ -132,7 +132,7 @@ The subject occupies most of the image, leaving little surrounding context.
 
 > Push into the launch title until its letterforms extend past all four edges. Cut at maximum coverage, keeping the dominant color continuous into the next shot.
 
-[Perplexity · Push through the title · 3.00s](https://shipscenes.com/v/perplexity-teammates-introducing-work-they-take-jobs) · [Framer · Oblique typing close-up · 2.67s](https://shipscenes.com/v/framer-skills-teach-agent-how-work)
+[Perplexity · Push through the title · 3.24s](https://shipscenes.com/v/perplexity-teammates-introducing-work-they-take-jobs) · [Framer · Oblique typing close-up · 2.67s](https://shipscenes.com/v/framer-skills-teach-agent-how-work)
 
 <a id="overlay-card"></a>
 
@@ -142,7 +142,7 @@ A separate interface card is composited over live action or another layer.
 
 > Find a clear area beside the subject. Float a single interface card there at reading size, then remove it as the subject acts.
 
-[Framer · Interface in live action · 16.67s](https://shipscenes.com/v/framer-connect-favorite-ai-agent-directly-to-framer) · [Motion · Alert pileup · 4.83s](https://shipscenes.com/v/motion-general-video-agent) · [Datadog · Setup and reversal · 4.50s](https://shipscenes.com/v/datadog-inc-stop-learning-about-broken-flows-customers) · [Anthropic · Split the switch · 8.00s](https://shipscenes.com/v/anthropic-claude-cowork-chat-merge-one-claude) · [Cognition · Shrink the backlog to one question · 4.50s](https://shipscenes.com/v/cognition-security-teams-drowning-in-open-findings)
+[Framer · Interface in live action · 16.67s](https://shipscenes.com/v/framer-connect-favorite-ai-agent-directly-to-framer) · [Motion · Alert pileup · 4.83s](https://shipscenes.com/v/motion-general-video-agent) · [Datadog · Setup and reversal · 4.50s](https://shipscenes.com/v/datadog-inc-stop-learning-about-broken-flows-customers) · [Anthropic · Split the switch · 8.00s](https://shipscenes.com/v/anthropic-claude-cowork-chat-merge-one-claude) · [Cognition · Shrink the backlog to one question · 4.50s](https://shipscenes.com/v/cognition-security-teams-drowning-in-open-findings) · [Clerk · A switch opens a door · 10.50s](https://shipscenes.com/v/clerk-open-sesame-one-toggle-let-users)
 
 <a id="foreground-wipe"></a>
 
@@ -160,9 +160,9 @@ A close object covers the view and conceals the cut to the next shot.
 
 A foreground opening creates a second border around the subject inside the shot.
 
-> Open through the boundary of a device or doorway. Center the action in that opening and keep the frame edges visible as the subject moves behind them.
+> Use a device bezel or a preview window as a second frame inside the shot. Keep all four edges visible while a cursor moves to the result inside it. Pause there for half a second before pushing in to fill the screen.
 
-[Figma · Miniature point of view · 6.50s](https://shipscenes.com/v/figma-weave-marble) · [Rork · Responsive pullback · 7.33s](https://shipscenes.com/v/rork-web-introducing-build-dashboards-client-portals) · [Slack · Branded interview inset · 3.50s](https://shipscenes.com/v/slack-when-we-launched-slack-code-partners-customers)
+[Figma · Miniature point of view · 6.50s](https://shipscenes.com/v/figma-weave-marble) · [Rork · Responsive pullback · 7.33s](https://shipscenes.com/v/rork-web-introducing-build-dashboards-client-portals) · [Slack · Branded interview inset · 3.50s](https://shipscenes.com/v/slack-when-we-launched-slack-code-partners-customers) · [Umbrel · Hide a feature reel inside a zero · 5.33s](https://shipscenes.com/v/umbrel-umbrelos-2-1) · [Mirage · Chase through two doorways · 4.83s](https://shipscenes.com/v/mirage-headphones-on-follow-hummingbird-eyes-closed)
 
 <a id="graphic-match-cut"></a>
 
@@ -186,7 +186,7 @@ Related interface elements move together to read as a single unit.
 
 > Slide the thumbnail, title, and metadata together as the card reorders.
 
-[Motion · Many accounts to one · 5.67s](https://shipscenes.com/v/motion-organizations-in-motion)
+[Motion · Many accounts to one · 5.67s](https://shipscenes.com/v/motion-organizations-in-motion) · [Fuser · Lift the selection into focus · 7.33s](https://shipscenes.com/v/fuser-big-ideas-need-serious-tooling)
 
 <a id="headline-hook"></a>
 
@@ -206,7 +206,7 @@ Cut in to a specific detail that belongs to the scene's main action.
 
 > Interrupt the wide demo with a tight shot of the finger tapping the control. Return to the original framing as the interface responds.
 
-[Cursor · Presenter cut-in · 3.33s](https://shipscenes.com/v/cursor-for-ios) · [Diffusion Studio · Over-the-shoulder entry · 3.67s](https://shipscenes.com/v/diffusionhq-diffusion-studio-pro) · [Anthropic · Instrument montage · 7.50s](https://shipscenes.com/v/anthropic-claude-sonnet-5-faster-cheaper) · [Supermemory · Command as hardware · 2.67s](https://shipscenes.com/v/supermemory-one-command-agent-use-supermemory-fully-ru)
+[Cursor · Presenter cut-in · 3.33s](https://shipscenes.com/v/cursor-for-ios) · [Diffusion Studio · Over-the-shoulder entry · 3.67s](https://shipscenes.com/v/diffusionhq-diffusion-studio-pro) · [Anthropic · Instrument montage · 7.50s](https://shipscenes.com/v/anthropic-claude-sonnet-5-faster-cheaper) · [Supermemory · Command as hardware · 2.67s](https://shipscenes.com/v/supermemory-one-command-agent-use-supermemory-fully-ru) · [Clerk · A switch opens a door · 10.50s](https://shipscenes.com/v/clerk-open-sesame-one-toggle-let-users)
 
 <a id="integrated-branding"></a>
 
@@ -240,7 +240,7 @@ Text whose motion conveys the rhythm, hierarchy, or meaning of the message.
 
 > Set BREAK, THE and SILENCE in heavy upright type. Give each word its own beat, push the previous word out with the next and hold SILENCE long enough to read.
 
-[Notion · Waveform to wordmark · 1.83s](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision) · [Anthropic · Inline product chips · 2.17s](https://shipscenes.com/v/anthropic-claude-decks-docs-designs-in-chat) · [QuiverAI · Feature reel · 9.00s](https://shipscenes.com/v/quiverai-arrow-2-faster-more-precise-vector-graphics) · [Ideogram · Print to pixels · 1.83s](https://shipscenes.com/v/ideogram-many-users-love-ideogram-print-unique-typography) · [Soniox · Speech to transcript · 15.83s](https://shipscenes.com/v/soniox-good-ai-meeting-notes-start-getting-two) · [Invideo · Ransom-note assembly · 1.67s](https://shipscenes.com/v/invideo-ideogram-vector-1-on-invideo) · [Cursor · Folder name reel · 4.33s](https://shipscenes.com/v/cursor-agent-sdk-available)
+[Notion · Waveform to wordmark · 1.83s](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision) · [Anthropic · Inline product chips · 2.17s](https://shipscenes.com/v/anthropic-claude-decks-docs-designs-in-chat) · [QuiverAI · Feature reel · 9.00s](https://shipscenes.com/v/quiverai-arrow-2-faster-more-precise-vector-graphics) · [Ideogram · Print to pixels · 1.83s](https://shipscenes.com/v/ideogram-many-users-love-ideogram-print-unique-typography) · [Soniox · Speech to transcript · 15.83s](https://shipscenes.com/v/soniox-good-ai-meeting-notes-start-getting-two) · [Invideo · Ransom-note assembly · 1.67s](https://shipscenes.com/v/invideo-ideogram-vector-1-on-invideo) · [Cursor · Folder name reel · 4.33s](https://shipscenes.com/v/cursor-agent-sdk-available) · [Runway · One product in three languages · 46.33s](https://shipscenes.com/v/runway-everyday-agent-plan-ad)
 
 <a id="leading-lines"></a>
 
@@ -250,7 +250,7 @@ Lines in the scene steer attention toward a subject or vanishing point.
 
 > Angle the table rows toward the selected result. Move down the converging lines and stop with the target cell sharp at their meeting point.
 
-[Exa · Vanishing point transition · 5.83s](https://shipscenes.com/v/exa-websets-v2-introducing-build-massive-datasets)
+[Exa · Vanishing point transition · 5.83s](https://shipscenes.com/v/exa-websets-v2-introducing-build-massive-datasets) · [Tavus · Ride the request line · 26.83s](https://shipscenes.com/v/tavus-anyone-coding-agent-build-tavus) · [Mirage · Chase through two doorways · 4.83s](https://shipscenes.com/v/mirage-headphones-on-follow-hummingbird-eyes-closed)
 
 <a id="locked-off-shot"></a>
 
@@ -270,7 +270,7 @@ The fixed final arrangement of a brand symbol and accompanying type.
 
 > Resolve the animation to the approved icon-left lockup and hold it without further motion.
 
-[Figma · Partner lockup · 36.83s](https://shipscenes.com/v/figma-dev-mode-in-codex) · [Replit · Receipt to sign-off · 14.33s](https://shipscenes.com/v/replit-agent-buy-things-business)
+[Figma · Partner lockup · 37.33s](https://shipscenes.com/v/figma-dev-mode-in-codex) · [Replit · Receipt to sign-off · 14.33s](https://shipscenes.com/v/replit-agent-buy-things-business)
 
 <a id="logo-reveal"></a>
 
@@ -280,7 +280,7 @@ A visible sequence assembles or uncovers a logo and resolves to the final mark.
 
 > Draw the icon stroke, reveal the wordmark behind it, then hold the supplied final logo exactly.
 
-[Figma · Partner lockup · 36.83s](https://shipscenes.com/v/figma-dev-mode-in-codex) · [Lovable · Logo to launcher · 4.33s](https://shipscenes.com/v/lovable-help-grow-business) · [OpenAI · Rotating terminal glyph · 4.67s](https://shipscenes.com/v/openai-codex-cli-full-screen-terminal-refresh) · [Invideo · Ransom-note assembly · 1.67s](https://shipscenes.com/v/invideo-ideogram-vector-1-on-invideo) · [Prime Intellect · Type over a defocused terminal · 6.67s](https://shipscenes.com/v/primeintellect-glm-5-4-available-on-prime-inference)
+[Figma · Partner lockup · 37.33s](https://shipscenes.com/v/figma-dev-mode-in-codex) · [Lovable · Logo to launcher · 4.33s](https://shipscenes.com/v/lovable-help-grow-business) · [OpenAI · Rotating terminal glyph · 4.67s](https://shipscenes.com/v/openai-codex-cli-full-screen-terminal-refresh) · [Invideo · Ransom-note assembly · 1.67s](https://shipscenes.com/v/invideo-ideogram-vector-1-on-invideo) · [Prime Intellect · Type over a defocused terminal · 6.67s](https://shipscenes.com/v/primeintellect-glm-5-4-available-on-prime-inference)
 
 <a id="low-key-lighting"></a>
 
@@ -320,7 +320,7 @@ Motion during an exposure leaves a continuous streak along the direction of trav
 
 > Give the moving ball a short horizontal blur proportional to its speed. Keep the background sharp.
 
-[AWS · Feedback whip · 2.67s](https://shipscenes.com/v/aws-got-lot-easier-to-use) · [OpenArt · Carry the sample through the pan · 12.00s](https://shipscenes.com/v/openart-gemini-nano-banana-3-live-on-openart)
+[AWS · Feedback whip · 2.67s](https://shipscenes.com/v/aws-got-lot-easier-to-use) · [OpenArt · Carry the sample through the pan · 12.00s](https://shipscenes.com/v/openart-gemini-nano-banana-3-live-on-openart) · [Cohere · Whip between two wordmarks · 5.83s](https://shipscenes.com/v/cohere-excel-warriors-ones-north-plugins-available-in)
 
 <a id="motion-path"></a>
 
@@ -330,7 +330,7 @@ The visible trajectory an animated layer follows through space.
 
 > Guide the paper coupon through a shallow S-curve before it docks in the CTA area.
 
-[Krea · Collaborative lettering · 4.33s](https://shipscenes.com/v/krea-multiplayer-in-krea-nodes) · [Linear · Light path · 7.83s](https://shipscenes.com/v/linear-loops-trigger-projects-cycles) · [Creatify AI · Follow the wire · 9.50s](https://shipscenes.com/v/creatify-ai-turn-prompt-ad-ready-video-sound) · [Firecrawl · One map, three journeys · 13.50s](https://shipscenes.com/v/firecrawl-local-business-search-agents)
+[Krea · Collaborative lettering · 4.33s](https://shipscenes.com/v/krea-multiplayer-in-krea-nodes) · [Linear · Light path · 7.83s](https://shipscenes.com/v/linear-loops-trigger-projects-cycles) · [Creatify AI · Follow the wire · 9.50s](https://shipscenes.com/v/creatify-ai-turn-prompt-ad-ready-video-sound) · [Firecrawl · One map, three journeys · 13.50s](https://shipscenes.com/v/firecrawl-local-business-search-agents) · [Higgsfield · Lift a drawing into the composer · 7.33s](https://shipscenes.com/v/higgsfield-mcp-2-0-claude)
 
 <a id="motion-trail"></a>
 
@@ -360,7 +360,7 @@ An uncluttered area around the subject helps define its shape or leaves room for
 
 > Move the working interface into the right half. Leave the left half clear for a two-line claim and keep the pointer out of that space until the words disappear.
 
-[Vercel · Isolated component demo · 9.83s](https://shipscenes.com/v/vercel-ui-sdk-introducing) · [Framer · Interface in live action · 16.67s](https://shipscenes.com/v/framer-connect-favorite-ai-agent-directly-to-framer) · [Cursor · Framed sign-off · 19.33s](https://shipscenes.com/v/cursor-start-web-app-deploy-to-vercel) · [Anthropic · Thread convergence · 4.00s](https://shipscenes.com/v/anthropic-claude-code-projects-keep-running-in-parallel) · [Prime Intellect · Alternating caption bays · 7.33s](https://shipscenes.com/v/prime-intellect-model-factory)
+[Vercel · Isolated component demo · 9.83s](https://shipscenes.com/v/vercel-ui-sdk-introducing) · [Framer · Interface in live action · 16.67s](https://shipscenes.com/v/framer-connect-favorite-ai-agent-directly-to-framer) · [Cursor · Framed sign-off · 19.33s](https://shipscenes.com/v/cursor-start-web-app-deploy-to-vercel) · [Anthropic · Thread convergence · 4.00s](https://shipscenes.com/v/anthropic-claude-code-projects-keep-running-in-parallel) · [Prime Intellect · Alternating caption bays · 7.33s](https://shipscenes.com/v/prime-intellect-model-factory) · [Clerk · Stop a tool list on a single caret · 12.33s](https://shipscenes.com/v/clerk-where-going-we-dont-need-dashboards) · [fal · Clear the pixel field for the mark · 19.50s](https://shipscenes.com/v/fal-kling-4-0-generates-video-in-native)
 
 <a id="odometer"></a>
 
@@ -370,7 +370,7 @@ Numerals change in sequence toward a specific finishing value.
 
 > Keep the label and digit widths fixed. Ease through the values, snap to the exact final number and hold it for half a second.
 
-[Motion · Countdown to zero · 32.00s](https://shipscenes.com/v/motion-claude-code-video-editing) · [Firecrawl · Counting into the offer · 9.83s](https://shipscenes.com/v/firecrawl-free-search-firecrawl-local)
+[Motion · Countdown to zero · 32.00s](https://shipscenes.com/v/motion-claude-code-video-editing) · [Firecrawl · Counting into the offer · 9.83s](https://shipscenes.com/v/firecrawl-free-search-firecrawl-local) · [Together AI · One fetch lights the grid · 23.00s](https://shipscenes.com/v/together-ai-together-storage-accelerator-live-free-every)
 
 <a id="over-the-shoulder-shot"></a>
 
@@ -500,7 +500,7 @@ New elements arrive in stages until the viewer can see the whole structure.
 
 > Introduce one element at full size. Move it into position and add the remaining pieces one step at a time. Pause on the completed structure before moving on.
 
-[Motion · Animated hierarchy · 29.50s](https://shipscenes.com/v/motion-agent-permissions-ai-video-editing) · [Motion · Wireframe to final · 18.90s](https://shipscenes.com/v/motion-apple-style-launch-videos-url) · [Parallel Web Systems · Question cascade · 3.83s](https://shipscenes.com/v/parallel-web-systems-parallel-decisions-api-first-web) · [Figma · Expanding canvas · 6.83s](https://shipscenes.com/v/figma-today-config-india-we-announced-new-ways) · [Soniox · Speech to transcript · 15.83s](https://shipscenes.com/v/soniox-good-ai-meeting-notes-start-getting-two) · [Ideogram · Three commands, one subject · 11.17s](https://shipscenes.com/v/ideogram-cli-generate-images-videos-vectors-make-precise)
+[Motion · Animated hierarchy · 29.50s](https://shipscenes.com/v/motion-agent-permissions-ai-video-editing) · [Motion · Wireframe to final · 18.90s](https://shipscenes.com/v/motion-apple-style-launch-videos-url) · [Parallel Web Systems · Question cascade · 3.83s](https://shipscenes.com/v/parallel-web-systems-parallel-decisions-api-first-web) · [Figma · Expanding canvas · 6.83s](https://shipscenes.com/v/figma-today-config-india-we-announced-new-ways) · [Soniox · Speech to transcript · 15.83s](https://shipscenes.com/v/soniox-good-ai-meeting-notes-start-getting-two) · [Ideogram · Three commands, one subject · 11.17s](https://shipscenes.com/v/ideogram-cli-generate-images-videos-vectors-make-precise) · [Together AI · One fetch lights the grid · 23.00s](https://shipscenes.com/v/together-ai-together-storage-accelerator-live-free-every)
 
 <a id="progressive-funnel"></a>
 
@@ -520,7 +520,7 @@ The view widens from a detail to reveal the surrounding composition.
 
 > Fill the frame with one useful detail. Widen the view until the entire workspace is visible. Keep that first detail in the same part of the frame throughout.
 
-[Figma · Expanding canvas · 6.83s](https://shipscenes.com/v/figma-today-config-india-we-announced-new-ways) · [Rive · Reveal the editor · 2.17s](https://shipscenes.com/v/rive-gpu-canvas-3d-shaders-effects) · [Cursor · Code to execution · 6.67s](https://shipscenes.com/v/cursor-sdk-introducing-cursor-sdk) · [Runway · Pull back to the campaign · 1.50s](https://shipscenes.com/v/introducing-runway-ads-autonomous-engine-performance-marketing) · [Rork · Responsive pullback · 7.33s](https://shipscenes.com/v/rork-web-introducing-build-dashboards-client-portals) · [Creatify AI · Follow the wire · 9.50s](https://shipscenes.com/v/creatify-ai-turn-prompt-ad-ready-video-sound) · [Supermemory · Command as hardware · 2.67s](https://shipscenes.com/v/supermemory-one-command-agent-use-supermemory-fully-ru) · [Magnific · Pool to turntable · 7.83s](https://shipscenes.com/v/magnific-seed-audio-1-5-available-on-magnific)
+[Figma · Expanding canvas · 6.83s](https://shipscenes.com/v/figma-today-config-india-we-announced-new-ways) · [Rive · Reveal the editor · 2.17s](https://shipscenes.com/v/rive-gpu-canvas-3d-shaders-effects) · [Cursor · Code to execution · 6.67s](https://shipscenes.com/v/cursor-sdk-introducing-cursor-sdk) · [Runway · Pull back to the campaign · 1.50s](https://shipscenes.com/v/introducing-runway-ads-autonomous-engine-performance-marketing) · [Rork · Responsive pullback · 7.33s](https://shipscenes.com/v/rork-web-introducing-build-dashboards-client-portals) · [Creatify AI · Follow the wire · 9.50s](https://shipscenes.com/v/creatify-ai-turn-prompt-ad-ready-video-sound) · [Supermemory · Command as hardware · 2.67s](https://shipscenes.com/v/supermemory-one-command-agent-use-supermemory-fully-ru) · [Magnific · Pool to turntable · 7.83s](https://shipscenes.com/v/magnific-seed-audio-1-5-available-on-magnific) · [Anicet · One boat becomes a fleet · 53.83s](https://shipscenes.com/v/anicet-boat-ourselves-while-building-coding-agents) · [ComfyUI · Pair the motion reference with its result · 7.83s](https://shipscenes.com/v/comfyui-three-things-do-wan-3-0-in) · [Umbrel · Hide a feature reel inside a zero · 5.33s](https://shipscenes.com/v/umbrel-umbrelos-2-1) · [Invideo · Pull a portrait back onto a billboard · 25.33s](https://shipscenes.com/v/invideo-ideogram-4-6-live-on-invideo)
 
 <a id="punch-in"></a>
 
@@ -530,7 +530,7 @@ A quick editorial move to a tighter crop for a detail or reaction.
 
 > Cut directly from the full interface to a 150% crop centered on the newly populated total, then hold this crop for 12 frames.
 
-[Stripe · Decision close-up · 23.00s](https://shipscenes.com/v/stripe-move-money-agents-using-stripe-treasury) · [Manus · Suspense intertitle · 11.17s](https://shipscenes.com/v/manus-put-repetitive-work-on-autopilot-manus) · [Figma · Zoom to the thumb zone · 4.33s](https://shipscenes.com/v/figma-smoother-navigation-collaboration-on-mobile) · [Pika · Push in before the title · 8.17s](https://shipscenes.com/v/pika-not-even-christmas-seed-audio-1-5)
+[Stripe · Decision close-up · 23.00s](https://shipscenes.com/v/stripe-move-money-agents-using-stripe-treasury) · [Manus · Suspense intertitle · 11.17s](https://shipscenes.com/v/manus-put-repetitive-work-on-autopilot-manus) · [Figma · Zoom to the thumb zone · 4.33s](https://shipscenes.com/v/figma-smoother-navigation-collaboration-on-mobile) · [Pika · Push in before the title · 8.17s](https://shipscenes.com/v/pika-not-even-christmas-seed-audio-1-5) · [Tavus · Ride the request line · 26.83s](https://shipscenes.com/v/tavus-anyone-coding-agent-build-tavus)
 
 <a id="push-transition"></a>
 
@@ -590,7 +590,7 @@ An element grows relative to surrounding elements to direct the eye.
 
 > Start with equal-sized cards. Enlarge only the active one by a third. Shrink it to its original size as the next one reaches the center.
 
-[Krea · Center-weighted carousel · 13.17s](https://shipscenes.com/v/krea-all-new-krea-video) · [Lovable · Lift from the directory · 3.50s](https://shipscenes.com/v/lovable-connectors-introducing-build-more-powerful-apps) · [Supermemory · Calendar track · 7.50s](https://shipscenes.com/v/supermemory-changelog-update-api-every-plugin-works)
+[Krea · Center-weighted carousel · 13.17s](https://shipscenes.com/v/krea-all-new-krea-video) · [Lovable · Lift from the directory · 3.50s](https://shipscenes.com/v/lovable-connectors-introducing-build-more-powerful-apps) · [Supermemory · Calendar track · 7.50s](https://shipscenes.com/v/supermemory-changelog-update-api-every-plugin-works) · [Fish · From storyboard to vertical cut · 19.83s](https://shipscenes.com/v/fish-creative-agent-in-fish-creative-fishcreativehq)
 
 <a id="scale-transition"></a>
 
@@ -600,7 +600,7 @@ A view grows or shrinks during a state change, sometimes combined with a fade.
 
 > Scale the confirmation panel from 96% to its final size while the background stays fixed.
 
-[Perplexity · Push through the title · 3.00s](https://shipscenes.com/v/perplexity-teammates-introducing-work-they-take-jobs) · [Stripe · Deliverable reveal · 19.50s](https://shipscenes.com/v/stripe-analyze-stripe-data-agent) · [Cursor · Make room for proof · 9.17s](https://shipscenes.com/v/cursor-control-computer-agents-drive-desktop-apps) · [Slack · Branded interview inset · 3.50s](https://shipscenes.com/v/slack-when-we-launched-slack-code-partners-customers) · [Inspo · Contact sheet shortlist · 4.33s](https://shipscenes.com/v/inspo-design-inspiration-mcp-coding-agents) · [ElevenLabs · Logo as aperture · 1.33s](https://shipscenes.com/v/elevenlabs-instant-soundtracks-let-elevate-any-video-music) · [Manus · Preview breakout · 7.33s](https://shipscenes.com/v/manus-export-manus-studio-projects-to-premiere-pro) · [Ideogram · Print to pixels · 1.83s](https://shipscenes.com/v/ideogram-many-users-love-ideogram-print-unique-typography) · [Cognition · Shrink the backlog to one question · 4.50s](https://shipscenes.com/v/cognition-security-teams-drowning-in-open-findings)
+[Perplexity · Push through the title · 3.24s](https://shipscenes.com/v/perplexity-teammates-introducing-work-they-take-jobs) · [Stripe · Deliverable reveal · 19.50s](https://shipscenes.com/v/stripe-analyze-stripe-data-agent) · [Cursor · Make room for proof · 9.17s](https://shipscenes.com/v/cursor-control-computer-agents-drive-desktop-apps) · [Slack · Branded interview inset · 3.50s](https://shipscenes.com/v/slack-when-we-launched-slack-code-partners-customers) · [Inspo · Contact sheet shortlist · 4.33s](https://shipscenes.com/v/inspo-design-inspiration-mcp-coding-agents) · [ElevenLabs · Logo as aperture · 1.33s](https://shipscenes.com/v/elevenlabs-instant-soundtracks-let-elevate-any-video-music) · [Manus · Preview breakout · 7.33s](https://shipscenes.com/v/manus-export-manus-studio-projects-to-premiere-pro) · [Ideogram · Print to pixels · 1.83s](https://shipscenes.com/v/ideogram-many-users-love-ideogram-print-unique-typography) · [Cognition · Shrink the backlog to one question · 4.50s](https://shipscenes.com/v/cognition-security-teams-drowning-in-open-findings) · [Fish · From storyboard to vertical cut · 19.83s](https://shipscenes.com/v/fish-creative-agent-in-fish-creative-fishcreativehq) · [Firecrawl · Open a pixel ring around the title · 1.50s](https://shipscenes.com/v/firecrawl-recruiting-tools-chatgpt-claude) · [Soniox · Expand the version badge into a workspace · 7.50s](https://shipscenes.com/v/soniox-stt-v6-transcribes-medical-dictation-doctor-patient) · [Netlify · Open the next screen from the card · 5.17s](https://shipscenes.com/v/netlify-story-behind-new-netlify-experience-who-we)
 
 <a id="screen-recording-proof"></a>
 
@@ -620,7 +620,7 @@ A recognizable object persists visually while its surrounding screen changes.
 
 > Carry the same profile photo from the list row to the detail header while the surrounding UI transitions.
 
-[Granola · Keycap typography · 3.33s](https://shipscenes.com/v/granola-does-voice-typing) · [Anthropic · Notification to conversation · 3.50s](https://shipscenes.com/v/anthropic-opening-research-preview-claude-duet-new-app) · [Rive · Reveal the editor · 2.17s](https://shipscenes.com/v/rive-gpu-canvas-3d-shaders-effects) · [Lovable · Logo to launcher · 4.33s](https://shipscenes.com/v/lovable-help-grow-business) · [Cursor · Parallel reveal · 7.83s](https://shipscenes.com/v/cursor-cloud-agents-build-interactive-canvases) · [Cursor · Selection handoff · 7.50s](https://shipscenes.com/v/cursor-side-chats) · [Manus · Preview breakout · 7.33s](https://shipscenes.com/v/manus-export-manus-studio-projects-to-premiere-pro) · [MiniMax · Motif relay · 3.50s](https://shipscenes.com/v/minimax-official-meet-minimax-h3-image) · [OpenArt · Carry the sample through the pan · 12.00s](https://shipscenes.com/v/openart-gemini-nano-banana-3-live-on-openart)
+[Granola · Keycap typography · 3.33s](https://shipscenes.com/v/granola-does-voice-typing) · [Anthropic · Notification to conversation · 3.50s](https://shipscenes.com/v/anthropic-opening-research-preview-claude-duet-new-app) · [Rive · Reveal the editor · 2.17s](https://shipscenes.com/v/rive-gpu-canvas-3d-shaders-effects) · [Lovable · Logo to launcher · 4.33s](https://shipscenes.com/v/lovable-help-grow-business) · [Cursor · Parallel reveal · 7.83s](https://shipscenes.com/v/cursor-cloud-agents-build-interactive-canvases) · [Cursor · Selection handoff · 7.50s](https://shipscenes.com/v/cursor-side-chats) · [Manus · Preview breakout · 7.33s](https://shipscenes.com/v/manus-export-manus-studio-projects-to-premiere-pro) · [MiniMax · Motif relay · 3.50s](https://shipscenes.com/v/minimax-official-meet-minimax-h3-image) · [OpenArt · Carry the sample through the pan · 12.00s](https://shipscenes.com/v/openart-gemini-nano-banana-3-live-on-openart) · [Higgsfield · Lift a drawing into the composer · 7.33s](https://shipscenes.com/v/higgsfield-mcp-2-0-claude) · [Invideo · Pull a portrait back onto a billboard · 25.33s](https://shipscenes.com/v/invideo-ideogram-4-6-live-on-invideo) · [Netlify · Open the next screen from the card · 5.17s](https://shipscenes.com/v/netlify-story-behind-new-netlify-experience-who-we) · [Self · Keep the request beside the phone · 42.50s](https://shipscenes.com/v/self-agent-vault-supports-x402-on-celo-favorite)
 
 <a id="split-screen-proof"></a>
 
@@ -630,7 +630,7 @@ Concurrent views that make an aligned comparison or demonstration easier to veri
 
 > Place the input and output side by side. Trigger the action once, keep the original request visible and let the result build in the other half.
 
-[Figma · Parallel phrasing · 2.83s](https://shipscenes.com/v/figma-code-layers-available-everyone-to-try) · [Cursor · Parallel reveal · 7.83s](https://shipscenes.com/v/cursor-cloud-agents-build-interactive-canvases) · [Cursor · Make room for proof · 9.17s](https://shipscenes.com/v/cursor-control-computer-agents-drive-desktop-apps) · [Cursor · Code to execution · 6.67s](https://shipscenes.com/v/cursor-sdk-introducing-cursor-sdk) · [QuiverAI · Fixed reference split · 2.00s](https://shipscenes.com/v/quiverai-explore-logo-concepts-editable-svgs-first-step) · [Cognition · Presenter displacement · 3.17s](https://shipscenes.com/v/cognition-introducing-devin-apps) · [Magnific · Synchronized restyle · 9.50s](https://shipscenes.com/v/magnific-chatgpt-magnific-mcp-restyle-only-main-character) · [OpenRouter · Receipt trace · 6.00s](https://shipscenes.com/v/openrouter-extractions-api-live-in-alpha-on-openrouter) · [Framer · Live article swap · 4.33s](https://shipscenes.com/v/framer-write-in-notion-publish-framer-let-ai) · [Ideogram · Three commands, one subject · 11.17s](https://shipscenes.com/v/ideogram-cli-generate-images-videos-vectors-make-precise) · [Recraft · Numbered setup sprint · 9.67s](https://shipscenes.com/v/recraft-turn-ai-chat-design-studio)
+[Figma · Parallel phrasing · 2.83s](https://shipscenes.com/v/figma-code-layers-available-everyone-to-try) · [Cursor · Parallel reveal · 7.83s](https://shipscenes.com/v/cursor-cloud-agents-build-interactive-canvases) · [Cursor · Make room for proof · 9.17s](https://shipscenes.com/v/cursor-control-computer-agents-drive-desktop-apps) · [Cursor · Code to execution · 6.67s](https://shipscenes.com/v/cursor-sdk-introducing-cursor-sdk) · [QuiverAI · Fixed reference split · 2.00s](https://shipscenes.com/v/quiverai-explore-logo-concepts-editable-svgs-first-step) · [Cognition · Presenter displacement · 3.17s](https://shipscenes.com/v/cognition-introducing-devin-apps) · [Magnific · Synchronized restyle · 9.50s](https://shipscenes.com/v/magnific-chatgpt-magnific-mcp-restyle-only-main-character) · [OpenRouter · Receipt trace · 6.00s](https://shipscenes.com/v/openrouter-extractions-api-live-in-alpha-on-openrouter) · [Framer · Live article swap · 4.33s](https://shipscenes.com/v/framer-write-in-notion-publish-framer-let-ai) · [Ideogram · Three commands, one subject · 11.17s](https://shipscenes.com/v/ideogram-cli-generate-images-videos-vectors-make-precise) · [Recraft · Numbered setup sprint · 9.67s](https://shipscenes.com/v/recraft-turn-ai-chat-design-studio) · [Firecrawl · Trade places with the proof · 8.50s](https://shipscenes.com/v/firecrawl-live-flight-tracking-agents) · [Runway · One product in three languages · 46.33s](https://shipscenes.com/v/runway-everyday-agent-plan-ad) · [OJO · Scroll both storefronts together · 33.17s](https://shipscenes.com/v/ojo-plugin-codex-claude-code-all-coding-agents) · [ComfyUI · Pair the motion reference with its result · 7.83s](https://shipscenes.com/v/comfyui-three-things-do-wan-3-0-in) · [Runway · Let the comparison take over · 17.17s](https://shipscenes.com/v/runway-ideogram-4-6-live-on-runway) · [Self · Keep the request beside the phone · 42.50s](https://shipscenes.com/v/self-agent-vault-supports-x402-on-celo-favorite)
 
 <a id="stagger"></a>
 
@@ -660,7 +660,7 @@ An opening beat built around an unexpected image, action, or result.
 
 > Start on the strangest finished output of the tool. Cut to a close reaction and then widen to show the person and the unexpected result together. Reveal the product name only after the audience has seen the effect.
 
-[Runway · Reverse angle surprise · 5.50s](https://shipscenes.com/v/runway-web-design-introducing-connect-replit-generate)
+[Runway · Reverse angle surprise · 5.50s](https://shipscenes.com/v/runway-web-design-introducing-connect-replit-generate) · [OpenArt · Push the walls apart · 2.50s](https://shipscenes.com/v/openart-resize-video-on-openart) · [Shipper · From snail to speedboat · 3.67s](https://shipscenes.com/v/shipper-breaking-today-introducing-claude-business)
 
 <a id="symbol-assembly"></a>
 
@@ -670,7 +670,7 @@ Separate graphic pieces move into the final approved brand symbol.
 
 > Slide the three supplied icon parts together over twelve frames and hold the exact assembled symbol on the final beat.
 
-[Figma · Partner lockup · 36.83s](https://shipscenes.com/v/figma-dev-mode-in-codex)
+[Figma · Partner lockup · 37.33s](https://shipscenes.com/v/figma-dev-mode-in-codex)
 
 <a id="talking-head-demo"></a>
 
@@ -700,7 +700,7 @@ Copy composited over footage to add information or steer attention.
 
 > Place “Fits a 15-inch laptop” beside the bag as the laptop slides inside.
 
-[Figma · Parallel phrasing · 2.83s](https://shipscenes.com/v/figma-code-layers-available-everyone-to-try) · [Spline · Tilted feature wall · 2.67s](https://shipscenes.com/v/spline-new-in-hana-over-100-new-tiny) · [Pika · Outline backdrop · 3.33s](https://shipscenes.com/v/pika-seedance-2-5-available-in-native-4k) · [Agnost AI · Headline behind the speaker · 1.50s](https://shipscenes.com/v/shubham-self-maintaining-evals) · [Pika · Push in before the title · 8.17s](https://shipscenes.com/v/pika-not-even-christmas-seed-audio-1-5)
+[Figma · Parallel phrasing · 2.83s](https://shipscenes.com/v/figma-code-layers-available-everyone-to-try) · [Spline · Tilted feature wall · 2.67s](https://shipscenes.com/v/spline-new-in-hana-over-100-new-tiny) · [Pika · Outline backdrop · 3.33s](https://shipscenes.com/v/pika-seedance-2-5-available-in-native-4k) · [Agnost AI · Headline behind the speaker · 1.50s](https://shipscenes.com/v/shubham-self-maintaining-evals) · [Pika · Push in before the title · 8.17s](https://shipscenes.com/v/pika-not-even-christmas-seed-audio-1-5) · [OpenArt · Push the walls apart · 2.50s](https://shipscenes.com/v/openart-resize-video-on-openart) · [Anicet · One boat becomes a fleet · 53.83s](https://shipscenes.com/v/anicet-boat-ourselves-while-building-coding-agents) · [Runway · Enter the title upside down · 8.00s](https://shipscenes.com/v/runway-seed-audio-1-5-live-on-runway) · [Higgsfield · Build a city in flight · 26.73s](https://shipscenes.com/v/higgsfield-gpu-harness-introducing-rent-demand-gpus)
 
 <a id="type-hierarchy"></a>
 
@@ -710,7 +710,7 @@ Differences in size, weight, position, or timing establish reading order.
 
 > Hold the benefit at the largest size and bring in the smaller product name after the viewer can read it.
 
-[Motion · Delayed headline payoff · 1.83s](https://shipscenes.com/v/motion-mcp-codex-make-launch-videos) · [Pika · Outline backdrop · 3.33s](https://shipscenes.com/v/pika-seedance-2-5-available-in-native-4k) · [Cursor · Folder name reel · 4.33s](https://shipscenes.com/v/cursor-agent-sdk-available) · [Firecrawl · Counting into the offer · 9.83s](https://shipscenes.com/v/firecrawl-free-search-firecrawl-local)
+[Motion · Delayed headline payoff · 1.83s](https://shipscenes.com/v/motion-mcp-codex-make-launch-videos) · [Pika · Outline backdrop · 3.33s](https://shipscenes.com/v/pika-seedance-2-5-available-in-native-4k) · [Cursor · Folder name reel · 4.33s](https://shipscenes.com/v/cursor-agent-sdk-available) · [Firecrawl · Counting into the offer · 9.83s](https://shipscenes.com/v/firecrawl-free-search-firecrawl-local) · [Firecrawl · Trade places with the proof · 8.50s](https://shipscenes.com/v/firecrawl-live-flight-tracking-agents) · [Runway · One product in three languages · 46.33s](https://shipscenes.com/v/runway-everyday-agent-plan-ad)
 
 <a id="typewriter-reveal"></a>
 
@@ -720,7 +720,7 @@ Letter by letter
 
 > Reveal “Take it slow” one character at a time across 1.2 s. Anchor the full text block so the letters stay in place.
 
-[Notion · Waveform to wordmark · 1.83s](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision)
+[Notion · Waveform to wordmark · 1.83s](https://shipscenes.com/v/notion-notetaker-introducing-capture-every-idea-decision) · [Clerk · Stop a tool list on a single caret · 12.33s](https://shipscenes.com/v/clerk-where-going-we-dont-need-dashboards)
 
 <a id="ui-state-change"></a>
 
@@ -730,7 +730,7 @@ Visible before-and-after states demonstrate the result of an interface action.
 
 > Hold on “Queued,” click once, and keep “Sent” visible long enough to read.
 
-[Figma · Selection to comment · 13.17s](https://shipscenes.com/v/figma-specs-markdown-on-canvas) · [Cursor · Persistent annotation pins · 13.33s](https://shipscenes.com/v/cursor-new-in-cursor-design-mode-annotate) · [Linear · Match on send · 8.83s](https://shipscenes.com/v/linear-new-trigger-loops-slack-github-share-them) · [Stripe · Decision close-up · 23.00s](https://shipscenes.com/v/stripe-move-money-agents-using-stripe-treasury) · [Perplexity · Hero toggle · 3.50s](https://shipscenes.com/v/perplexity-computer-one-agent-end-to-end-projects) · [Lovable · Lift from the directory · 3.50s](https://shipscenes.com/v/lovable-connectors-introducing-build-more-powerful-apps) · [Krea · Checklist montage · 6.67s](https://shipscenes.com/v/krea-agents-creative-work-in-beta) · [Anthropic · Split the switch · 8.00s](https://shipscenes.com/v/anthropic-claude-cowork-chat-merge-one-claude) · [Firecrawl · One map, three journeys · 13.50s](https://shipscenes.com/v/firecrawl-local-business-search-agents) · [Mirelo · Radial color wipe · 12.17s](https://shipscenes.com/v/mirelo-today-we-launching-mirelo-roblox-plugin)
+[Figma · Selection to comment · 13.17s](https://shipscenes.com/v/figma-specs-markdown-on-canvas) · [Cursor · Persistent annotation pins · 13.33s](https://shipscenes.com/v/cursor-new-in-cursor-design-mode-annotate) · [Linear · Match on send · 8.83s](https://shipscenes.com/v/linear-new-trigger-loops-slack-github-share-them) · [Stripe · Decision close-up · 23.00s](https://shipscenes.com/v/stripe-move-money-agents-using-stripe-treasury) · [Perplexity · Hero toggle · 3.50s](https://shipscenes.com/v/perplexity-computer-one-agent-end-to-end-projects) · [Lovable · Lift from the directory · 3.50s](https://shipscenes.com/v/lovable-connectors-introducing-build-more-powerful-apps) · [Krea · Checklist montage · 6.67s](https://shipscenes.com/v/krea-agents-creative-work-in-beta) · [Anthropic · Split the switch · 8.00s](https://shipscenes.com/v/anthropic-claude-cowork-chat-merge-one-claude) · [Firecrawl · One map, three journeys · 13.50s](https://shipscenes.com/v/firecrawl-local-business-search-agents) · [Mirelo · Radial color wipe · 12.17s](https://shipscenes.com/v/mirelo-today-we-launching-mirelo-roblox-plugin) · [Base44 · Let the button report the fix · 8.13s](https://shipscenes.com/v/base44-app-finds-whats-broken-before-users-do) · [Netlify · Open the next screen from the card · 5.17s](https://shipscenes.com/v/netlify-story-behind-new-netlify-experience-who-we)
 
 <a id="vertical-track"></a>
 
@@ -750,7 +750,7 @@ An opening action or image that communicates why to keep watching at a glance.
 
 > Open on one oversized number that captures the product benefit. Repeat the number in three different textures at the same position in quick succession. Reveal what the number measures on the first product screen.
 
-[HeyGen · One number through every cut · 5.50s](https://shipscenes.com/v/developers-heygen-video-1-generates-up-to-30)
+[HeyGen · One number through every cut · 5.50s](https://shipscenes.com/v/developers-heygen-video-1-generates-up-to-30) · [OpenArt · Push the walls apart · 2.50s](https://shipscenes.com/v/openart-resize-video-on-openart) · [Shipper · From snail to speedboat · 3.67s](https://shipscenes.com/v/shipper-breaking-today-introducing-claude-business)
 
 <a id="whip-pan-transition"></a>
 
@@ -774,7 +774,7 @@ A moving boundary replaces one shot with another while the views can stay still.
 
 > Reveal the cool setup with a straight edge traveling left to right. Keep both product shots stationary.
 
-[Runway · Practical wipe · 1.67s](https://shipscenes.com/v/if-have-notes-runway-agent-has-it-handled)
+[Runway · Practical wipe · 1.67s](https://shipscenes.com/v/if-have-notes-runway-agent-has-it-handled) · [Runway · Let the comparison take over · 17.17s](https://shipscenes.com/v/runway-ideogram-4-6-live-on-runway)
 
 <a id="word-by-word-reveal"></a>
 

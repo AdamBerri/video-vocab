@@ -1,6 +1,6 @@
 # The motion catalog
 
-Open a study to see its loop, pause points, editing prompt and source code. The numbers follow the order in the player. The pictures here are still frames.
+Open a study to see its loop, pause points, editing prompt and source code. The numbers follow the order in the player. [See the animated galleries](../examples/README.md).
 
 [Browse by goal](paths.md) · [Download the player](https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html) · [Use the agent skill](agents.md) · [Back to Frame Tricks](../README.md)
 
@@ -10,6 +10,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Space](#space)  ·  [Timing](#timing)  ·  [Transitions](#transitions)  ·  [Type](#type)  ·  [Workflows](#workflows)
 
 ## Camera
+
+[See these ten loops in motion](../examples/gallery/camera.md)
 
 ![Ten camera motion studies](art/sheets/camera.webp)
 
@@ -30,6 +32,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Cuts
 
+[See these ten loops in motion](../examples/gallery/cuts.md)
+
 ![Ten cuts motion studies](art/sheets/cuts.webp)
 
 | No. | Study | Look for |
@@ -48,6 +52,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Data
+
+[See these ten loops in motion](../examples/gallery/data.md)
 
 ![Ten data motion studies](art/sheets/data.webp)
 
@@ -68,6 +74,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Effects
 
+[See these ten loops in motion](../examples/gallery/effects.md)
+
 ![Ten effects motion studies](art/sheets/effects.webp)
 
 | No. | Study | Look for |
@@ -86,6 +94,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Forms
+
+[See these ten loops in motion](../examples/gallery/forms.md)
 
 ![Ten forms motion studies](art/sheets/forms.webp)
 
@@ -106,6 +116,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Generative
 
+[See these ten loops in motion](../examples/gallery/generative.md)
+
 ![Ten generative motion studies](art/sheets/generative.webp)
 
 | No. | Study | Look for |
@@ -124,6 +136,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Interface
+
+[See these ten loops in motion](../examples/gallery/interface.md)
 
 ![Ten interface motion studies](art/sheets/interface.webp)
 
@@ -144,6 +158,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Light
 
+[See these ten loops in motion](../examples/gallery/light.md)
+
 ![Ten light motion studies](art/sheets/light.webp)
 
 | No. | Study | Look for |
@@ -162,6 +178,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Logos
+
+[See these ten loops in motion](../examples/gallery/logos.md)
 
 ![Ten logos motion studies](art/sheets/logos.webp)
 
@@ -182,6 +200,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Materials
 
+[See these ten loops in motion](../examples/gallery/materials.md)
+
 ![Ten materials motion studies](art/sheets/materials.webp)
 
 | No. | Study | Look for |
@@ -200,6 +220,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Mechanics
+
+[See these ten loops in motion](../examples/gallery/mechanics.md)
 
 ![Ten mechanics motion studies](art/sheets/mechanics.webp)
 
@@ -220,6 +242,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Optics
 
+[See these ten loops in motion](../examples/gallery/optics.md)
+
 ![Ten optics motion studies](art/sheets/optics.webp)
 
 | No. | Study | Look for |
@@ -238,6 +262,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Particles
+
+[See these ten loops in motion](../examples/gallery/particles.md)
 
 ![Ten particles motion studies](art/sheets/particles.webp)
 
@@ -258,6 +284,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Physics
 
+[See these ten loops in motion](../examples/gallery/physics.md)
+
 ![Ten physics motion studies](art/sheets/physics.webp)
 
 | No. | Study | Look for |
@@ -276,6 +304,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Product
+
+[See these ten loops in motion](../examples/gallery/product.md)
 
 ![Ten product motion studies](art/sheets/product.webp)
 
@@ -296,6 +326,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Space
 
+[See these ten loops in motion](../examples/gallery/space.md)
+
 ![Ten space motion studies](art/sheets/space.webp)
 
 | No. | Study | Look for |
@@ -314,6 +346,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Timing
+
+[See these ten loops in motion](../examples/gallery/timing.md)
 
 ![Ten timing motion studies](art/sheets/timing.webp)
 
@@ -334,6 +368,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Transitions
 
+[See these ten loops in motion](../examples/gallery/transitions.md)
+
 ![Ten transitions motion studies](art/sheets/transitions.webp)
 
 | No. | Study | Look for |
@@ -353,6 +389,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 
 ## Type
 
+[See these ten loops in motion](../examples/gallery/type.md)
+
 ![Ten type motion studies](art/sheets/type.webp)
 
 | No. | Study | Look for |
@@ -371,6 +409,8 @@ Open a study to see its loop, pause points, editing prompt and source code. The 
 [Back to categories ↑](#the-motion-catalog)
 
 ## Workflows
+
+[See these ten loops in motion](../examples/gallery/workflows.md)
 
 ![Ten workflows motion studies](art/sheets/workflows.webp)
 

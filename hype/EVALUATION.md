@@ -16,9 +16,24 @@ The [regression file](search-cases.json) defines acceptable shot IDs or techniqu
 
 The broader comparison questions test whether a launch shares an old teaching technique, even if the original example concerns a physical product. They remain exploratory. For example, a request to light a bottle two ways has no direct launch reference. Returning nothing is safer than implying the film shows a bottle.
 
-## December 12 follow-up
+## Results for 137 launches
 
-The current checks include eight more editing requests. Five missed the original top three. All eight now return an accepted example first, bringing the regression set to 93 cases including six empty-result controls. Jev found at least one qualifying text match in the first three for 70 of 87 positive requests. These are different measures. Seventeen positive requests still need judgment when picking a reference.
+The current regression set contains 111 positive requests and six unrelated controls. All 111 retrieved an accepted shot or tag in the first three. The accepted result ranked first for 106. All six controls returned nothing.
+
+Jev 1.14.0 gave an accepted result at least 0.75 on text relevance for 107 of the 111 positive requests. The remaining four need an editorial decision.
+
+| Request | What the closest result actually shows |
+| --- | --- |
+| Time saved | Manual keyframe drags fall to zero. There is no elapsed-time comparison. |
+| Stop scrolling | Several openers interrupt the visual pattern. The examples do not establish audience behavior. |
+| Preserve a chat bubble through Send | The same wording carries through a layout change. The original speech bubble does not persist. |
+| Music swelling across a cut | The Studio sound effect dips before the title appears. |
+
+All 137 shot prompts and 79 technique prompts passed both text checks at 0.75. These scores assess the wording. The visual selections and viewing notes come from editorial inspection. The Studio timing examples use percussive effects. A score for a music-related search does not establish a soundtrack match.
+
+## Earlier checks on 110 launches
+
+This earlier round included eight more editing requests. Five missed the original top three. All eight now return an accepted example first, bringing the regression set to 93 cases including six empty-result controls. Jev found at least one qualifying text match in the first three for 70 of 87 positive requests. These are different measures. Seventeen positive requests still need judgment when picking a reference.
 
 Jev also reviewed the revised 110 shot prompts and 79 technique prompts. All 189 cleared 0.75. The separate [research review](research-review.json) checks the support for each published finding and the specificity of its editing prompt. The [research index](RESEARCH.md) explains the limits of these checks.
 

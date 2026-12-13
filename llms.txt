@@ -18,6 +18,12 @@
 - [Study schema](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/docs/studies.schema.json)
 - [Guided sets](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/skills/motion-studies/paths.json)
 
+## Demo examples
+
+- [Launch animations and gallery](https://github.com/AdamBerri/video-vocab/tree/main/examples)
+- [Timed launch references](https://github.com/AdamBerri/video-vocab/blob/main/hype/SHOT-PROMPTS.md)
+- [Launch data](https://raw.githubusercontent.com/AdamBerri/video-vocab/main/skills/hype-cuts/launches.json)
+
 ## Downloads
 
 - [Offline player](https://github.com/AdamBerri/video-vocab/releases/latest/download/Motion-Explorer.html)

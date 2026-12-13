@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131216">
+  <title>Launch film studies · Frame Tricks</title>
+  <link rel="icon" href="../../hype/icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="scenes.js"></script>
+  <script defer src="../../hype/motion/draw.js"></script>
+  <script defer src="../../hype/motion/more.js"></script>
+  <script defer src="../../hype/motion/primitives.js"></script>
+  <script defer src="../../hype/motion/scenes/cuts.js"></script>
+  <script defer src="../../hype/motion/scenes/generative.js"></script>
+  <script defer src="../../hype/motion/scenes/materials.js"></script>
+  <script defer src="../../hype/motion/scenes/optics.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body>
+  <header>
+    <a href="https://frametricks.com/" class="brand"><img src="../../hype/icon.svg" width="29" height="25" alt="">Frame Tricks</a>
+    <span class="edition">Launch film</span>
+    <a class="library" href="https://github.com/AdamBerri/video-vocab/blob/main/docs/catalog.md">All 200 studies ↗</a>
+  </header>
+  <main>
+    <section aria-label="Scene preview">
+      <div class="screen">
+        <canvas width="1920" height="1080" id="art" aria-label="Animation preview"></canvas>
+        <button type="button" id="surface" aria-label="Pause animation"></button>
+      </div>
+      <div class="controls">
+        <button id="toggle" type="button" aria-label="Pause animation">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg>
+        </button>
+        <input type="range" id="seek" min="0" max="103" step="1" value="0" aria-label="Scene frame">
+        <output id="clock" for="seek" aria-live="off"></output>
+        <select id="speed" aria-label="Playback speed">
+          <option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option>
+        </select>
+      </div>
+      <div class="about" aria-live="polite">
+        <span id="number"></span>
+        <h1 id="title">Launch film studies</h1>
+        <p id="note"></p>
+        <div class="links">
+          <a id="study" href="https://frametricks.com/">Open study ↗</a>
+          <a href="https://github.com/AdamBerri/video-vocab/blob/main/examples/launch/art.js">Drawing code ↗</a>
+        </div>
+      </div>
+    </section>
+    <nav aria-label="Launch film chapters">
+      <h2>Scenes <span>08</span></h2>
+      <div id="chapters"></div>
+    </nav>
+  </main>
+  <footer>Space to play or pause · ← → step one frame · [ ] change scenes</footer>
+  <noscript>Enable JavaScript to play the Canvas examples, or open the animated previews in the README.</noscript>
+</body>
+</html>
