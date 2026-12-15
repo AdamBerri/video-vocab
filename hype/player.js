@@ -892,3 +892,130 @@ function start() {
   document.fonts.ready.then(resize);
 }
 start();
+
+
+/* Launch Storyboard Builder (4-6 shots, shareable ?list= URL, Remotion/Premiere/AE export) */
+(function initStoryboardBuilder() {
+  const dlg = document.getElementById('storyboard');
+  const openBtn = document.getElementById('open-storyboard');
+  const addBtn = document.getElementById('add-storyboard');
+  const countEl = document.getElementById('sb-count');
+  const listEl = document.getElementById('sb-list');
+  const emptyEl = document.getElementById('sb-empty');
+  if (!dlg || !openBtn || !addBtn || !listEl) return;
+
+  const cutMap = new Map(cuts.map((c) => [c.id, c]));
+  const storageKey = 'video-vocab/storyboard/v1';
+  let sbIds = [];
+
+  const fromUrl = parseStoryboardParam(location.search, cutMap, 6);
+  if (fromUrl.length) {
+    sbIds = fromUrl;
+  } else {
+    try {
+      const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
+      if (Array.isArray(saved)) sbIds = saved.filter((id) => cutMap.has(id)).slice(0, 6);
+    } catch {}
+  }
+
+  function persist() {
+    try { localStorage.setItem(storageKey, JSON.stringify(sbIds)); } catch {}
+    if (countEl) countEl.textContent = sbIds.length + '/6';
+    syncAddButton();
+  }
+
+  function currentCut() {
+    try { return row(); } catch { return cuts[0]; }
+  }
+
+  function syncAddButton() {
+    const cur = currentCut();
+    if (!cur) return;
+    const inList = sbIds.includes(cur.id);
+    addBtn.textContent = inList ? 'In storyboard ✓' : '+ Storyboard';
+  }
+
+  function selectedShots() {
+    return sbIds.map((id) => cutMap.get(id)).filter(Boolean);
+  }
+
+  function renderDialog() {
+    const shots = selectedShots();
+    const timeline = computeShotTimeline(shots);
+    emptyEl.hidden = shots.length > 0;
+    listEl.innerHTML = '';
+    timeline.forEach((item, idx) => {
+      const li = document.createElement('li');
+      li.className = 'sb-item';
+      li.innerHTML =
+        '<div class="sb-meta"><span class="sb-beat">' + item.beat + ' · ' + item.durationSec + 's</span>' +
+        '<span class="sb-title">' + item.title + ' (' + item.company + ')</span></div>' +
+        '<div class="sb-controls">' +
+        '<button type="button" class="smallbtn" data-act="up" aria-label="Move up">↑</button>' +
+        '<button type="button" class="smallbtn" data-act="down" aria-label="Move down">↓</button>' +
+        '<button type="button" class="smallbtn" data-act="rm" aria-label="Remove">×</button></div>';
+      li.querySelector('[data-act="up"]').onclick = () => {
+        if (idx === 0) return;
+        [sbIds[idx - 1], sbIds[idx]] = [sbIds[idx], sbIds[idx - 1]];
+        persist(); renderDialog();
+      };
+      li.querySelector('[data-act="down"]').onclick = () => {
+        if (idx >= sbIds.length - 1) return;
+        [sbIds[idx + 1], sbIds[idx]] = [sbIds[idx], sbIds[idx + 1]];
+        persist(); renderDialog();
+      };
+      li.querySelector('[data-act="rm"]').onclick = () => {
+        sbIds.splice(idx, 1);
+        persist(); renderDialog();
+      };
+      listEl.append(li);
+    });
+  }
+
+  addBtn.onclick = () => {
+    const cur = currentCut();
+    if (!cur) return;
+    const idx = sbIds.indexOf(cur.id);
+    if (idx >= 0) {
+      sbIds.splice(idx, 1);
+      notify('Removed from storyboard');
+    } else {
+      if (sbIds.length >= 6) { notify('Storyboard is full (6 shots max)'); return; }
+      sbIds.push(cur.id);
+      notify('Added to storyboard (' + sbIds.length + '/6)');
+    }
+    persist();
+  };
+
+  openBtn.onclick = () => { renderDialog(); dlg.showModal(); };
+  dlg.querySelector('.close').onclick = () => dlg.close();
+  document.getElementById('sb-copy-link').onclick = () => {
+    if (!sbIds.length) return notify('Add at least 1 shot first');
+    copy(buildStoryboardUrl(location.origin, '/', sbIds), 'Storyboard link copied');
+  };
+  document.getElementById('sb-copy-remotion').onclick = () => {
+    if (!sbIds.length) return notify('Add at least 1 shot first');
+    copy(exportRemotionSpec(selectedShots()), 'Remotion JSON copied');
+  };
+  document.getElementById('sb-copy-premiere').onclick = () => {
+    if (!sbIds.length) return notify('Add at least 1 shot first');
+    copy(exportPremiereMarkersCsv(selectedShots()), 'Premiere CSV copied');
+  };
+  document.getElementById('sb-copy-ae').onclick = () => {
+    if (!sbIds.length) return notify('Add at least 1 shot first');
+    copy(exportAfterEffectsScript(selectedShots()), 'After Effects markers copied');
+  };
+  document.getElementById('sb-clear').onclick = () => {
+    sbIds = [];
+    persist();
+    renderDialog();
+    notify('Storyboard cleared');
+  };
+
+  window.addEventListener('popstate', syncAddButton);
+  document.addEventListener('click', () => setTimeout(syncAddButton, 0));
+  persist();
+  if (fromUrl.length) {
+    renderDialog();
+  }
+})();

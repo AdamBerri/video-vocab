@@ -52,7 +52,8 @@ const searchSource = (await text('search.mjs')).replace(
 );
 const searchJS =
   'const concepts=' + JSON.stringify(concepts).replaceAll('<', '\\u003c') + ';\n' + searchSource + '\n';
-const player = tagsJS + searchJS + (await text('icons.js')) + '\n' + (await text('player.js'));
+const storyboardSource = (await text('storyboard.mjs')).replaceAll('export function ', 'function ');
+const player = tagsJS + searchJS + storyboardSource + '\n' + (await text('icons.js')) + '\n' + (await text('player.js'));
 const shell = await text('shell.html');
 const url = (c) => (c.game ? '/games/' : c.paper ? '/research/' : '/cuts/') + c.id + '/';
 const html = (c, link, extra = {}) => {
@@ -112,10 +113,28 @@ for (const c of cuts) {
   for (const ext of ['mp4', 'webp'])
     await copyFile('media/' + c.id + '.' + ext, output + '/media/' + c.id + '.' + ext);
 }
+
+await mkdir(output + '/skill', { recursive: true });
+await writeFile(
+  output + '/skill/index.html',
+  '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+  '<title>Agent Skill &amp; MCP · Video Vocab</title><link rel="stylesheet" href="/player.css"><link rel="icon" href="/icon.svg"></head>' +
+  '<body><main class="wrap" style="max-width:740px;padding:48px 20px">' +
+  '<p><a href="/" class="plain">← Back to Hype cuts</a></p>' +
+  '<h1 style="margin:12px 0">Video Vocab · Hype Cuts Agent Skill &amp; MCP</h1>' +
+  '<p>' + launches.length + ' SaaS launches · ' + games.length + ' AAA game intros · ' + studies.length + ' research lessons · ' + Object.keys(techniques).length + ' technique tags.</p>' +
+  '<p style="margin:20px 0"><a class="button hot" href="/hype-cuts.zip" download="hype-cuts.zip">Download hype-cuts.zip</a></p>' +
+  '<h2>Install for Coding Agents</h2><p>Unzip <code>hype-cuts.zip</code> into <code>.agents/skills/</code> (Codex) or <code>.claude/skills/</code> (Claude Code).</p>' +
+  '<h2>MCP Tools (mcp/server.mjs)</h2><ul><li><code>search_hype_cuts(query, tag, kind, limit)</code> — search all 110+ launches, game intros &amp; research lessons.</li>' +
+  '<li><code>get_hype_shot(id)</code> — retrieve timecodes, editing brief, and Remotion / Premiere / After Effects marker exports.</li>' +
+  '<li><code>show_video_comparison(note, comparison_id)</code> — side-by-side A/B technique selector.</li></ul>' +
+  '</main></body></html>'
+);
+
 await writeFile(
   output + '/sitemap.xml',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-    ['/', '/references/', '/research/', '/games/', ...cuts.map(url)].map((u) => '<url><loc>' + origin + u + '</loc></url>').join('') +
+    ['/', '/references/', '/research/', '/games/', '/skill/', ...cuts.map(url)].map((u) => '<url><loc>' + origin + u + '</loc></url>').join('') +
     '</urlset>',
 );
 await writeFile(output + '/robots.txt', 'User-agent: *\nAllow: /\nSitemap: ' + origin + '/sitemap.xml\n');

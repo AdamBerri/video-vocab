@@ -25,6 +25,7 @@
       <nav aria-label="Main">
         <button id="open-index" aria-label="Find a shot" class="plain" title="Search the index (/)"><i data-icon="search"></i><span class="find-label">Find</span><span id="total">@@TOTAL@@</span></button>
         <a href="https://github.com/AdamBerri/video-vocab" class="plain git" aria-label="GitHub" rel="noopener" target="_blank"><i data-icon="github"></i><span>GitHub</span></a>
+        <button id="open-storyboard" class="plain" aria-label="Open launch storyboard" title="Build a 4-6 shot launch storyboard"><span>Storyboard</span><span id="sb-count">0/6</span></button>
         <button id="open-skill" class="button white"><i data-icon="terminal"></i>Get the skill</button>
       </nav>
     </div>
@@ -72,7 +73,7 @@
       </div>
     </section>
     <article class="info">
-      <div class="meta"><span class="category" id="category"></span><div><button id="save" aria-pressed="false" class="icon" aria-label="Save technique"><i data-icon="save"></i></button><button id="share" class="icon" title="Copy link" aria-label="Copy link"><i data-icon="link"></i></button></div></div>
+      <div class="meta"><span class="category" id="category"></span><div><button id="save" aria-pressed="false" class="icon" aria-label="Save technique"><i data-icon="save"></i></button><button id="add-storyboard" class="smallbtn" title="Add or remove this shot in your 4-6 shot storyboard"><span>+ Storyboard</span></button><button id="share" class="icon" title="Copy link" aria-label="Copy link"><i data-icon="link"></i></button></div></div>
       <h1 id="name" aria-live="polite">@@NAME@@</h1>
       <p id="explainer">@@DESCRIPTION@@</p>
       <div class="cue-actions">
@@ -130,6 +131,18 @@
     </div>
     <div id="try-search" aria-label="Example searches"><button>Hide a cut</button><button>Make the UI feel fast</button><button>Sync to music</button></div>
     <section id="entries" aria-label="Technique list"></section>
+  </dialog>
+  <dialog id="storyboard" aria-labelledby="storyboard-title">
+    <div class="dialoghead"><h2 id="storyboard-title">Launch Storyboard (4–6 shots)</h2><button class="icon close" aria-label="Close"><i data-icon="close"></i></button></div>
+    <p id="sb-empty">Add 4–6 shots from the player to build a shareable launch arc (Hook → Setup → Mechanism → Proof → Payoff → CTA) and export markers for Remotion, Premiere, or After Effects.</p>
+    <ol id="sb-list" class="sb-list"></ol>
+    <div class="sb-actions">
+      <button id="sb-copy-link" class="button white">Copy share link</button>
+      <button id="sb-copy-remotion" class="smallbtn">Remotion JSON</button>
+      <button id="sb-copy-premiere" class="smallbtn">Premiere CSV</button>
+      <button id="sb-copy-ae" class="smallbtn">AE Markers (.jsx)</button>
+      <button id="sb-clear" class="smallbtn">Clear</button>
+    </div>
   </dialog>
   <dialog id="skill" aria-labelledby="skill-title">
     <div class="dialoghead"><h2 id="skill-title">Hype cuts for agents</h2><button class="icon close" aria-label="Close"><i data-icon="close"></i></button></div>

@@ -11,6 +11,8 @@ import {
 } from '@modelcontextprotocol/ext-apps/server';
 import { z } from 'zod';
 import { catalog, routeNote } from '../skills/video-vocab/scripts/clarify.mjs';
+import { searchHypeCuts, getHypeShot } from './hype-corpus.mjs';
+import { exportRemotionSpec, exportPremiereMarkersCsv, exportAfterEffectsScript } from '../hype/storyboard.mjs';
 
 const groups = catalog.comparisons;
 const resourceUri = 'ui://video-vocab/comparison-v1.html';
@@ -126,6 +128,46 @@ function createServer() {
       ],
     }),
   );
+
+  server.registerTool('search_hype_cuts', {
+    title: 'Search 110+ Hype Cuts & Game Intros',
+    description: 'Search the full Video Vocab Hype corpus (110 SaaS launches, 4 AAA game openings, 101 research lessons, 79 technique tags) by keyword, tag, or kind.',
+    inputSchema: z.object({
+      query: z.string().optional().describe('Keywords describing the motion, company, or editing move (e.g. "waveform", "Granola", "match cut").'),
+      tag: z.string().optional().describe('Optional exact technique tag slug (e.g. "graphic-match-cut", "shared-element").'),
+      kind: z.enum(['all', 'launch', 'game', 'research']).optional().describe('Corpus slice to search (default: all).'),
+      limit: z.number().int().min(1).max(25).optional().describe('Maximum matches to return (default: 8).')
+    }),
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false }
+  }, async (args) => {
+    const res = await searchHypeCuts(args);
+    const lines = res.matches.map((m, i) => `${i + 1}. [${m.kind}] ${m.title} (${m.company}) — id: ${m.id} (${m.start ?? 0}s-${m.end ?? ''}s)`);
+    return {
+      content: [{ type: 'text', text: lines.length ? lines.join('\n') : 'No matching shots found.' }],
+      structuredContent: res
+    };
+  });
+
+  server.registerTool('get_hype_shot', {
+    title: 'Get Hype Shot Brief & Editor Export',
+    description: 'Fetch the full editing brief, timecodes, source link, and Remotion/Premiere/After Effects marker export for a specific Hype corpus shot ID.',
+    inputSchema: z.object({
+      id: z.string().min(1).describe('Shot ID returned by search_hype_cuts (e.g. "keycap-typography").')
+    }),
+    annotations: { readOnlyHint: true, destructiveHint: false, openWorldHint: false }
+  }, async ({ id }) => {
+    const shot = await getHypeShot(id);
+    if (!shot) return message(`Unknown hype shot ID: ${id}`, true);
+    const exports = {
+      remotion: exportRemotionSpec([shot]),
+      premiereCsv: exportPremiereMarkersCsv([shot]),
+      afterEffectsJsx: exportAfterEffectsScript([shot])
+    };
+    return {
+      content: [{ type: 'text', text: `${shot.title} (${shot.company})\n${shot.start ?? 0}s-${shot.end ?? ''}s\nPrompt: ${shot.prompt}\nSource: ${shot.source}` }],
+      structuredContent: { shot, exports }
+    };
+  });
   return server;
 }
 
